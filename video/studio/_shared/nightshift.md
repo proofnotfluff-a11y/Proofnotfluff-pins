@@ -27,6 +27,7 @@ code or by Claude against its source, and nothing a box job writes is published,
       `python3 tools/story_hunt.py send`: one list job per page in video/studio/research/hunt/hunt.json and one read job
       (the story test) for each of the newest candidates; it sends once a night and nothing when the lane is missing.
       Claude checks only the one candidate research/STORIES.md "Refill" picks; nothing the box finds is used unchecked.
+      A non-zero exit or a failed lane push: one line in the end message with its text; no cloud story search instead.
    c. Leads: each row under "## Leads" in research/STORIES.md (at most 3): its primary record read (fetch job when the
       host is allowed; otherwise WebFetch the page text word for word here, with emails, phone numbers and names cut,
       and `send` it), then `extract` (every fact, number, date and quote under 10 words a story would need, each with
@@ -42,13 +43,14 @@ code or by Claude against its source, and nothing a box job writes is published,
 
 ## Morning run (the 9:33 slot), right after step 1 Record
 1. `python3 tools/local_job.py night --days 1`. A job with status none or not ok: note it in one line; do that work on
-   Claude when it is needed; never wait for the box.
+   Claude when it is needed (hunt jobs: never, story_hunt handles a failed one); never wait for the box.
 2. `python3 tools/pulse_merge.py`: code keeps only items whose url the box was asked to read and loaded, quotes of 10
    words or fewer, no contact details; writes research/pulse/night-<date>.json ranked by how many pages share the
    problem. The trade-pulse SKILL uses it in place of its own reading; Claude opens only the urls it keeps for the top
    problems before anything is Ready.
 2b. `python3 tools/story_hunt.py merge`: last night's hunt answers into the private lane's hunt/state.json (code
    keeps a candidate only on an allowed host, new to STORIES.md, with a full story test); Refill reads it with `next`.
+   Then run `story_hunt.py status`; a dry feed it names: one line to Todd in the end message.
 3. Leads: an extract that checks out against its page goes through the story-desk SKILL to Ready; Claude still opens the
    primary record itself before a story is marked Ready.
 4. `python3 tools/box_backtest.py score` when replays came back: writes research/box-backtest.json. Report agree_pct and

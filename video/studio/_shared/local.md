@@ -33,6 +33,8 @@ Log each comparison or review as one line in LEARNINGS.md with the job name and 
 - **story hunt (rung 2 from the start; Todd, live chat, Nov 29, 2026, 9:28 am CT: "Move search to GEEKOM"):** the box
   lists and reads told-story candidates (tools/story_hunt.py, nightshift.md 2b2); Claude checks only the one candidate
   research/STORIES.md "Refill" picks, on its own page, with the fresh checker. Log each check in LEARNINGS.md as clean or
-  not (unclean: a claim, figure or ending the page does not hold). An unclean answer goes to Todd in the end message; it
-  never brings back cloud story search, which is his call.
+  not (unclean: a claim, figure or ending the page does not hold). Two named exceptions to the ladder above, inferred from
+  his words and not said by him (coo/DECISIONS-2026-11-29.md): it starts at rung 2, because rung 1 would have Claude
+  search too; and an unclean answer does not drop it back a rung, for the same reason: it goes to Todd in the end
+  message, and bringing back cloud story search is his call.
 - **trial model Qwen3.8-27B:** judged after 3 twin comparisons per job kind (tools/local_trial.json), not on a date.

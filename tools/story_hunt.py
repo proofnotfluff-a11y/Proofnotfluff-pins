@@ -15,7 +15,8 @@ Code keeps only what it can prove (one right answer is code, not a model):
     in research/STORIES.md or state.json
   - a read passes only when the page came back ok, all five story-test answers are filled, a dollar figure is given
     and there are 12 or more claims, each with the page sentence it came from
-Claude then reads the one top passing candidate itself (WebFetch on its url), drafts the row, and runs the fresh
+Claude then reads the one top passing candidate itself (one WebSearch lookup of its url's words on its site, then
+WebFetch only on the result whose address is that url), drafts the row, and runs the fresh
 checker (research/STORIES.md "Refill"). Its verdict goes back with `mark`. A candidate becomes pickable two nights after
 its feed was listed (night 1 list, night 2 read, night 3 `next`).
 
@@ -25,9 +26,11 @@ its feed was listed (night 1 list, night 2 read, night 3 `next`).
   python3 tools/story_hunt.py mark <url> <added|dropped|failed> [--why TEXT]
   python3 tools/story_hunt.py status                 counts by status, one line
 
-state.json lives in the private lane (hunt/state.json; candidate urls never go in this public repo) and holds only
-url, status, date and the box's story-test answers in our plain words (the prompt bars names; the Refill checker
-confirms it); never page text. Box offline or no answers: merge finds nothing, next prints {}.
+state.json lives in the private lane (hunt/state.json; candidate urls never go in this public repo). Per candidate it
+holds the url, status, the night it was listed, the box's one-line summary and story-test answers in our plain words
+(the prompts bar names; the Refill checker confirms it), the read job's name, the filled claim count, and why it
+passed or failed; never page text or a page title. `cap` keeps the file small (CAP). Box offline or no answers: merge
+finds nothing, next prints {}.
 """
 import argparse, datetime as dt, glob, json, os, re, subprocess, sys, tempfile, urllib.parse
 
@@ -45,14 +48,16 @@ LISTING = re.compile(r"/(keywords?|topics?|tags?|category|categories|search|page
 # never lists or reads them, whatever ALLOWED or hunt.json say.
 FORUMS = ("contractortalk.com", "plumbingzone.com", "electriciantalk.com", "hvac-talk.com", "lawnsite.com")
 MIN_CLAIMS = 12
+CAP = {"new_days": 14, "pass_days": 60, "done_days": 60, "seen_days": 60, "rows": 500, "sent_days": 4}   # cap(): state.json stays small
 
 SYSTEM = "You read trade news pages. Use only what the pages show. Never invent a link, a number, a quote or a result."
 LIST_PROMPT = ("This page is a news feed. List each item that reports a real case between a trade business "
                "(roofer, HVAC, plumber, electrician, remodeler, landscaper, cleaner, pest control, mover or similar) and a "
                "customer or homeowner: a dispute, a price fight, a scam case, a lawsuit, a settlement, a court ruling, an "
                "arrest, or a phone or text story. Skip opinion, how-to, product, event and people news. For each: url "
-               "exactly as the item's link shows it (full https), its title as shown, what happened in our plain words "
-               "(no person's or business's name), and the date as shown.")
+               "exactly as the item's link shows it (full https; the link may run straight on into the next words, so end it "
+               "where the address ends), what happened in our plain words (no person's or business's name), and the "
+               "date as shown.")
 READ_PROMPT = ("Answer the story test from this one article only. Use our plain words and name no person or business. "
                "act: one thing someone did that a camera could film. worse: two separate moments it got worse, in order. "
                "sides: the two people or parties a viewer can tell apart, by what they do. dollars: every dollar figure "
@@ -61,7 +66,7 @@ READ_PROMPT = ("Answer the story test from this one article only. Use our plain 
                "Leave a field empty rather than guess.")
 LIST_SCHEMA = {"type": "object", "required": ["items"], "additionalProperties": False, "properties": {"items": {
     "type": "array", "maxItems": 30, "items": {"type": "object", "required": ["url", "what"], "additionalProperties": False,
-    "properties": {"url": {"type": "string", "maxLength": 300}, "title": {"type": "string", "maxLength": 200},
+    "properties": {"url": {"type": "string", "maxLength": 300},
                    "what": {"type": "string", "maxLength": 200},
                    "date": {"type": "string", "maxLength": 40}}}}}}
 S = {"type": "string", "maxLength": 300}
@@ -82,7 +87,13 @@ def today():
 
 
 def load(path, default):
-    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else default
+    if not os.path.exists(path):
+        return default
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except ValueError:
+        print(f"story_hunt: {os.path.basename(path)} will not parse: starting from empty")
+        return default
 
 
 def lane_git(*args):
@@ -105,7 +116,8 @@ def save_state(state, msg="hunt: state"):
     lane_git("commit", "-q", "-m", msg)
     r = lane_git("push", "-q", "origin", "HEAD:main")
     if r.returncode:
-        lane_git("pull", "-q", "--rebase")
+        if lane_git("pull", "-q", "--rebase", "--autostash").returncode:
+            lane_git("rebase", "--abort")
         r = lane_git("push", "-q", "origin", "HEAD:main")
     if r.returncode:
         print("story_hunt: lane push failed: " + (r.stderr or r.stdout).strip()[:200])
@@ -147,8 +159,8 @@ def answers(regex):
         if regex.match(name):
             try:
                 out.append((name, json.load(open(p, encoding="utf-8"))))
-            except ValueError:
-                continue
+            except (ValueError, OSError):
+                out.append((name, None))   # an answer file that will not parse is a failed answer, never skipped
     return out
 
 
@@ -162,19 +174,34 @@ def output(ans):
     return o if isinstance(o, dict) else None
 
 
+def filled_claims(o):
+    c = o.get("claims") if isinstance(o, dict) else None
+    seen, out = set(), []
+    for x in c if isinstance(c, list) else []:
+        if isinstance(x, dict) and str(x.get("claim", "")).strip() and str(x.get("sentence", "")).strip():
+            key = (str(x["claim"]).strip().lower(), str(x["sentence"]).strip().lower())
+            if key not in seen:   # a repeated claim counts once
+                seen.add(key)
+                out.append(x)
+    return out
+
+
+def items(v):
+    return v if isinstance(v, list) else []
+
+
 def judge_read(o):
     """Code's verdict on a box read; returns (passed, why)."""
     if not isinstance(o, dict):
         return False, "no answer"
     miss = [k for k in ("act", "ending") if not str(o.get(k, "")).strip()]
-    if len([w for w in o.get("worse", []) or [] if str(w).strip()]) < 2:
+    if len([w for w in items(o.get("worse")) if str(w).strip()]) < 2:
         miss.append("worse twice")
-    if len([s for s in o.get("sides", []) or [] if str(s).strip()]) < 2:
+    if len([s for s in items(o.get("sides")) if str(s).strip()]) < 2:
         miss.append("two sides")
-    if not any(re.search(r"\$\s?\d", str(d)) for d in o.get("dollars", []) or []):
+    if not any(re.search(r"\$\s?\d", str(d)) for d in items(o.get("dollars"))):
         miss.append("dollar figure")
-    claims = [c for c in o.get("claims", []) if isinstance(c, dict) and str(c.get("claim", "")).strip()
-              and str(c.get("sentence", "")).strip()]
+    claims = filled_claims(o)
     if len(claims) < MIN_CLAIMS:
         miss.append(f"claims {len(claims)} of {MIN_CLAIMS}")
     if PERSON.search(json.dumps(o)):
@@ -182,7 +209,24 @@ def judge_read(o):
     return (not miss), ("pass" if not miss else "missing " + ", ".join(miss))
 
 
-def merge(state=None, lane=None, stories_text=None):
+def known_in(url, text):
+    """True when the told bank already holds this url (full or by path), in any status."""
+    return bool(text) and (url in text or urllib.parse.urlparse(url).path in text)
+
+
+def list_items(ans):
+    """The items of one list answer, or None when the answer is not a usable ok answer (never raises)."""
+    if not isinstance(ans, dict) or ans.get("status") != "ok":
+        return None, ""
+    pages = ans.get("pages")
+    page = pages[0] if isinstance(pages, list) and pages and isinstance(pages[0], dict) else {}
+    o = output(ans)
+    if page.get("status") != "ok" or not o:
+        return None, ""
+    return items(o.get("items")), str(page.get("url", ""))
+
+
+def merge(state=None, lane=None, stories_text=None, day=None):
     state = load(STATE, {}) if state is None else state
     hosts = allowed_hosts(lane)
     known = stories_text if stories_text is not None else (open(STORIES, encoding="utf-8").read()
@@ -193,17 +237,20 @@ def merge(state=None, lane=None, stories_text=None):
         report["dropped"][why] = report["dropped"].get(why, 0) + 1
 
     for name, ans in answers(LIST_RE):
-        if state.get("_seen", {}).get(name):
-            continue
+        if state.get("_seen", {}).get(name) or days_ago(LIST_RE.match(name).group(1), day or today()) > CAP["seen_days"]:
+            continue   # answer files outlive _seen (cap prunes it), so an old answer is never merged again
         state.setdefault("_seen", {})[name] = True
         report["lists"] += 1
-        page = (ans.get("pages") or [{}])[0]
-        o = output(ans)
-        if ans.get("status") != "ok" or page.get("status") != "ok" or not o:
+        try:
+            its, src = list_items(ans)
+        except Exception:   # a malformed answer is a failed list, never a crash of send, merge, next or mark
+            its, src = None, ""
+        if its is None:
             drop("list not ok")
             continue
-        src = page.get("url", "")
-        for it in o.get("items", []) if isinstance(o.get("items"), list) else []:
+        feed = state.setdefault("_feeds", {}).setdefault(norm(src), {"ok": 0, "new": 0})
+        feed["ok"] += 1
+        for it in its:
             if not isinstance(it, dict):
                 drop("not an item")
                 continue
@@ -214,14 +261,15 @@ def merge(state=None, lane=None, stories_text=None):
                 drop("other site than the feed")
             elif LISTING.search(urllib.parse.urlparse(url).path) or norm(src) == url:
                 drop("listing page, not an article")
-            elif url in state or url in known or urllib.parse.urlparse(url).path in known:
+            elif url in state or known_in(url, known):
                 drop("already known")
             elif PERSON.search(json.dumps(it)):
                 drop("contact details")
             else:
-                state[url] = {"status": "new", "date": name.split("-list-")[1][:10], "title": str(it.get("title", ""))[:200],
+                state[url] = {"status": "new", "date": name.split("-list-")[1][:10],
                               "what": str(it.get("what", ""))[:200]}
                 report["new"] += 1
+                feed["new"] += 1
     by_read = {r.get("read"): u for u, r in state.items() if not u.startswith("_") and r.get("status") == "sent-read"}
     for name, ans in answers(READ_RE):
         url = by_read.get(name)
@@ -229,20 +277,66 @@ def merge(state=None, lane=None, stories_text=None):
             continue
         row = state[url]
         report["reads"] += 1
-        page = (ans.get("pages") or [{}])[0]
-        o = output(ans)
         try:
-            ok, why = (False, "page " + str(page.get("status"))) if page.get("status") != "ok" else judge_read(o)
+            if not isinstance(ans, dict):
+                raise ValueError("unreadable answer file")
+            pages = ans.get("pages")
+            page = pages[0] if isinstance(pages, list) and pages and isinstance(pages[0], dict) else {}
+            o = output(ans)
+            if ans.get("status") != "ok":
+                ok, why = False, "box " + str(ans.get("status"))
+            elif page.get("status") != "ok":
+                ok, why = False, "page " + str(page.get("status"))
+            else:
+                ok, why = judge_read(o)
         except Exception as e:   # a malformed answer is a failed read, never a crash of merge, next or Refill
-            ok, why = False, "unreadable answer " + type(e).__name__
-        if ans.get("status") != "ok":
-            ok, why = False, "box " + str(ans.get("status"))
+            ok, why = False, ("unreadable answer file" if isinstance(e, ValueError) and "file" in str(e)
+                              else "unreadable answer " + type(e).__name__)
         row["status"], row["why"] = ("read-pass" if ok else "box-failed"), why
         if ok:
             row["test"] = {k: o[k] for k in ("act", "worse", "sides", "dollars", "ending")}
-            row["claims"] = len(o.get("claims", []))
+            row["claims"] = len(filled_claims(o))
             report["passed"] += 1
+    expire(state, day or today())
+    cap(state, day or today())
     return state, report
+
+
+def days_ago(date, day):
+    try:
+        return (dt.date.fromisoformat(day) - dt.date.fromisoformat(date)).days
+    except (TypeError, ValueError):
+        return 10 ** 6   # an undated row counts as old
+
+
+def expire(state, day):
+    """A read job with no answer after CAP sent_days fails, so it never sits as sent-read for ever."""
+    for u, r in state.items():
+        if u.startswith("_") or r.get("status") != "sent-read":
+            continue
+        m = READ_RE.match(r.get("read", ""))
+        if not m or days_ago(m.group(1), day) > CAP["sent_days"]:
+            r["status"], r["why"] = "box-failed", f"no answer in {CAP['sent_days']} days"
+
+
+def cap(state, day):
+    """Keeps state.json small: drops new rows past new_days, finished rows past done_days, seen answers past seen_days,
+    read-pass rows past pass_days, then the oldest rows beyond rows (read-pass and sent-read rows are never cut for room;
+    sent-read rows expire after sent_days, so rows grows by at most the reads of a few nights over the cap)."""
+    for u in [u for u in state if not u.startswith("_")]:
+        r, age = state[u], days_ago(state[u].get("date"), day)
+        if (r.get("status") == "new" and age > CAP["new_days"]) or (
+                r.get("status") == "read-pass" and age > CAP["pass_days"]) or (
+                r.get("status") not in ("new", "read-pass", "sent-read") and age > CAP["done_days"]):
+            del state[u]
+    seen = state.get("_seen", {})
+    for n in [n for n in seen if days_ago((LIST_RE.match(n) or [None, None])[1], day) > CAP["seen_days"]]:
+        del seen[n]
+    rows = [u for u in state if not u.startswith("_")]
+    extra = len(rows) - CAP["rows"]
+    for u in sorted((u for u in rows if state[u].get("status") not in ("read-pass", "sent-read")),
+                    key=lambda u: state[u].get("date", ""))[:max(0, extra)]:
+        del state[u]
 
 
 def build_jobs(state, date, conf, hosts):
@@ -298,14 +392,23 @@ def cmd_send(date):
     return 0
 
 
+DRY = 7
+
+
+def dry_feeds(state):
+    return sorted(u for u, f in state.get("_feeds", {}).items() if f.get("ok", 0) >= DRY and not f.get("new"))
+
+
 def blocked_hosts(stories_text):
     """Hosts the told bank marks `blocked: <host>`: Claude may not open them, so their candidates wait for the retry."""
-    return {h.lower() for h in re.findall(r"blocked: ([a-z0-9.-]+)", stories_text or "")}
+    return {h.lower() for h in re.findall(r"\|\s*blocked: ([a-z0-9.-]+)", stories_text or "")}   # not "was blocked: ..."
 
 
 def top(state, stories_text=""):
+    """The top read-pass candidate not yet in the told bank and not on a host it marks blocked, or None."""
     held = blocked_hosts(stories_text)
     c = [(u, r) for u, r in state.items() if not u.startswith("_") and r.get("status") == "read-pass"
+         and not known_in(u, stories_text)
          and (urllib.parse.urlparse(u).hostname or "") not in held and site(u) not in held]
     c.sort(key=lambda x: (int(x[1].get("claims", 0)), x[1].get("date", "")), reverse=True)
     return c[0] if c else None
@@ -341,6 +444,14 @@ def main(argv=None):
             if not u.startswith("_"):
                 counts[r.get("status")] = counts.get(r.get("status"), 0) + 1
         print("story_hunt: " + (", ".join(f"{k} {v}" for k, v in sorted(counts.items())) or "no candidates yet"))
+        bank = open(STORIES, encoding="utf-8").read() if os.path.exists(STORIES) else ""
+        held = [u for u, r in state.items() if not u.startswith("_") and r.get("status") == "read-pass" and (
+            site(u) in blocked_hosts(bank) or (urllib.parse.urlparse(u).hostname or "") in blocked_hosts(bank))]
+        if held:
+            print(f"story_hunt: {len(held)} read-pass candidates held on a host the told bank marks blocked")
+        dry = dry_feeds(state)
+        if dry:   # a feed the box reads fine but that never yields (e.g. its links sit in CDATA): Todd hears of it
+            print(f"story_hunt: feeds ok {DRY} nights or more with 0 new candidates, tell Todd: " + ", ".join(dry))
     elif a.cmd == "mark":
         url = norm(a.url)
         if url not in state:

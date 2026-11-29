@@ -30,4 +30,9 @@ Log each comparison or review as one line in LEARNINGS.md with the job name and 
   read. 3 clean pulses in a row, then rung 2 (trade-pulse SKILL step 3).
 - **five openings (rung 1):** 3 clean lessons in a row, then rung 2: the box's openings join Claude's pick list.
 - **story draft (rung 1):** it invented an owner on Nov 5; 3 clean drafts in a row before rung 2.
+- **story hunt (rung 2 from the start; Todd, live chat, Nov 29, 2026, 9:28 am CT: "Move search to GEEKOM"):** the box
+  lists and reads told-story candidates (tools/story_hunt.py, nightshift.md 2b2); Claude checks only the one candidate
+  research/STORIES.md "Refill" picks, on its own page, with the fresh checker. Log each check in LEARNINGS.md as clean or
+  not (unclean: a claim, figure or ending the page does not hold). An unclean answer goes to Todd in the end message; it
+  never brings back cloud story search, which is his call.
 - **trial model Qwen3.8-27B:** judged after 3 twin comparisons per job kind (tools/local_trial.json), not on a date.

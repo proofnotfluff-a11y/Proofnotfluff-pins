@@ -20,10 +20,13 @@ code or by Claude against its source, and nothing a box job writes is published,
       back and speed to lead go in the first jobs.
       Find the pages: (1) thread links from the newest ok `pulse-feeds` answer (the forum feeds listed as working in
       video/studio/research/listen.json, read by the box; queue one `pulse-feeds-<date>-r<n>` fetch job per feed each 21 slot: one feed a job, or the box lists only the first);
-      (2) WebSearch site: queries only to fill up (low yield: on Nov 7 one of six forum hosts returned threads); skip
-      pages already read (research/pulse/). Model workhorse; prompt: list every owner problem on each page;
+      (2) no WebSearch fill (Todd, Nov 29: story search runs on the box); skip pages already read (research/pulse/). Model workhorse; prompt: list every owner problem on each page;
       schema {items: [{problem (our plain words, under 200 characters), trade, quote_under_10_words, url (one of the
       pages given), date_on_page}]}. No person's name or username, no small business's name.
+   b2. Story hunt (21 slot; Todd, live chat, Nov 29, 2026, 9:28 am CT: "Move search to GEEKOM"):
+      `python3 tools/story_hunt.py send`: one list job per page in video/studio/research/hunt/hunt.json and one read job
+      (the story test) for each of the newest candidates; it sends once a night and nothing when the lane is missing.
+      Claude checks only the one candidate research/STORIES.md "Refill" picks; nothing the box finds is used unchecked.
    c. Leads: each row under "## Leads" in research/STORIES.md (at most 3): its primary record read (fetch job when the
       host is allowed; otherwise WebFetch the page text word for word here, with emails, phone numbers and names cut,
       and `send` it), then `extract` (every fact, number, date and quote under 10 words a story would need, each with
@@ -44,6 +47,8 @@ code or by Claude against its source, and nothing a box job writes is published,
    words or fewer, no contact details; writes research/pulse/night-<date>.json ranked by how many pages share the
    problem. The trade-pulse SKILL uses it in place of its own reading; Claude opens only the urls it keeps for the top
    problems before anything is Ready.
+2b. `python3 tools/story_hunt.py merge`: last night's hunt answers into the private lane's hunt/state.json (code
+   keeps a candidate only on an allowed host, new to STORIES.md, with a full story test); Refill reads it with `next`.
 3. Leads: an extract that checks out against its page goes through the story-desk SKILL to Ready; Claude still opens the
    primary record itself before a story is marked Ready.
 4. `python3 tools/box_backtest.py score` when replays came back: writes research/box-backtest.json. Report agree_pct and

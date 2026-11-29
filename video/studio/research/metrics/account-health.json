@@ -247,6 +247,19 @@
    "readAt": "2026-11-27T02:15:03Z",
    "source": "videometrics account-health.2026-11-26 (evening PC run)",
    "docId": "account-health.2026-11-26"
+  },
+  {
+   "date": "2026-11-28",
+   "note": "No lesson posted: anim.py next named none (nothing waiting; Instagram and Facebook held). No lesson due a 24 h, 72 h or 7 day read (last post Nov 18). YouTube Studio dashboard and Earn show no strike, restriction or notice; 28 day views 10K, watch 57.0 h, 4 subscribers; wrong-house 1.4K, 65.7% viewed, 29 likes. TikTok account status page redirects to the feed on web (hidden); Studio last 7 days 692 views (-56.8%), 56 likes, 1 comment, 0 shares, 98.4% For You; daily views fell to near 0 on Nov 26 and 27. Instagram and Facebook held, not opened.",
+   "platforms": {
+    "facebook": "held",
+    "instagram": "held",
+    "tiktok": "hidden",
+    "youtube": 0
+   },
+   "readAt": "2026-11-29T02:43:10Z",
+   "source": "videometrics account-health.2026-11-28 (evening PC run)",
+   "docId": "account-health.2026-11-28"
   }
  ]
 }

@@ -16,7 +16,7 @@ Planned Nov 29, 2026 (9:33 pm make run), from the top Ready row of the told bank
   3. Two people the viewer can tell apart: the homeowner at her keyboard and the remodeler with the key (rows 2 and 4).
   4. A dollar figure: $750,000 sued for, $300,000 in lost business he claimed (rows 6 and 7).
   5. An ending: after nearly nine hours the jury found both had defamed each other and awarded no damages to either side (rows 13 to 15; JLC Remodeling, Feb 1, 2014).
-  6. Claims: 18 rows in the table below.
+  6. Claims: 19 rows in the table below.
 - **Ending:** result. The `[payoff]` cue is the jury's finding ("They found that both of them"), about 75% in; then the reviews coming down and the closing question.
 - **Shape:** the review and the lawsuit on frame 0; the house job ending; the reviews typed; the key and the empty jewelry box; his claim; her report and his arrest; the countersuit; the two lawyers; the jury clock; $0 and $0; the reviews deleted; who won.
 - **Music:** chase (not night, the lesson before's).
@@ -37,14 +37,15 @@ Planned Nov 29, 2026 (9:33 pm make run), from the top Ready row of the told bank
 | He says that line called him a thief, and that it wasn't true | JLC, Jan 29, 2014: he says they accused him of theft and shoddy work, which he calls untrue and defamatory | https://www.jlconline.com/?p=88566 |
 | Because of those posts, he says, his company lost three hundred thousand dollars in work | JLC, Jan 7, 2013: claiming the posts cost his company $300,000 in lost business | https://www.jlconline.com/business/update-virginia-supreme-court-reverses-lower-courts-ruling-to-have-portions-of-negative-online-reviews-removed_o/ |
 | She reported him to the state for working without a license, and he got arrested | JLC, Feb 1, 2014: reporting him to state regulators for working without a license; arrested on that charge in 2013 | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
-| though his lawyer says those charges were later dropped | JLC, Feb 28, 2014: his lawyer said the unlicensed contracting charges after a September 2013 arrest had been dropped | https://www.jlconline.com/?p=88681 |
-| She sued him back for defamation and trespassing (no date given; said before the report with 'also', no order claimed) | JLC, Feb 1, 2014: she sued for defamation, breach of contract and trespassing | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
+| His lawyer says those charges were later dropped | JLC, Feb 28, 2014: his lawyer said the unlicensed contracting charges after a September 2013 arrest had been dropped | https://www.jlconline.com/?p=88681 |
+| She sued him back for defamation (no date given; said before the report with 'also', no order claimed) | JLC, Feb 1, 2014: she sued for defamation, breach of contract and trespassing | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | His lawyer called her reviews a campaign | JLC, Feb 1, 2014: his attorney said she ran a "campaign" against him | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | Her lawyer said she was terrified of him and wrote them to warn people | JLC, Feb 1, 2014: her attorney said she was "terrified" of him and wrote the reviews to warn others | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
+| So the two lawsuits went to a jury | JLC, Feb 1, 2014: the jury returned verdicts on his claims and on her countersuit | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | The jury took almost nine hours | JLC, Feb 1, 2014: after nearly nine hours of deliberation | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | They found that both of them had defamed each other | JLC, Feb 1, 2014: jury found for him on his defamation claim and for her on her defamation claim; JLC Feb 28, 2014: the jury found that both sides defamed each other | https://www.jlconline.com/?p=88681 |
 | and neither one got a single dollar | JLC, Feb 1, 2014: no damages were awarded to either side; JLC Feb 28, 2014: neither was awarded any damages | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
-| Shortly after, she took the reviews down anyway | JLC, Feb 28, 2014: she removed them voluntarily earlier in February, shortly after the jury's split verdicts | https://www.jlconline.com/?p=88681 |
+| Shortly after, she took the reviews down anyway, and no court made her | JLC, Feb 28, 2014: she removed them voluntarily earlier in February, shortly after the jury's split verdicts; the judge had not yet ruled on removal (JLC Feb 1, 2014) | https://www.jlconline.com/?p=88681 |
 
 ## Numbers on screen
 

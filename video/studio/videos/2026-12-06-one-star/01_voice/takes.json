@@ -1,0 +1,88 @@
+{
+ "schema": "pnf.studio.takes.v1",
+ "requestedAt": "2026-11-29T22:43:04-05:00",
+ "voice": "W3pJy9ibur1FKUihVxzY",
+ "model": "eleven_v4",
+ "scriptSha256": "dad816d9e30e8831e2471edbf89eecf3f34ee37616c20daeaa478491281c4b03",
+ "voiceSha256": "6d22cf73e14f1d4ebaa4d9fd575b559b26d3bedae3db2e8a695da2841800173d",
+ "takes": [
+  {
+   "n": 1,
+   "file": "takes/01.mp3",
+   "sha256": "1a4d460f86ae954c51876ad17cbb8407c1e77ec7dc2acd3ee845630852c3be01",
+   "seconds": 6.08,
+   "chars": 116,
+   "start": 0.0,
+   "end": 6.08,
+   "wpm": 168
+  },
+  {
+   "n": 2,
+   "file": "takes/02.mp3",
+   "sha256": "c0b7681dd3aa841949dc53de0051540517002a8861a07c7eb5570eb0f2c1da4b",
+   "seconds": 16.8,
+   "chars": 249,
+   "start": 6.4,
+   "end": 23.2,
+   "wpm": 168
+  },
+  {
+   "n": 3,
+   "file": "takes/03.mp3",
+   "sha256": "7cc31ebe4d10acb9633985a823b2101882d6965e7bf7dab13d5bc271be36eb56",
+   "seconds": 11.28,
+   "chars": 177,
+   "start": 23.52,
+   "end": 34.8,
+   "wpm": 181
+  },
+  {
+   "n": 4,
+   "file": "takes/04.mp3",
+   "sha256": "2b603ca48c08ca306985a51a801a7978be63ec4e64d08741170076a42a6a9d6d",
+   "seconds": 13.44,
+   "chars": 219,
+   "start": 35.12,
+   "end": 48.56,
+   "wpm": 170
+  },
+  {
+   "n": 5,
+   "file": "takes/05.mp3",
+   "sha256": "779a4ba8427ccd36a77164a8fc6544d377ccf51140cecf5e1f3b77d596e3d320",
+   "seconds": 17.36,
+   "chars": 263,
+   "start": 48.88,
+   "end": 66.24,
+   "wpm": 176
+  },
+  {
+   "n": 6,
+   "file": "takes/06.mp3",
+   "sha256": "b98d5efd6198f5ac1c3cffdeb4fe284fe708451b71d35c3e2c60158ead02b928",
+   "seconds": 6.0,
+   "chars": 86,
+   "start": 66.56,
+   "end": 72.56,
+   "wpm": 160
+  },
+  {
+   "n": 7,
+   "file": "takes/07.mp3",
+   "sha256": "66c8f15570c7d1ccc2f0bcaa591d2920f5fd884a5264b885f4334ac5e1b740af",
+   "seconds": 4.72,
+   "chars": 69,
+   "start": 72.88,
+   "end": 77.6,
+   "wpm": 191
+  }
+ ],
+ "chars": 1179,
+ "at": "2026-11-29T22:52:49-05:00",
+ "credits": {
+  "used": 36662,
+  "limit": 133571,
+  "tier": "creator",
+  "resetsAt": 1796089820
+ }
+}

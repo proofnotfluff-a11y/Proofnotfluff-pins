@@ -235,7 +235,8 @@ window.SCENE = {
     /* ---- sue: his job board emptying; LOST $300,000 HE SAYS; on "court" the courthouse ---- */
     sue: (k, T) => {
       const t0 = k.S('sue'), tN = W(k, 'sue', /^three/i, 2.4), tC = W(k, 'sue', /^court/i, 6.6);
-      if (T < tC) { k.cut(t0); office(k, clamp((T - t0) / 3)); if (T >= tN) steps(k, T, [[tN, [['LOST $300,000', 132, GOLD], ['HE SAYS', 132, CREAM]], 1]]); }
+      const tW = W(k, 'sue', /^work/i, 5.0);
+      if (T < tC) { k.cut(t0); if (T < tW) push(k, T, t0, () => office(k, clamp((T - t0) / 3)), 0.12, 900); else { k.cut(tW); office(k, 1, 0.15); him(k, 540, 3.0, 'shrug', {face: -1}); } if (T >= tN) steps(k, T, [[tN, [['LOST $300,000', 132, GOLD], ['HE SAYS', 132, CREAM]], 1]]); }
       else { k.cut(tC); push(k, T, tC, () => civic(k, 'court'), 0.06, 900); }
       return {host: false};
     },
@@ -308,8 +309,7 @@ window.SCENE = {
     ask: (k, T) => {
       const t0 = k.S('ask'), tWr = W(k, 'ask', /^wrote/i, 2.4), tSu = W(k, 'ask', /^sued/i, 4.0);
       k.cut(t0);
-      split(k);
-      her(k, 290, 2.3, 'phone', 'calm', {feet: 1850}); him(k, 800, 2.3, 'clip', {feet: 1850, face: -1});
+      push(k, T, t0, () => { split(k); her(k, 290, 2.3, 'phone', 'calm', {feet: 1850}); him(k, 800, 2.3, 'clip', {feet: 1850, face: -1}); }, 0.08, 1100);
       if (T >= tWr) steps(k, T, [[tWr, [['SHE', 132, CREAM], ['WROTE IT', 132, GOLD]], 1]], L_HER);
       if (T >= tSu) steps(k, T, [[tSu, [['HE', 132, CREAM], ['SUED', 132, GOLD]], 1]], L_HIM);
       return {host: false};

@@ -3,7 +3,7 @@
 Voice W3pJy9ibur1FKUihVxzY (eleven_v4), 218 words, 77.1 s of voice.
 
 ## Flags
-- dropped 'and': not heard
+none (one cleared by hand: words.json flagsCleared)
 
 ## Pace per take (target 160 to 195 wpm)
 ```

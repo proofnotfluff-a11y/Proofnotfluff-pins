@@ -84,8 +84,8 @@
   },
   {
    "w": "and",
-   "start": 4.272,
-   "end": 4.272,
+   "start": 4.08,
+   "end": 4.22,
    "take": 1
   },
   {
@@ -1357,9 +1357,7 @@
    "wpm": 191
   }
  ],
- "flags": [
-  "dropped 'and': not heard"
- ],
+ "flags": [],
  "end": 77.1,
  "heard": [
   {
@@ -2634,5 +2632,8 @@
    "end": 77.1,
    "p": 0.997
   }
+ ],
+ "flagsCleared": [
+  "4.1 s dropped 'and' in 'seven hundred and fifty thousand': Whisper wrote the number as digits ($750,000), which drops the 'and'; a second pass (faster-whisper small.en on 2.5 to 5.7 s, words spelled out) hears 'and' at 4.08 s between 'hundred' (3.74 s) and 'fifty' (4.24 s), so the audio says the script's word; cleared by hand per stages/02_transcript/CONTEXT.md, Nov 29, 2026"
  ]
 }

@@ -1,7 +1,7 @@
 {
  "schema": "pnf.studio.qa.v1",
  "slug": "2026-12-06-one-star",
- "mp4Sha256": "b4c4e3ed84a8ca018ecb555e4326fc7a88d06ad353e91e2489e8a26bc4afe624",
+ "mp4Sha256": "0314e54864495627780b4bd9b6bd24b938820a1cec210c681e72bf1cd42ff27e",
  "checks": [
   {
    "name": "length",
@@ -32,23 +32,18 @@
   },
   {
    "name": "flat",
-   "value": [
-    [
-     32.4,
-     33.8
-    ]
-   ],
-   "pass": false,
-   "detail": "1 flat stretch(es) of 1.2 s or more under 0.1 before the end card at 77.20 s: [[32.4, 33.8]]"
+   "value": [],
+   "pass": true,
+   "detail": "0 flat stretch(es) of 1.2 s or more under 0.1 before the end card at 77.20 s"
   },
   {
    "name": "file",
    "value": {
-    "sha256": "b4c4e3ed84a8ca018ecb555e4326fc7a88d06ad353e91e2489e8a26bc4afe624",
-    "bytes": 6243540
+    "sha256": "0314e54864495627780b4bd9b6bd24b938820a1cec210c681e72bf1cd42ff27e",
+    "bytes": 6264270
    },
    "pass": true,
-   "detail": "H.264 1080x1920 30 fps, AAC, 6.2 MB, decodes clean"
+   "detail": "H.264 1080x1920 30 fps, AAC, 6.3 MB, decodes clean"
   },
   {
    "name": "voice",
@@ -57,6 +52,6 @@
    "detail": "whisper medium.en int8, re-spelled from script.md, 0 flag(s)"
   }
  ],
- "pass": false,
- "at": "2026-11-29T23:14:47-05:00"
+ "pass": true,
+ "at": "2026-11-29T23:22:11-05:00"
 }

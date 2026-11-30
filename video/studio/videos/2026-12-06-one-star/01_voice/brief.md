@@ -27,7 +27,7 @@ Planned Nov 29, 2026 (9:33 pm make run), from the top Ready row of the told bank
 ## Claims and their sources
 | Claim, as said | Source | URL |
 |---|---|---|
-| This was outside Washington, D.C., back in 2012 | JLC, Feb 1, 2014: a Washington-area contractor and a former client, her Fairfax, Va., home; JLC Jan 29, 2014: reviews she posted in 2012 | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
+| This was outside Washington, D.C., back in 2012 | JLC, Feb 1, 2014: a Washington-based contractor and a former client, her Fairfax, Va., home; JLC Jan 29, 2014: reviews she posted in 2012 | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | He'd been working on her house | JLC, Feb 1, 2014: negative online reviews of his work on her Fairfax, Va., home | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | and she ended the job | JLC, Feb 1, 2014: some photos were taken after she ended the contract | https://www.jlconline.com/remodeling/jury-splits-its-verdicts-in-negative-online-review-case_o/ |
 | She went on Yelp and Angie's List and called his work shoddy | JLC, Feb 28, 2014: reviews criticizing his work as shoddy; JLC Jan 29, 2014: on Yelp and Angie's List | https://www.jlconline.com/?p=88681 |

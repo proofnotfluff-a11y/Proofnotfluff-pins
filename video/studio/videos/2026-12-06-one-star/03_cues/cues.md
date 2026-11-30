@@ -1,21 +1,51 @@
-# Cues: <title> (v4 <format>; <date>)
+# Cues: She wrote two reviews, he sued her for $750,000 (v4 told; JLC Remodeling, Jan 2013 to Feb 2014; Nov 29, 2026)
 
-music: rooms <tune>
+music: rooms chase
 
-## hook "<first words>" [sfx: pop]
-Frame 0, close and settled: <the two sides and the stake, 2 to 8 words, as big as fits; two numbers against each other where the story has them>. The first change lands by 0.6 s and the picture changes again by 3 s. The spoken hook is 8 words or fewer.
+## hook "She wrote two bad" [sfx: pop]
+Frame 0, settled: her phone close, two one-star reviews on it, and the plate SUED FOR $750,000. At 0.5 s a plain cut to her close at the kitchen table with the phone; on "remodeler" a plain cut to him close, holding papers; on "seven" the plate $750,000 stamps.
 
-## hook.turn "<words where the outcome lands>" [payoff] [sfx: stamp]
-<the outcome or the answer: by 40% of the runtime (a case uses _templates/v4-case-cues.md: the result waits for 60% or later)>
+## place "This was outside Washington" [sfx: blip]
+Wide: her house on a quiet street, his truck at the curb; the plate 2012.
 
-## how "<words>" [sfx: blip]
-<how it went, one plate per beat, a change at least every 4 s; every row written here exactly as drawn>
+## job "He'd been working on" [sfx: whoosh]
+Inside, half-done work: a torn-up floor and an open wall; he works, she stands with her arms folded; on "ended" she points to the door.
 
-## why "<words>" [sfx: whoosh]
-<the reason or the rule: the owner's payoff>
+## reviews "So she went on" [sfx: blip]
+Close on her phone: a review card fills in one star at a time; on "shoddy" the card shows SHODDY.
 
-## twist "<words>" [sfx: stamp]
-<the second best fact, held back until 70% to 85% of the runtime, said aloud and shown (formats.md "v4", Level-ups)>
+## key "Worse, she wrote that" [sfx: stamp]
+Close on an open jewelry box, empty; on "key" a plain cut to one key on a ring held up close.
 
-## ask "<the closing question>" [sfx: blip]
-<both sides on screen, each with its case and labeled as a kind of person the viewer knows; the caption carries the question; ends 1 s after the last word>
+## thief "He says that line" [sfx: blip]
+Him close, reading the review on his phone, cross; the word THIEF? on a plate above.
+
+## sue "Because of those posts" [sfx: stamp]
+His office: an empty calendar; on "three" the plate LOST $300,000 (HE SAYS); on "court" a plain cut to the courthouse front.
+
+## back "But she didn't back" [sfx: whoosh]
+Her close, arms folded, at the table; on "sued" a second set of papers slides in on her side.
+
+## report "She also reported him" [sfx: blip]
+A state office front; on "arrested" a plain cut to him beside a police car, hands behind his back.
+
+## dropped "though his lawyer says" [sfx: blip]
+The police car drives off empty; the plate CHARGES DROPPED.
+
+## jury "So it came down" [sfx: whoosh]
+The courtroom, wide: two tables, him on one side and her on the other, the jury box between.
+
+## lawyers "His lawyer called her" [sfx: blip]
+His side close: a plate CAMPAIGN; on "terrified" a plain cut to her side close: a plate TO WARN PEOPLE.
+
+## hours "The jury took almost" [sfx: blip]
+A wall clock spinning through hours; the plate 9 HOURS.
+
+## end "They found that both" [payoff] [sfx: stamp]
+The courtroom, both tables; on "defamed" the plate BOTH DEFAMED; on "dollar" two plates land, one each side: $0 and $0.
+
+## down "And here's the part" [sfx: pop]
+Close on her phone: the reviews deleted one by one, the screen empty.
+
+## ask "So who really won" [sfx: blip]
+The split: her on the left with the phone, him on the right with the lawsuit papers. On "wrote" the left label: SHE WROTE IT; on "sued" the right label: HE SUED. Ends 1 s after the last word.

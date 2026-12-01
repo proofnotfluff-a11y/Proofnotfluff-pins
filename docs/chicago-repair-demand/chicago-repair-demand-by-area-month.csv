@@ -942,7 +942,7 @@ community_area_number,community_area,month,Masonry,Porches and exterior stairs,E
 16,Irving Park,2026-08,2,0,0,3,0,2,13
 16,Irving Park,2026-09,6,2,4,0,8,0,37
 16,Irving Park,2026-10,0,1,8,0,8,0,15
-16,Irving Park,2026-11,0,1,21,4,0,0,12
+16,Irving Park,2026-11,0,1,21,4,0,0,13
 17,Dunning,2022-01,0,0,2,0,16,1,14
 17,Dunning,2022-02,1,2,3,1,11,0,13
 17,Dunning,2022-03,3,4,6,0,7,6,34
@@ -1296,7 +1296,7 @@ community_area_number,community_area,month,Masonry,Porches and exterior stairs,E
 22,Logan Square,2026-08,10,5,17,32,4,0,45
 22,Logan Square,2026-09,20,4,48,0,8,10,64
 22,Logan Square,2026-10,2,4,14,0,6,0,29
-22,Logan Square,2026-11,0,1,20,4,7,0,22
+22,Logan Square,2026-11,0,1,20,4,7,0,23
 23,Humboldt Park,2022-01,15,0,7,1,10,0,40
 23,Humboldt Park,2022-02,11,3,11,0,1,0,47
 23,Humboldt Park,2022-03,18,11,8,2,9,1,57
@@ -2417,7 +2417,7 @@ community_area_number,community_area,month,Masonry,Porches and exterior stairs,E
 41,Hyde Park,2026-08,9,6,8,1,14,4,54
 41,Hyde Park,2026-09,2,0,0,0,5,0,7
 41,Hyde Park,2026-10,4,1,3,0,13,0,21
-41,Hyde Park,2026-11,3,0,0,4,3,0,19
+41,Hyde Park,2026-11,3,1,2,4,3,0,21
 42,Woodlawn,2022-01,10,10,10,11,6,5,60
 42,Woodlawn,2022-02,6,4,2,1,7,2,11
 42,Woodlawn,2022-03,8,4,3,1,6,4,26
@@ -4069,7 +4069,7 @@ community_area_number,community_area,month,Masonry,Porches and exterior stairs,E
 69,Greater Grand Crossing,2026-08,11,5,42,4,1,11,101
 69,Greater Grand Crossing,2026-09,20,5,6,2,32,5,72
 69,Greater Grand Crossing,2026-10,13,8,14,0,9,4,63
-69,Greater Grand Crossing,2026-11,14,13,65,6,11,11,79
+69,Greater Grand Crossing,2026-11,14,13,65,6,11,11,82
 70,Ashburn,2022-01,3,4,0,1,7,1,5
 70,Ashburn,2022-02,2,2,6,2,11,2,28
 70,Ashburn,2022-03,0,1,3,0,11,0,2

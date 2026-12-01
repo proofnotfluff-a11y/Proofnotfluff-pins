@@ -7,1201 +7,1255 @@
   {
    "w": "Three",
    "start": 0.0,
-   "end": 0.26,
+   "end": 0.28,
    "take": 1
   },
   {
    "w": "days",
-   "start": 0.26,
-   "end": 0.48,
+   "start": 0.28,
+   "end": 0.5,
    "take": 1
   },
   {
    "w": "before",
-   "start": 0.48,
+   "start": 0.5,
    "end": 0.8,
    "take": 1
   },
   {
    "w": "Christmas,",
    "start": 0.8,
-   "end": 1.34,
+   "end": 1.32,
    "take": 1
   },
   {
    "w": "she",
-   "start": 1.7,
-   "end": 1.9,
+   "start": 1.62,
+   "end": 1.8,
    "take": 1
   },
   {
    "w": "came",
-   "start": 1.9,
-   "end": 2.14,
+   "start": 1.8,
+   "end": 2.0,
    "take": 1
   },
   {
    "w": "home",
-   "start": 2.14,
-   "end": 2.38,
+   "start": 2.0,
+   "end": 2.24,
    "take": 1
   },
   {
    "w": "to",
-   "start": 2.38,
-   "end": 2.58,
+   "start": 2.24,
+   "end": 2.44,
    "take": 1
   },
   {
    "w": "find",
-   "start": 2.58,
-   "end": 2.8,
+   "start": 2.44,
+   "end": 2.64,
    "take": 1
   },
   {
    "w": "her",
-   "start": 2.8,
-   "end": 2.96,
+   "start": 2.64,
+   "end": 2.84,
    "take": 1
   },
   {
    "w": "new",
-   "start": 2.96,
-   "end": 3.24,
+   "start": 2.84,
+   "end": 3.08,
    "take": 1
   },
   {
    "w": "roof",
-   "start": 3.24,
-   "end": 3.6,
+   "start": 3.08,
+   "end": 3.44,
    "take": 1
   },
   {
    "w": "stripped.",
-   "start": 3.6,
-   "end": 4.04,
+   "start": 3.44,
+   "end": 3.84,
    "take": 1
   },
   {
    "w": "Back",
-   "start": 4.8,
-   "end": 5.02,
+   "start": 4.4,
+   "end": 4.6,
    "take": 2
   },
   {
    "w": "in",
-   "start": 5.02,
-   "end": 5.3,
+   "start": 4.6,
+   "end": 4.88,
    "take": 2
   },
   {
    "w": "June,",
-   "start": 5.3,
-   "end": 5.66,
+   "start": 4.88,
+   "end": 5.2,
    "take": 2
   },
   {
    "w": "she",
-   "start": 5.9,
-   "end": 6.0,
+   "start": 5.36,
+   "end": 5.48,
    "take": 2
   },
   {
    "w": "says,",
-   "start": 6.0,
-   "end": 6.36,
+   "start": 5.48,
+   "end": 5.84,
    "take": 2
   },
   {
    "w": "a",
-   "start": 6.82,
-   "end": 6.86,
+   "start": 6.26,
+   "end": 6.3,
    "take": 2
   },
   {
    "w": "Louisiana",
-   "start": 6.86,
-   "end": 7.38,
+   "start": 6.3,
+   "end": 6.82,
    "take": 2
   },
   {
    "w": "roofer",
-   "start": 7.38,
-   "end": 7.94,
+   "start": 6.82,
+   "end": 7.32,
    "take": 2
   },
   {
    "w": "made",
-   "start": 7.94,
-   "end": 8.08,
+   "start": 7.32,
+   "end": 7.48,
    "take": 2
   },
   {
    "w": "a",
-   "start": 8.08,
-   "end": 8.3,
+   "start": 7.48,
+   "end": 7.72,
    "take": 2
   },
   {
-   "w": "spoken",
-   "start": 8.3,
-   "end": 8.64,
+   "w": "verbal",
+   "start": 7.72,
+   "end": 8.0,
    "take": 2
   },
   {
    "w": "deal",
-   "start": 8.64,
-   "end": 9.02,
+   "start": 8.0,
+   "end": 8.34,
    "take": 2
   },
   {
    "w": "to",
-   "start": 9.02,
-   "end": 9.26,
+   "start": 8.34,
+   "end": 8.56,
    "take": 2
   },
   {
    "w": "put",
-   "start": 9.26,
-   "end": 9.42,
+   "start": 8.56,
+   "end": 8.78,
    "take": 2
   },
   {
    "w": "that",
-   "start": 9.42,
-   "end": 9.62,
+   "start": 8.78,
+   "end": 9.0,
    "take": 2
   },
   {
    "w": "roof",
-   "start": 9.62,
-   "end": 9.86,
+   "start": 9.0,
+   "end": 9.22,
    "take": 2
   },
   {
    "w": "on,",
-   "start": 9.86,
-   "end": 10.18,
+   "start": 9.22,
+   "end": 9.56,
    "take": 2
   },
   {
    "w": "and",
-   "start": 10.4,
-   "end": 10.64,
+   "start": 9.74,
+   "end": 10.04,
    "take": 2
   },
   {
    "w": "she'd",
-   "start": 10.64,
-   "end": 10.98,
+   "start": 10.04,
+   "end": 10.36,
    "take": 2
   },
   {
    "w": "pay",
-   "start": 10.98,
-   "end": 11.12,
+   "start": 10.36,
+   "end": 10.5,
    "take": 2
   },
   {
    "w": "him",
-   "start": 11.12,
-   "end": 11.36,
+   "start": 10.5,
+   "end": 10.74,
    "take": 2
   },
   {
    "w": "once",
-   "start": 11.36,
-   "end": 11.64,
+   "start": 10.74,
+   "end": 11.0,
    "take": 2
   },
   {
    "w": "her",
-   "start": 11.64,
-   "end": 11.84,
+   "start": 11.0,
+   "end": 11.18,
    "take": 2
   },
   {
    "w": "insurance",
-   "start": 11.84,
-   "end": 12.26,
+   "start": 11.18,
+   "end": 11.6,
    "take": 2
   },
   {
    "w": "check",
-   "start": 12.26,
-   "end": 12.54,
+   "start": 11.6,
+   "end": 11.86,
    "take": 2
   },
   {
    "w": "came",
-   "start": 12.54,
-   "end": 12.78,
+   "start": 11.86,
+   "end": 12.1,
    "take": 2
   },
   {
    "w": "in.",
-   "start": 12.78,
-   "end": 13.04,
+   "start": 12.1,
+   "end": 12.42,
+   "take": 2
+  },
+  {
+   "w": "The",
+   "start": 13.06,
+   "end": 13.16,
+   "take": 2
+  },
+  {
+   "w": "reports",
+   "start": 13.16,
+   "end": 13.54,
+   "take": 2
+  },
+  {
+   "w": "don't",
+   "start": 13.54,
+   "end": 14.0,
+   "take": 2
+  },
+  {
+   "w": "say",
+   "start": 14.0,
+   "end": 14.2,
+   "take": 2
+  },
+  {
+   "w": "if",
+   "start": 14.2,
+   "end": 14.42,
+   "take": 2
+  },
+  {
+   "w": "that",
+   "start": 14.42,
+   "end": 14.6,
+   "take": 2
+  },
+  {
+   "w": "check",
+   "start": 14.6,
+   "end": 14.84,
+   "take": 2
+  },
+  {
+   "w": "ever",
+   "start": 14.84,
+   "end": 15.04,
+   "take": 2
+  },
+  {
+   "w": "came.",
+   "start": 15.04,
+   "end": 15.4,
    "take": 2
   },
   {
    "w": "But",
-   "start": 13.92,
-   "end": 14.14,
+   "start": 16.4,
+   "end": 16.56,
    "take": 3
   },
   {
    "w": "by",
-   "start": 14.14,
-   "end": 14.42,
+   "start": 16.56,
+   "end": 16.78,
    "take": 3
   },
   {
    "w": "mid-December,",
-   "start": 14.42,
-   "end": 15.1,
+   "start": 16.78,
+   "end": 17.4,
    "take": 3
   },
   {
    "w": "she",
-   "start": 15.28,
-   "end": 15.46,
+   "start": 17.54,
+   "end": 17.72,
    "take": 3
   },
   {
    "w": "says,",
-   "start": 15.46,
-   "end": 15.8,
+   "start": 17.72,
+   "end": 18.04,
    "take": 3
   },
   {
    "w": "he",
-   "start": 16.22,
-   "end": 16.34,
+   "start": 18.48,
+   "end": 18.6,
    "take": 3
   },
   {
    "w": "wanted",
-   "start": 16.34,
-   "end": 16.58,
+   "start": 18.6,
+   "end": 18.86,
    "take": 3
   },
   {
    "w": "all",
-   "start": 16.58,
-   "end": 16.96,
+   "start": 18.86,
+   "end": 19.26,
    "take": 3
   },
   {
    "w": "of",
-   "start": 16.96,
-   "end": 17.12,
-   "take": 3
-  },
-  {
-   "w": "his",
-   "start": 17.12,
-   "end": 17.24,
-   "take": 3
-  },
-  {
-   "w": "money.",
-   "start": 17.24,
-   "end": 17.56,
-   "take": 3
-  },
-  {
-   "w": "She",
-   "start": 18.2,
-   "end": 18.32,
-   "take": 3
-  },
-  {
-   "w": "couldn't",
-   "start": 18.32,
-   "end": 18.64,
-   "take": 3
-  },
-  {
-   "w": "pay",
-   "start": 18.64,
-   "end": 18.8,
-   "take": 3
-  },
-  {
-   "w": "it",
-   "start": 18.8,
-   "end": 18.94,
-   "take": 3
-  },
-  {
-   "w": "at",
-   "start": 18.94,
-   "end": 19.08,
-   "take": 3
-  },
-  {
-   "w": "once,",
-   "start": 19.08,
+   "start": 19.26,
    "end": 19.42,
    "take": 3
   },
   {
-   "w": "so",
-   "start": 19.64,
-   "end": 19.9,
+   "w": "his",
+   "start": 19.42,
+   "end": 19.56,
    "take": 3
   },
   {
-   "w": "she",
-   "start": 19.9,
-   "end": 20.22,
+   "w": "money.",
+   "start": 19.56,
+   "end": 19.84,
    "take": 3
   },
   {
-   "w": "offered",
-   "start": 20.22,
-   "end": 20.46,
+   "w": "She",
+   "start": 20.52,
+   "end": 20.66,
    "take": 3
   },
   {
-   "w": "to",
-   "start": 20.46,
-   "end": 20.62,
+   "w": "couldn't",
+   "start": 20.66,
+   "end": 20.98,
    "take": 3
   },
   {
    "w": "pay",
-   "start": 20.62,
-   "end": 20.82,
+   "start": 20.98,
+   "end": 21.16,
    "take": 3
   },
   {
-   "w": "in",
-   "start": 20.82,
-   "end": 20.94,
+   "w": "it",
+   "start": 21.16,
+   "end": 21.26,
    "take": 3
   },
   {
-   "w": "parts.",
-   "start": 20.94,
-   "end": 21.38,
+   "w": "at",
+   "start": 21.26,
+   "end": 21.4,
    "take": 3
   },
   {
-   "w": "He",
-   "start": 22.0,
-   "end": 22.1,
+   "w": "once,",
+   "start": 21.4,
+   "end": 21.76,
    "take": 3
   },
   {
-   "w": "turned",
-   "start": 22.1,
-   "end": 22.32,
+   "w": "so",
+   "start": 22.06,
+   "end": 22.3,
    "take": 3
   },
   {
-   "w": "that",
-   "start": 22.32,
+   "w": "she",
+   "start": 22.3,
    "end": 22.54,
    "take": 3
   },
   {
-   "w": "down,",
+   "w": "offered",
    "start": 22.54,
-   "end": 22.9,
+   "end": 22.8,
    "take": 3
   },
   {
-   "w": "she",
-   "start": 23.02,
-   "end": 23.16,
+   "w": "to",
+   "start": 22.8,
+   "end": 22.96,
    "take": 3
   },
   {
-   "w": "says,",
-   "start": 23.16,
-   "end": 23.48,
+   "w": "pay",
+   "start": 22.96,
+   "end": 23.18,
    "take": 3
   },
   {
-   "w": "and",
-   "start": 23.9,
-   "end": 23.98,
+   "w": "in",
+   "start": 23.18,
+   "end": 23.28,
    "take": 3
   },
   {
-   "w": "warned",
-   "start": 23.98,
-   "end": 24.28,
+   "w": "parts.",
+   "start": 23.28,
+   "end": 23.7,
    "take": 3
   },
   {
-   "w": "her",
-   "start": 24.28,
-   "end": 24.52,
+   "w": "He",
+   "start": 24.38,
+   "end": 24.48,
    "take": 3
   },
   {
-   "w": "that",
-   "start": 24.52,
+   "w": "turned",
+   "start": 24.48,
    "end": 24.74,
    "take": 3
   },
   {
-   "w": "if",
+   "w": "that",
    "start": 24.74,
-   "end": 24.88,
+   "end": 24.94,
+   "take": 3
+  },
+  {
+   "w": "down,",
+   "start": 24.94,
+   "end": 25.32,
    "take": 3
   },
   {
    "w": "she",
-   "start": 24.88,
-   "end": 25.08,
+   "start": 25.44,
+   "end": 25.56,
+   "take": 3
+  },
+  {
+   "w": "says,",
+   "start": 25.56,
+   "end": 25.88,
+   "take": 3
+  },
+  {
+   "w": "and",
+   "start": 26.28,
+   "end": 26.4,
+   "take": 3
+  },
+  {
+   "w": "warned",
+   "start": 26.4,
+   "end": 26.7,
+   "take": 3
+  },
+  {
+   "w": "her",
+   "start": 26.7,
+   "end": 26.94,
+   "take": 3
+  },
+  {
+   "w": "that",
+   "start": 26.94,
+   "end": 27.22,
+   "take": 3
+  },
+  {
+   "w": "if",
+   "start": 27.22,
+   "end": 27.42,
+   "take": 3
+  },
+  {
+   "w": "she",
+   "start": 27.42,
+   "end": 27.62,
    "take": 3
   },
   {
    "w": "didn't",
-   "start": 25.08,
-   "end": 25.48,
+   "start": 27.62,
+   "end": 28.04,
    "take": 3
   },
   {
    "w": "pay,",
-   "start": 25.48,
-   "end": 25.7,
+   "start": 28.04,
+   "end": 28.26,
    "take": 3
   },
   {
    "w": "he'd",
-   "start": 26.12,
-   "end": 26.42,
+   "start": 28.7,
+   "end": 29.0,
    "take": 3
   },
   {
    "w": "take",
-   "start": 26.42,
-   "end": 26.58,
+   "start": 29.0,
+   "end": 29.16,
    "take": 3
   },
   {
    "w": "the",
-   "start": 26.58,
-   "end": 26.8,
+   "start": 29.16,
+   "end": 29.36,
    "take": 3
   },
   {
    "w": "roof,",
-   "start": 26.8,
-   "end": 27.08,
+   "start": 29.36,
+   "end": 29.66,
    "take": 3
   },
   {
    "w": "and",
-   "start": 27.08,
-   "end": 27.58,
+   "start": 29.66,
+   "end": 30.14,
    "take": 3
   },
   {
    "w": "the",
-   "start": 27.58,
-   "end": 27.78,
+   "start": 30.14,
+   "end": 30.38,
    "take": 3
   },
   {
    "w": "rain",
-   "start": 27.78,
-   "end": 27.96,
+   "start": 30.38,
+   "end": 30.56,
    "take": 3
   },
   {
    "w": "would",
-   "start": 27.96,
-   "end": 28.14,
+   "start": 30.56,
+   "end": 30.76,
    "take": 3
   },
   {
    "w": "get",
-   "start": 28.14,
-   "end": 28.3,
+   "start": 30.76,
+   "end": 30.92,
    "take": 3
   },
   {
    "w": "in.",
-   "start": 28.3,
-   "end": 28.56,
+   "start": 30.92,
+   "end": 31.16,
    "take": 3
   },
   {
    "w": "So",
-   "start": 29.44,
-   "end": 29.62,
+   "start": 32.08,
+   "end": 32.28,
    "take": 4
   },
   {
    "w": "that",
-   "start": 29.62,
-   "end": 29.8,
-   "take": 4
-  },
-  {
-   "w": "day,",
-   "start": 29.8,
-   "end": 30.16,
-   "take": 4
-  },
-  {
-   "w": "the",
-   "start": 30.54,
-   "end": 30.6,
-   "take": 4
-  },
-  {
-   "w": "shingles",
-   "start": 30.6,
-   "end": 30.96,
-   "take": 4
-  },
-  {
-   "w": "were",
-   "start": 30.96,
-   "end": 31.1,
-   "take": 4
-  },
-  {
-   "w": "gone,",
-   "start": 31.1,
-   "end": 31.5,
-   "take": 4
-  },
-  {
-   "w": "and",
-   "start": 31.94,
-   "end": 32.12,
-   "take": 4
-  },
-  {
-   "w": "so",
-   "start": 32.12,
-   "end": 32.32,
-   "take": 4
-  },
-  {
-   "w": "was",
-   "start": 32.32,
+   "start": 32.28,
    "end": 32.52,
    "take": 4
   },
   {
-   "w": "the",
+   "w": "day,",
    "start": 32.52,
-   "end": 32.68,
+   "end": 32.88,
    "take": 4
   },
   {
-   "w": "roofing",
-   "start": 32.68,
-   "end": 33.06,
+   "w": "the",
+   "start": 33.22,
+   "end": 33.3,
    "take": 4
   },
   {
-   "w": "paper",
-   "start": 33.06,
-   "end": 33.28,
+   "w": "shingles",
+   "start": 33.3,
+   "end": 33.68,
    "take": 4
   },
   {
-   "w": "under",
-   "start": 33.28,
-   "end": 33.56,
-   "take": 4
-  },
-  {
-   "w": "them.",
-   "start": 33.56,
+   "w": "were",
+   "start": 33.68,
    "end": 33.84,
    "take": 4
   },
   {
+   "w": "gone,",
+   "start": 33.84,
+   "end": 34.22,
+   "take": 4
+  },
+  {
+   "w": "and",
+   "start": 34.64,
+   "end": 34.76,
+   "take": 4
+  },
+  {
+   "w": "so",
+   "start": 34.76,
+   "end": 34.96,
+   "take": 4
+  },
+  {
+   "w": "was",
+   "start": 34.96,
+   "end": 35.16,
+   "take": 4
+  },
+  {
+   "w": "the",
+   "start": 35.16,
+   "end": 35.34,
+   "take": 4
+  },
+  {
+   "w": "roofing",
+   "start": 35.34,
+   "end": 35.72,
+   "take": 4
+  },
+  {
+   "w": "paper",
+   "start": 35.72,
+   "end": 35.96,
+   "take": 4
+  },
+  {
+   "w": "under",
+   "start": 35.96,
+   "end": 36.22,
+   "take": 4
+  },
+  {
+   "w": "them.",
+   "start": 36.22,
+   "end": 36.52,
+   "take": 4
+  },
+  {
    "w": "She",
-   "start": 34.32,
-   "end": 34.44,
+   "start": 37.1,
+   "end": 37.22,
    "take": 4
   },
   {
    "w": "had",
-   "start": 34.44,
-   "end": 34.62,
+   "start": 37.22,
+   "end": 37.4,
    "take": 4
   },
   {
    "w": "no",
-   "start": 34.62,
-   "end": 34.9,
+   "start": 37.4,
+   "end": 37.7,
    "take": 4
   },
   {
    "w": "way",
-   "start": 34.9,
-   "end": 35.12,
+   "start": 37.7,
+   "end": 37.92,
    "take": 4
   },
   {
    "w": "to",
-   "start": 35.12,
-   "end": 35.3,
+   "start": 37.92,
+   "end": 38.1,
    "take": 4
   },
   {
    "w": "cover",
-   "start": 35.3,
-   "end": 35.54,
+   "start": 38.1,
+   "end": 38.32,
    "take": 4
   },
   {
    "w": "it.",
-   "start": 35.54,
-   "end": 35.78,
+   "start": 38.32,
+   "end": 38.58,
    "take": 4
   },
   {
    "w": "When",
-   "start": 36.18,
-   "end": 36.3,
+   "start": 39.08,
+   "end": 39.2,
    "take": 4
   },
   {
    "w": "the",
-   "start": 36.3,
-   "end": 36.42,
+   "start": 39.2,
+   "end": 39.32,
    "take": 4
   },
   {
    "w": "rain",
-   "start": 36.42,
-   "end": 36.64,
+   "start": 39.32,
+   "end": 39.54,
    "take": 4
   },
   {
    "w": "came,",
-   "start": 36.64,
-   "end": 36.98,
+   "start": 39.54,
+   "end": 39.88,
    "take": 4
   },
   {
    "w": "it",
-   "start": 37.36,
-   "end": 37.42,
+   "start": 40.3,
+   "end": 40.38,
    "take": 4
   },
   {
    "w": "soaked",
-   "start": 37.42,
-   "end": 37.8,
+   "start": 40.38,
+   "end": 40.78,
    "take": 4
   },
   {
    "w": "her",
-   "start": 37.8,
-   "end": 38.02,
+   "start": 40.78,
+   "end": 40.98,
    "take": 4
   },
   {
    "w": "ceiling",
-   "start": 38.02,
-   "end": 38.44,
+   "start": 40.98,
+   "end": 41.4,
    "take": 4
   },
   {
    "w": "and",
-   "start": 38.44,
-   "end": 38.88,
+   "start": 41.4,
+   "end": 41.86,
    "take": 4
   },
   {
    "w": "her",
-   "start": 38.88,
-   "end": 39.08,
+   "start": 41.86,
+   "end": 42.08,
    "take": 4
   },
   {
    "w": "furniture,",
-   "start": 39.08,
-   "end": 39.52,
+   "start": 42.08,
+   "end": 42.54,
    "take": 4
   },
   {
    "w": "eleven",
-   "start": 40.22,
-   "end": 40.556,
+   "start": 43.26,
+   "end": 43.588,
    "take": 4
   },
   {
    "w": "thousand",
-   "start": 40.556,
-   "end": 40.892,
+   "start": 43.588,
+   "end": 43.916,
    "take": 4
   },
   {
    "w": "five",
-   "start": 40.892,
-   "end": 41.228,
+   "start": 43.916,
+   "end": 44.244,
    "take": 4
   },
   {
    "w": "hundred",
-   "start": 41.228,
-   "end": 41.564,
+   "start": 44.244,
+   "end": 44.572,
    "take": 4
   },
   {
    "w": "dollars",
-   "start": 41.564,
-   "end": 41.9,
+   "start": 44.572,
+   "end": 44.9,
    "take": 4
   },
   {
    "w": "of",
-   "start": 41.9,
-   "end": 42.38,
+   "start": 44.9,
+   "end": 45.42,
    "take": 4
   },
   {
    "w": "damage,",
-   "start": 42.38,
-   "end": 42.84,
+   "start": 45.42,
+   "end": 45.88,
    "take": 4
   },
   {
    "w": "by",
-   "start": 42.84,
-   "end": 43.14,
-   "take": 4
-  },
-  {
-   "w": "the",
-   "start": 43.14,
-   "end": 43.3,
-   "take": 4
-  },
-  {
-   "w": "local",
-   "start": 43.3,
-   "end": 43.52,
-   "take": 4
-  },
-  {
-   "w": "paper's",
-   "start": 43.52,
-   "end": 43.9,
-   "take": 4
-  },
-  {
-   "w": "count.",
-   "start": 43.9,
-   "end": 44.18,
-   "take": 4
-  },
-  {
-   "w": "More",
-   "start": 44.96,
-   "end": 45.16,
-   "take": 5
-  },
-  {
-   "w": "than",
-   "start": 45.16,
-   "end": 45.32,
-   "take": 5
-  },
-  {
-   "w": "a",
-   "start": 45.32,
-   "end": 45.54,
-   "take": 5
-  },
-  {
-   "w": "year",
-   "start": 45.54,
-   "end": 45.8,
-   "take": 5
-  },
-  {
-   "w": "after",
-   "start": 45.8,
+   "start": 45.88,
    "end": 46.18,
-   "take": 5
+   "take": 4
   },
   {
    "w": "the",
    "start": 46.18,
-   "end": 46.3,
+   "end": 46.36,
+   "take": 4
+  },
+  {
+   "w": "local",
+   "start": 46.36,
+   "end": 46.58,
+   "take": 4
+  },
+  {
+   "w": "paper's",
+   "start": 46.58,
+   "end": 46.94,
+   "take": 4
+  },
+  {
+   "w": "count.",
+   "start": 46.94,
+   "end": 47.24,
+   "take": 4
+  },
+  {
+   "w": "More",
+   "start": 48.08,
+   "end": 48.28,
    "take": 5
   },
   {
-   "w": "shingles",
-   "start": 46.3,
-   "end": 46.72,
-   "take": 5
-  },
-  {
-   "w": "came",
-   "start": 46.72,
-   "end": 46.92,
-   "take": 5
-  },
-  {
-   "w": "off,",
-   "start": 46.92,
-   "end": 47.32,
-   "take": 5
-  },
-  {
-   "w": "deputies",
-   "start": 47.7,
-   "end": 47.98,
-   "take": 5
-  },
-  {
-   "w": "arrested",
-   "start": 47.98,
-   "end": 48.46,
-   "take": 5
-  },
-  {
-   "w": "him",
-   "start": 48.46,
-   "end": 48.7,
-   "take": 5
-  },
-  {
-   "w": "on",
-   "start": 48.7,
-   "end": 48.9,
-   "take": 5
-  },
-  {
-   "w": "two",
-   "start": 48.9,
-   "end": 49.22,
-   "take": 5
-  },
-  {
-   "w": "misdemeanor",
-   "start": 49.22,
-   "end": 49.74,
-   "take": 5
-  },
-  {
-   "w": "charges,",
-   "start": 49.74,
-   "end": 50.32,
-   "take": 5
-  },
-  {
-   "w": "and",
-   "start": 50.7,
-   "end": 50.76,
-   "take": 5
-  },
-  {
-   "w": "he",
-   "start": 50.76,
-   "end": 50.86,
-   "take": 5
-  },
-  {
-   "w": "posted",
-   "start": 50.86,
-   "end": 51.2,
+   "w": "than",
+   "start": 48.28,
+   "end": 48.44,
    "take": 5
   },
   {
    "w": "a",
-   "start": 51.2,
-   "end": 51.48,
+   "start": 48.44,
+   "end": 48.6,
+   "take": 5
+  },
+  {
+   "w": "year",
+   "start": 48.6,
+   "end": 48.9,
+   "take": 5
+  },
+  {
+   "w": "after",
+   "start": 48.9,
+   "end": 49.26,
+   "take": 5
+  },
+  {
+   "w": "the",
+   "start": 49.26,
+   "end": 49.4,
+   "take": 5
+  },
+  {
+   "w": "shingles",
+   "start": 49.4,
+   "end": 49.78,
+   "take": 5
+  },
+  {
+   "w": "came",
+   "start": 49.78,
+   "end": 49.98,
+   "take": 5
+  },
+  {
+   "w": "off,",
+   "start": 49.98,
+   "end": 50.38,
+   "take": 5
+  },
+  {
+   "w": "deputies",
+   "start": 50.72,
+   "end": 51.0,
+   "take": 5
+  },
+  {
+   "w": "arrested",
+   "start": 51.0,
+   "end": 51.5,
+   "take": 5
+  },
+  {
+   "w": "him",
+   "start": 51.5,
+   "end": 51.74,
+   "take": 5
+  },
+  {
+   "w": "on",
+   "start": 51.74,
+   "end": 51.94,
+   "take": 5
+  },
+  {
+   "w": "two",
+   "start": 51.94,
+   "end": 52.26,
+   "take": 5
+  },
+  {
+   "w": "misdemeanor",
+   "start": 52.26,
+   "end": 52.78,
+   "take": 5
+  },
+  {
+   "w": "charges,",
+   "start": 52.78,
+   "end": 53.36,
+   "take": 5
+  },
+  {
+   "w": "and",
+   "start": 53.36,
+   "end": 53.8,
+   "take": 5
+  },
+  {
+   "w": "he",
+   "start": 53.8,
+   "end": 53.92,
+   "take": 5
+  },
+  {
+   "w": "posted",
+   "start": 53.92,
+   "end": 54.24,
+   "take": 5
+  },
+  {
+   "w": "a",
+   "start": 54.24,
+   "end": 54.52,
    "take": 5
   },
   {
    "w": "forty-five",
-   "start": 51.48,
-   "end": 51.984,
+   "start": 54.52,
+   "end": 55.024,
    "take": 5
   },
   {
    "w": "hundred",
-   "start": 51.984,
-   "end": 52.152,
+   "start": 55.024,
+   "end": 55.192,
    "take": 5
   },
   {
    "w": "dollar",
-   "start": 52.152,
-   "end": 52.32,
+   "start": 55.192,
+   "end": 55.36,
    "take": 5
   },
   {
    "w": "bond.",
-   "start": 52.32,
-   "end": 52.9,
+   "start": 55.36,
+   "end": 55.94,
    "take": 5
   },
   {
    "w": "But",
-   "start": 53.84,
-   "end": 54.02,
+   "start": 56.96,
+   "end": 57.1,
    "take": 6
   },
   {
    "w": "he",
-   "start": 54.02,
-   "end": 54.2,
+   "start": 57.1,
+   "end": 57.26,
    "take": 6
   },
   {
    "w": "tells",
-   "start": 54.2,
-   "end": 54.46,
+   "start": 57.26,
+   "end": 57.52,
    "take": 6
   },
   {
    "w": "it",
-   "start": 54.46,
-   "end": 54.66,
+   "start": 57.52,
+   "end": 57.72,
    "take": 6
   },
   {
    "w": "differently.",
-   "start": 54.66,
-   "end": 55.06,
+   "start": 57.72,
+   "end": 58.14,
    "take": 6
   },
   {
    "w": "He",
-   "start": 55.8,
-   "end": 55.88,
+   "start": 58.8,
+   "end": 58.92,
    "take": 6
   },
   {
    "w": "calls",
-   "start": 55.88,
-   "end": 56.14,
+   "start": 58.92,
+   "end": 59.18,
    "take": 6
   },
   {
    "w": "her",
-   "start": 56.14,
-   "end": 56.32,
+   "start": 59.18,
+   "end": 59.36,
    "take": 6
   },
   {
    "w": "story",
-   "start": 56.32,
-   "end": 56.68,
+   "start": 59.36,
+   "end": 59.72,
    "take": 6
   },
   {
    "w": "hogwash,",
-   "start": 56.68,
-   "end": 57.4,
+   "start": 59.72,
+   "end": 60.5,
    "take": 6
   },
   {
    "w": "and",
-   "start": 57.8,
-   "end": 57.88,
+   "start": 60.84,
+   "end": 61.02,
    "take": 6
   },
   {
    "w": "he",
-   "start": 57.88,
-   "end": 58.0,
+   "start": 61.02,
+   "end": 61.16,
    "take": 6
   },
   {
    "w": "says",
-   "start": 58.0,
-   "end": 58.22,
+   "start": 61.16,
+   "end": 61.38,
    "take": 6
   },
   {
    "w": "he's",
-   "start": 58.22,
-   "end": 58.68,
+   "start": 61.38,
+   "end": 61.8,
    "take": 6
   },
   {
    "w": "the",
-   "start": 58.68,
-   "end": 58.78,
+   "start": 61.8,
+   "end": 61.92,
    "take": 6
   },
   {
    "w": "one",
-   "start": 58.78,
-   "end": 58.98,
+   "start": 61.92,
+   "end": 62.1,
    "take": 6
   },
   {
    "w": "who",
-   "start": 58.98,
-   "end": 59.14,
+   "start": 62.1,
+   "end": 62.26,
    "take": 6
   },
   {
    "w": "got",
-   "start": 59.14,
-   "end": 59.32,
+   "start": 62.26,
+   "end": 62.44,
    "take": 6
   },
   {
    "w": "scammed.",
-   "start": 59.32,
-   "end": 59.88,
+   "start": 62.44,
+   "end": 62.92,
    "take": 6
   },
   {
    "w": "The",
-   "start": 60.64,
-   "end": 60.72,
+   "start": 63.6,
+   "end": 63.68,
    "take": 6
   },
   {
    "w": "reports",
-   "start": 60.72,
-   "end": 61.12,
+   "start": 63.68,
+   "end": 64.08,
    "take": 6
   },
   {
    "w": "stop",
-   "start": 61.12,
-   "end": 61.54,
+   "start": 64.08,
+   "end": 64.44,
    "take": 6
   },
   {
    "w": "there.",
-   "start": 61.54,
-   "end": 61.88,
+   "start": 64.44,
+   "end": 64.76,
    "take": 6
   },
   {
    "w": "So",
-   "start": 62.88,
-   "end": 63.12,
+   "start": 65.68,
+   "end": 65.88,
    "take": 7
   },
   {
    "w": "who",
-   "start": 63.12,
-   "end": 63.44,
+   "start": 65.88,
+   "end": 66.06,
    "take": 7
   },
   {
    "w": "was",
-   "start": 63.44,
-   "end": 63.64,
+   "start": 66.06,
+   "end": 66.24,
    "take": 7
   },
   {
    "w": "more",
-   "start": 63.64,
-   "end": 63.88,
+   "start": 66.24,
+   "end": 66.46,
    "take": 7
   },
   {
    "w": "wrong:",
-   "start": 63.88,
-   "end": 64.26,
+   "start": 66.46,
+   "end": 66.84,
    "take": 7
   },
   {
    "w": "the",
-   "start": 64.86,
-   "end": 64.92,
+   "start": 67.4,
+   "end": 67.48,
    "take": 7
   },
   {
    "w": "homeowner",
-   "start": 64.92,
-   "end": 65.38,
+   "start": 67.48,
+   "end": 67.92,
    "take": 7
   },
   {
    "w": "who",
-   "start": 65.38,
-   "end": 65.66,
+   "start": 67.92,
+   "end": 68.18,
    "take": 7
   },
   {
    "w": "couldn't",
-   "start": 65.66,
-   "end": 66.02,
+   "start": 68.18,
+   "end": 68.58,
    "take": 7
   },
   {
    "w": "pay",
-   "start": 66.02,
-   "end": 66.18,
+   "start": 68.58,
+   "end": 68.74,
    "take": 7
   },
   {
    "w": "in",
-   "start": 66.18,
-   "end": 66.3,
+   "start": 68.74,
+   "end": 68.86,
    "take": 7
   },
   {
    "w": "full,",
-   "start": 66.3,
-   "end": 66.64,
+   "start": 68.86,
+   "end": 69.2,
    "take": 7
   },
   {
    "w": "or",
-   "start": 67.02,
-   "end": 67.3,
+   "start": 69.58,
+   "end": 69.84,
    "take": 7
   },
   {
    "w": "the",
-   "start": 67.3,
-   "end": 67.44,
+   "start": 69.84,
+   "end": 69.98,
    "take": 7
   },
   {
    "w": "roofer",
-   "start": 67.44,
-   "end": 67.9,
+   "start": 69.98,
+   "end": 70.48,
    "take": 7
   },
   {
    "w": "charged",
-   "start": 67.9,
-   "end": 68.32,
+   "start": 70.48,
+   "end": 70.9,
    "take": 7
   },
   {
    "w": "with",
-   "start": 68.32,
-   "end": 68.54,
+   "start": 70.9,
+   "end": 71.14,
    "take": 7
   },
   {
    "w": "stripping",
-   "start": 68.54,
-   "end": 68.94,
+   "start": 71.14,
+   "end": 71.54,
    "take": 7
   },
   {
    "w": "her",
-   "start": 68.94,
-   "end": 69.18,
+   "start": 71.54,
+   "end": 71.76,
    "take": 7
   },
   {
    "w": "roof?",
-   "start": 69.18,
-   "end": 69.46,
+   "start": 71.76,
+   "end": 72.04,
    "take": 7
   }
  ],
@@ -1209,1229 +1263,1283 @@
   {
    "n": 1,
    "start": 0.0,
-   "end": 4.48,
-   "wpm": 174
+   "end": 4.08,
+   "wpm": 191
   },
   {
    "n": 2,
-   "start": 4.8,
-   "end": 13.6,
-   "wpm": 184
+   "start": 4.4,
+   "end": 16.08,
+   "wpm": 185
   },
   {
    "n": 3,
-   "start": 13.92,
-   "end": 29.12,
-   "wpm": 189
+   "start": 16.4,
+   "end": 31.76,
+   "wpm": 188
   },
   {
    "n": 4,
-   "start": 29.44,
-   "end": 44.64,
-   "wpm": 178
+   "start": 32.08,
+   "end": 47.76,
+   "wpm": 172
   },
   {
    "n": 5,
-   "start": 44.96,
-   "end": 53.52,
+   "start": 48.08,
+   "end": 56.64,
    "wpm": 168
   },
   {
    "n": 6,
-   "start": 53.84,
-   "end": 62.56,
-   "wpm": 158
+   "start": 56.96,
+   "end": 65.36,
+   "wpm": 164
   },
   {
    "n": 7,
-   "start": 62.88,
-   "end": 69.76,
-   "wpm": 174
+   "start": 65.68,
+   "end": 72.32,
+   "wpm": 181
   }
  ],
  "flags": [],
- "end": 69.46,
+ "end": 72.04,
  "heard": [
   {
    "w": "Three",
    "start": 0.0,
-   "end": 0.26,
-   "p": 0.944
+   "end": 0.28,
+   "p": 0.936
   },
   {
    "w": "days",
-   "start": 0.26,
-   "end": 0.48,
+   "start": 0.28,
+   "end": 0.5,
    "p": 0.998
   },
   {
    "w": "before",
-   "start": 0.48,
+   "start": 0.5,
    "end": 0.8,
    "p": 0.999
   },
   {
    "w": "Christmas,",
    "start": 0.8,
-   "end": 1.34,
-   "p": 0.994
+   "end": 1.32,
+   "p": 0.992
   },
   {
    "w": "she",
-   "start": 1.7,
-   "end": 1.9,
-   "p": 0.997
+   "start": 1.62,
+   "end": 1.8,
+   "p": 0.996
   },
   {
    "w": "came",
-   "start": 1.9,
-   "end": 2.14,
-   "p": 0.997
-  },
-  {
-   "w": "home",
-   "start": 2.14,
-   "end": 2.38,
-   "p": 0.996
-  },
-  {
-   "w": "to",
-   "start": 2.38,
-   "end": 2.58,
+   "start": 1.8,
+   "end": 2.0,
    "p": 0.998
   },
   {
-   "w": "find",
-   "start": 2.58,
-   "end": 2.8,
-   "p": 0.996
-  },
-  {
-   "w": "her",
-   "start": 2.8,
-   "end": 2.96,
+   "w": "home",
+   "start": 2.0,
+   "end": 2.24,
    "p": 0.997
   },
   {
+   "w": "to",
+   "start": 2.24,
+   "end": 2.44,
+   "p": 0.999
+  },
+  {
+   "w": "find",
+   "start": 2.44,
+   "end": 2.64,
+   "p": 0.997
+  },
+  {
+   "w": "her",
+   "start": 2.64,
+   "end": 2.84,
+   "p": 0.996
+  },
+  {
    "w": "new",
-   "start": 2.96,
-   "end": 3.24,
+   "start": 2.84,
+   "end": 3.08,
    "p": 0.999
   },
   {
    "w": "roof",
-   "start": 3.24,
-   "end": 3.6,
-   "p": 0.994
+   "start": 3.08,
+   "end": 3.44,
+   "p": 0.992
   },
   {
    "w": "stripped.",
-   "start": 3.6,
-   "end": 4.04,
-   "p": 0.987
+   "start": 3.44,
+   "end": 3.84,
+   "p": 0.955
   },
   {
    "w": "Back",
-   "start": 4.8,
-   "end": 5.02,
-   "p": 0.91
+   "start": 4.4,
+   "end": 4.6,
+   "p": 0.839
   },
   {
    "w": "in",
-   "start": 5.02,
-   "end": 5.3,
+   "start": 4.6,
+   "end": 4.88,
    "p": 0.998
   },
   {
    "w": "June,",
-   "start": 5.3,
-   "end": 5.66,
-   "p": 0.996
+   "start": 4.88,
+   "end": 5.2,
+   "p": 0.997
   },
   {
    "w": "she",
-   "start": 5.9,
-   "end": 6.0,
-   "p": 0.964
+   "start": 5.36,
+   "end": 5.48,
+   "p": 0.979
   },
   {
    "w": "says,",
-   "start": 6.0,
-   "end": 6.36,
+   "start": 5.48,
+   "end": 5.84,
    "p": 0.993
   },
   {
    "w": "a",
-   "start": 6.82,
-   "end": 6.86,
-   "p": 0.978
+   "start": 6.26,
+   "end": 6.3,
+   "p": 0.962
   },
   {
    "w": "Louisiana",
-   "start": 6.86,
-   "end": 7.38,
+   "start": 6.3,
+   "end": 6.82,
    "p": 0.997
   },
   {
    "w": "roofer",
-   "start": 7.38,
-   "end": 7.94,
-   "p": 0.983
+   "start": 6.82,
+   "end": 7.32,
+   "p": 0.978
   },
   {
    "w": "made",
-   "start": 7.94,
-   "end": 8.08,
-   "p": 0.995
+   "start": 7.32,
+   "end": 7.48,
+   "p": 0.992
   },
   {
    "w": "a",
-   "start": 8.08,
-   "end": 8.3,
-   "p": 0.999
+   "start": 7.48,
+   "end": 7.72,
+   "p": 0.997
   },
   {
-   "w": "spoken",
-   "start": 8.3,
-   "end": 8.64,
-   "p": 0.944
+   "w": "verbal",
+   "start": 7.72,
+   "end": 8.0,
+   "p": 0.989
   },
   {
    "w": "deal",
-   "start": 8.64,
-   "end": 9.02,
-   "p": 0.996
+   "start": 8.0,
+   "end": 8.34,
+   "p": 0.998
   },
   {
    "w": "to",
-   "start": 9.02,
-   "end": 9.26,
-   "p": 0.996
+   "start": 8.34,
+   "end": 8.56,
+   "p": 0.997
   },
   {
    "w": "put",
-   "start": 9.26,
-   "end": 9.42,
+   "start": 8.56,
+   "end": 8.78,
    "p": 0.998
   },
   {
    "w": "that",
-   "start": 9.42,
-   "end": 9.62,
-   "p": 0.951
+   "start": 8.78,
+   "end": 9.0,
+   "p": 0.964
   },
   {
    "w": "roof",
-   "start": 9.62,
-   "end": 9.86,
+   "start": 9.0,
+   "end": 9.22,
    "p": 0.999
   },
   {
    "w": "on,",
-   "start": 9.86,
-   "end": 10.18,
-   "p": 0.998
+   "start": 9.22,
+   "end": 9.56,
+   "p": 0.997
   },
   {
    "w": "and",
-   "start": 10.4,
-   "end": 10.64,
+   "start": 9.74,
+   "end": 10.04,
    "p": 0.997
   },
   {
    "w": "she'd",
-   "start": 10.64,
-   "end": 10.98,
-   "p": 0.989
+   "start": 10.04,
+   "end": 10.36,
+   "p": 0.987
   },
   {
    "w": "pay",
-   "start": 10.98,
-   "end": 11.12,
-   "p": 0.997
+   "start": 10.36,
+   "end": 10.5,
+   "p": 0.998
   },
   {
    "w": "him",
-   "start": 11.12,
-   "end": 11.36,
-   "p": 0.997
+   "start": 10.5,
+   "end": 10.74,
+   "p": 0.998
   },
   {
    "w": "once",
-   "start": 11.36,
-   "end": 11.64,
-   "p": 0.995
+   "start": 10.74,
+   "end": 11.0,
+   "p": 0.996
   },
   {
    "w": "her",
-   "start": 11.64,
-   "end": 11.84,
+   "start": 11.0,
+   "end": 11.18,
    "p": 0.996
   },
   {
    "w": "insurance",
-   "start": 11.84,
-   "end": 12.26,
-   "p": 0.999
+   "start": 11.18,
+   "end": 11.6,
+   "p": 1.0
   },
   {
    "w": "check",
-   "start": 12.26,
-   "end": 12.54,
-   "p": 0.984
+   "start": 11.6,
+   "end": 11.86,
+   "p": 0.99
   },
   {
    "w": "came",
-   "start": 12.54,
-   "end": 12.78,
-   "p": 0.997
-  },
-  {
-   "w": "in.",
-   "start": 12.78,
-   "end": 13.04,
+   "start": 11.86,
+   "end": 12.1,
    "p": 0.998
   },
   {
+   "w": "in.",
+   "start": 12.1,
+   "end": 12.42,
+   "p": 0.997
+  },
+  {
+   "w": "The",
+   "start": 13.06,
+   "end": 13.16,
+   "p": 0.996
+  },
+  {
+   "w": "reports",
+   "start": 13.16,
+   "end": 13.54,
+   "p": 0.995
+  },
+  {
+   "w": "don't",
+   "start": 13.54,
+   "end": 14.0,
+   "p": 0.998
+  },
+  {
+   "w": "say",
+   "start": 14.0,
+   "end": 14.2,
+   "p": 0.998
+  },
+  {
+   "w": "if",
+   "start": 14.2,
+   "end": 14.42,
+   "p": 0.997
+  },
+  {
+   "w": "that",
+   "start": 14.42,
+   "end": 14.6,
+   "p": 0.99
+  },
+  {
+   "w": "check",
+   "start": 14.6,
+   "end": 14.84,
+   "p": 0.998
+  },
+  {
+   "w": "ever",
+   "start": 14.84,
+   "end": 15.04,
+   "p": 0.996
+  },
+  {
+   "w": "came.",
+   "start": 15.04,
+   "end": 15.4,
+   "p": 0.999
+  },
+  {
    "w": "But",
-   "start": 13.92,
-   "end": 14.14,
-   "p": 0.721
+   "start": 16.4,
+   "end": 16.56,
+   "p": 0.628
   },
   {
    "w": "by",
-   "start": 14.14,
-   "end": 14.42,
-   "p": 0.913
+   "start": 16.56,
+   "end": 16.78,
+   "p": 0.981
   },
   {
    "w": "mid",
-   "start": 14.42,
-   "end": 14.58,
+   "start": 16.78,
+   "end": 16.92,
    "p": 0.996
   },
   {
    "w": "-December,",
-   "start": 14.58,
-   "end": 15.1,
-   "p": 0.906
+   "start": 16.92,
+   "end": 17.4,
+   "p": 0.902
   },
   {
    "w": "she",
-   "start": 15.28,
-   "end": 15.46,
-   "p": 0.978
+   "start": 17.54,
+   "end": 17.72,
+   "p": 0.965
   },
   {
    "w": "says,",
-   "start": 15.46,
-   "end": 15.8,
-   "p": 0.99
+   "start": 17.72,
+   "end": 18.04,
+   "p": 0.988
   },
   {
    "w": "he",
-   "start": 16.22,
-   "end": 16.34,
-   "p": 0.985
+   "start": 18.48,
+   "end": 18.6,
+   "p": 0.969
   },
   {
    "w": "wanted",
-   "start": 16.34,
-   "end": 16.58,
+   "start": 18.6,
+   "end": 18.86,
    "p": 0.998
   },
   {
    "w": "all",
-   "start": 16.58,
-   "end": 16.96,
-   "p": 0.992
+   "start": 18.86,
+   "end": 19.26,
+   "p": 0.995
   },
   {
    "w": "of",
-   "start": 16.96,
-   "end": 17.12,
-   "p": 0.956
+   "start": 19.26,
+   "end": 19.42,
+   "p": 0.969
   },
   {
    "w": "his",
-   "start": 17.12,
-   "end": 17.24,
-   "p": 0.996
+   "start": 19.42,
+   "end": 19.56,
+   "p": 0.997
   },
   {
    "w": "money.",
-   "start": 17.24,
-   "end": 17.56,
-   "p": 0.999
+   "start": 19.56,
+   "end": 19.84,
+   "p": 1.0
   },
   {
    "w": "She",
-   "start": 18.2,
-   "end": 18.32,
-   "p": 0.993
-  },
-  {
-   "w": "couldn't",
-   "start": 18.32,
-   "end": 18.64,
-   "p": 0.998
-  },
-  {
-   "w": "pay",
-   "start": 18.64,
-   "end": 18.8,
-   "p": 0.998
-  },
-  {
-   "w": "it",
-   "start": 18.8,
-   "end": 18.94,
+   "start": 20.52,
+   "end": 20.66,
    "p": 0.996
   },
   {
+   "w": "couldn't",
+   "start": 20.66,
+   "end": 20.98,
+   "p": 0.999
+  },
+  {
+   "w": "pay",
+   "start": 20.98,
+   "end": 21.16,
+   "p": 0.999
+  },
+  {
+   "w": "it",
+   "start": 21.16,
+   "end": 21.26,
+   "p": 0.997
+  },
+  {
    "w": "at",
-   "start": 18.94,
-   "end": 19.08,
-   "p": 0.971
+   "start": 21.26,
+   "end": 21.4,
+   "p": 0.976
   },
   {
    "w": "once,",
-   "start": 19.08,
-   "end": 19.42,
+   "start": 21.4,
+   "end": 21.76,
    "p": 0.999
   },
   {
    "w": "so",
-   "start": 19.64,
-   "end": 19.9,
-   "p": 0.995
+   "start": 22.06,
+   "end": 22.3,
+   "p": 0.996
   },
   {
    "w": "she",
-   "start": 19.9,
-   "end": 20.22,
-   "p": 0.977
+   "start": 22.3,
+   "end": 22.54,
+   "p": 0.987
   },
   {
    "w": "offered",
-   "start": 20.22,
-   "end": 20.46,
-   "p": 0.998
+   "start": 22.54,
+   "end": 22.8,
+   "p": 0.999
   },
   {
    "w": "to",
-   "start": 20.46,
-   "end": 20.62,
+   "start": 22.8,
+   "end": 22.96,
    "p": 0.999
   },
   {
    "w": "pay",
-   "start": 20.62,
-   "end": 20.82,
-   "p": 0.998
+   "start": 22.96,
+   "end": 23.18,
+   "p": 0.999
   },
   {
    "w": "in",
-   "start": 20.82,
-   "end": 20.94,
-   "p": 0.994
+   "start": 23.18,
+   "end": 23.28,
+   "p": 0.996
   },
   {
    "w": "parts.",
-   "start": 20.94,
-   "end": 21.38,
-   "p": 0.992
+   "start": 23.28,
+   "end": 23.7,
+   "p": 0.995
   },
   {
    "w": "He",
-   "start": 22.0,
-   "end": 22.1,
-   "p": 0.944
+   "start": 24.38,
+   "end": 24.48,
+   "p": 0.948
   },
   {
    "w": "turned",
-   "start": 22.1,
-   "end": 22.32,
-   "p": 0.998
+   "start": 24.48,
+   "end": 24.74,
+   "p": 0.999
   },
   {
    "w": "that",
-   "start": 22.32,
-   "end": 22.54,
+   "start": 24.74,
+   "end": 24.94,
    "p": 0.994
   },
   {
    "w": "down,",
-   "start": 22.54,
-   "end": 22.9,
+   "start": 24.94,
+   "end": 25.32,
    "p": 0.999
   },
   {
    "w": "she",
-   "start": 23.02,
-   "end": 23.16,
-   "p": 0.997
+   "start": 25.44,
+   "end": 25.56,
+   "p": 0.998
   },
   {
    "w": "says,",
-   "start": 23.16,
-   "end": 23.48,
+   "start": 25.56,
+   "end": 25.88,
    "p": 0.998
   },
   {
    "w": "and",
-   "start": 23.9,
-   "end": 23.98,
-   "p": 0.997
+   "start": 26.28,
+   "end": 26.4,
+   "p": 0.999
   },
   {
    "w": "warned",
-   "start": 23.98,
-   "end": 24.28,
+   "start": 26.4,
+   "end": 26.7,
    "p": 0.999
   },
   {
    "w": "her",
-   "start": 24.28,
-   "end": 24.52,
-   "p": 0.993
+   "start": 26.7,
+   "end": 26.94,
+   "p": 0.997
   },
   {
    "w": "that",
-   "start": 24.52,
-   "end": 24.74,
-   "p": 0.989
+   "start": 26.94,
+   "end": 27.22,
+   "p": 0.987
   },
   {
    "w": "if",
-   "start": 24.74,
-   "end": 24.88,
-   "p": 0.989
+   "start": 27.22,
+   "end": 27.42,
+   "p": 0.976
   },
   {
    "w": "she",
-   "start": 24.88,
-   "end": 25.08,
-   "p": 0.995
+   "start": 27.42,
+   "end": 27.62,
+   "p": 0.998
   },
   {
    "w": "didn't",
-   "start": 25.08,
-   "end": 25.48,
+   "start": 27.62,
+   "end": 28.04,
    "p": 0.999
   },
   {
    "w": "pay,",
-   "start": 25.48,
-   "end": 25.7,
+   "start": 28.04,
+   "end": 28.26,
    "p": 0.999
   },
   {
    "w": "he'd",
-   "start": 26.12,
-   "end": 26.42,
-   "p": 0.993
+   "start": 28.7,
+   "end": 29.0,
+   "p": 0.994
   },
   {
    "w": "take",
-   "start": 26.42,
-   "end": 26.58,
-   "p": 0.989
+   "start": 29.0,
+   "end": 29.16,
+   "p": 0.993
   },
   {
    "w": "the",
-   "start": 26.58,
-   "end": 26.8,
+   "start": 29.16,
+   "end": 29.36,
    "p": 0.999
   },
   {
    "w": "roof",
-   "start": 26.8,
-   "end": 27.08,
+   "start": 29.36,
+   "end": 29.66,
    "p": 1.0
   },
   {
    "w": "and",
-   "start": 27.08,
-   "end": 27.58,
-   "p": 0.593
+   "start": 29.66,
+   "end": 30.14,
+   "p": 0.568
   },
   {
    "w": "the",
-   "start": 27.58,
-   "end": 27.78,
-   "p": 0.994
+   "start": 30.14,
+   "end": 30.38,
+   "p": 0.997
   },
   {
    "w": "rain",
-   "start": 27.78,
-   "end": 27.96,
+   "start": 30.38,
+   "end": 30.56,
    "p": 0.999
   },
   {
    "w": "would",
-   "start": 27.96,
-   "end": 28.14,
-   "p": 0.998
-  },
-  {
-   "w": "get",
-   "start": 28.14,
-   "end": 28.3,
+   "start": 30.56,
+   "end": 30.76,
    "p": 0.999
   },
   {
+   "w": "get",
+   "start": 30.76,
+   "end": 30.92,
+   "p": 1.0
+  },
+  {
    "w": "in.",
-   "start": 28.3,
-   "end": 28.56,
+   "start": 30.92,
+   "end": 31.16,
    "p": 0.997
   },
   {
    "w": "So",
-   "start": 29.44,
-   "end": 29.62,
-   "p": 0.949
+   "start": 32.08,
+   "end": 32.28,
+   "p": 0.93
   },
   {
    "w": "that",
-   "start": 29.62,
-   "end": 29.8,
-   "p": 0.961
+   "start": 32.28,
+   "end": 32.52,
+   "p": 0.967
   },
   {
    "w": "day,",
-   "start": 29.8,
-   "end": 30.16,
-   "p": 0.998
+   "start": 32.52,
+   "end": 32.88,
+   "p": 0.997
   },
   {
    "w": "the",
-   "start": 30.54,
-   "end": 30.6,
-   "p": 0.993
+   "start": 33.22,
+   "end": 33.3,
+   "p": 0.995
   },
   {
    "w": "shingles",
-   "start": 30.6,
-   "end": 30.96,
-   "p": 0.994
+   "start": 33.3,
+   "end": 33.68,
+   "p": 0.995
   },
   {
    "w": "were",
-   "start": 30.96,
-   "end": 31.1,
+   "start": 33.68,
+   "end": 33.84,
    "p": 0.996
   },
   {
    "w": "gone,",
-   "start": 31.1,
-   "end": 31.5,
+   "start": 33.84,
+   "end": 34.22,
    "p": 0.999
   },
   {
    "w": "and",
-   "start": 31.94,
-   "end": 32.12,
+   "start": 34.64,
+   "end": 34.76,
    "p": 0.991
   },
   {
    "w": "so",
-   "start": 32.12,
-   "end": 32.32,
-   "p": 0.998
+   "start": 34.76,
+   "end": 34.96,
+   "p": 0.999
   },
   {
    "w": "was",
-   "start": 32.32,
-   "end": 32.52,
-   "p": 0.995
+   "start": 34.96,
+   "end": 35.16,
+   "p": 0.996
   },
   {
    "w": "the",
-   "start": 32.52,
-   "end": 32.68,
-   "p": 0.997
-  },
-  {
-   "w": "roofing",
-   "start": 32.68,
-   "end": 33.06,
+   "start": 35.16,
+   "end": 35.34,
    "p": 0.998
   },
   {
+   "w": "roofing",
+   "start": 35.34,
+   "end": 35.72,
+   "p": 0.997
+  },
+  {
    "w": "paper",
-   "start": 33.06,
-   "end": 33.28,
+   "start": 35.72,
+   "end": 35.96,
    "p": 0.985
   },
   {
    "w": "under",
-   "start": 33.28,
-   "end": 33.56,
+   "start": 35.96,
+   "end": 36.22,
    "p": 0.997
   },
   {
    "w": "them.",
-   "start": 33.56,
-   "end": 33.84,
-   "p": 0.998
-  },
-  {
-   "w": "She",
-   "start": 34.32,
-   "end": 34.44,
-   "p": 0.996
-  },
-  {
-   "w": "had",
-   "start": 34.44,
-   "end": 34.62,
+   "start": 36.22,
+   "end": 36.52,
    "p": 0.997
   },
   {
+   "w": "She",
+   "start": 37.1,
+   "end": 37.22,
+   "p": 0.997
+  },
+  {
+   "w": "had",
+   "start": 37.22,
+   "end": 37.4,
+   "p": 0.998
+  },
+  {
    "w": "no",
-   "start": 34.62,
-   "end": 34.9,
+   "start": 37.4,
+   "end": 37.7,
    "p": 0.998
   },
   {
    "w": "way",
-   "start": 34.9,
-   "end": 35.12,
+   "start": 37.7,
+   "end": 37.92,
    "p": 0.999
   },
   {
    "w": "to",
-   "start": 35.12,
-   "end": 35.3,
-   "p": 0.993
+   "start": 37.92,
+   "end": 38.1,
+   "p": 0.994
   },
   {
    "w": "cover",
-   "start": 35.3,
-   "end": 35.54,
+   "start": 38.1,
+   "end": 38.32,
    "p": 0.999
   },
   {
    "w": "it.",
-   "start": 35.54,
-   "end": 35.78,
+   "start": 38.32,
+   "end": 38.58,
    "p": 0.997
   },
   {
    "w": "When",
-   "start": 36.18,
-   "end": 36.3,
+   "start": 39.08,
+   "end": 39.2,
    "p": 0.998
   },
   {
    "w": "the",
-   "start": 36.3,
-   "end": 36.42,
-   "p": 0.998
+   "start": 39.2,
+   "end": 39.32,
+   "p": 0.997
   },
   {
    "w": "rain",
-   "start": 36.42,
-   "end": 36.64,
+   "start": 39.32,
+   "end": 39.54,
    "p": 0.999
   },
   {
    "w": "came,",
-   "start": 36.64,
-   "end": 36.98,
+   "start": 39.54,
+   "end": 39.88,
    "p": 0.999
   },
   {
    "w": "it",
-   "start": 37.36,
-   "end": 37.42,
-   "p": 0.997
+   "start": 40.3,
+   "end": 40.38,
+   "p": 0.998
   },
   {
    "w": "soaked",
-   "start": 37.42,
-   "end": 37.8,
+   "start": 40.38,
+   "end": 40.78,
    "p": 0.996
   },
   {
    "w": "her",
-   "start": 37.8,
-   "end": 38.02,
-   "p": 0.994
-  },
-  {
-   "w": "ceiling",
-   "start": 38.02,
-   "end": 38.44,
+   "start": 40.78,
+   "end": 40.98,
    "p": 0.995
   },
   {
+   "w": "ceiling",
+   "start": 40.98,
+   "end": 41.4,
+   "p": 0.996
+  },
+  {
    "w": "and",
-   "start": 38.44,
-   "end": 38.88,
-   "p": 0.976
+   "start": 41.4,
+   "end": 41.86,
+   "p": 0.97
   },
   {
    "w": "her",
-   "start": 38.88,
-   "end": 39.08,
-   "p": 0.975
+   "start": 41.86,
+   "end": 42.08,
+   "p": 0.977
   },
   {
    "w": "furniture,",
-   "start": 39.08,
-   "end": 39.52,
+   "start": 42.08,
+   "end": 42.54,
    "p": 0.998
   },
   {
    "w": "$11",
-   "start": 40.22,
-   "end": 40.5,
-   "p": 0.942
+   "start": 43.26,
+   "end": 43.54,
+   "p": 0.963
   },
   {
    "w": ",500",
-   "start": 40.5,
-   "end": 41.9,
-   "p": 0.995
-  },
-  {
-   "w": "of",
-   "start": 41.9,
-   "end": 42.38,
-   "p": 0.976
-  },
-  {
-   "w": "damage",
-   "start": 42.38,
-   "end": 42.84,
-   "p": 0.994
-  },
-  {
-   "w": "by",
-   "start": 42.84,
-   "end": 43.14,
-   "p": 0.978
-  },
-  {
-   "w": "the",
-   "start": 43.14,
-   "end": 43.3,
-   "p": 0.995
-  },
-  {
-   "w": "local",
-   "start": 43.3,
-   "end": 43.52,
-   "p": 0.993
-  },
-  {
-   "w": "papers",
-   "start": 43.52,
-   "end": 43.9,
-   "p": 0.832
-  },
-  {
-   "w": "count.",
-   "start": 43.9,
-   "end": 44.18,
-   "p": 0.99
-  },
-  {
-   "w": "More",
-   "start": 44.96,
-   "end": 45.16,
-   "p": 0.978
-  },
-  {
-   "w": "than",
-   "start": 45.16,
-   "end": 45.32,
-   "p": 0.998
-  },
-  {
-   "w": "a",
-   "start": 45.32,
-   "end": 45.54,
+   "start": 43.54,
+   "end": 44.9,
    "p": 0.996
   },
   {
-   "w": "year",
-   "start": 45.54,
-   "end": 45.8,
-   "p": 0.999
+   "w": "of",
+   "start": 44.9,
+   "end": 45.42,
+   "p": 0.974
   },
   {
-   "w": "after",
-   "start": 45.8,
+   "w": "damage",
+   "start": 45.42,
+   "end": 45.88,
+   "p": 0.989
+  },
+  {
+   "w": "by",
+   "start": 45.88,
    "end": 46.18,
-   "p": 0.997
+   "p": 0.963
   },
   {
    "w": "the",
    "start": 46.18,
-   "end": 46.3,
-   "p": 0.962
+   "end": 46.36,
+   "p": 0.993
+  },
+  {
+   "w": "local",
+   "start": 46.36,
+   "end": 46.58,
+   "p": 0.991
+  },
+  {
+   "w": "papers",
+   "start": 46.58,
+   "end": 46.94,
+   "p": 0.907
+  },
+  {
+   "w": "count.",
+   "start": 46.94,
+   "end": 47.24,
+   "p": 0.993
+  },
+  {
+   "w": "More",
+   "start": 48.08,
+   "end": 48.28,
+   "p": 0.973
+  },
+  {
+   "w": "than",
+   "start": 48.28,
+   "end": 48.44,
+   "p": 0.998
+  },
+  {
+   "w": "a",
+   "start": 48.44,
+   "end": 48.6,
+   "p": 0.995
+  },
+  {
+   "w": "year",
+   "start": 48.6,
+   "end": 48.9,
+   "p": 0.999
+  },
+  {
+   "w": "after",
+   "start": 48.9,
+   "end": 49.26,
+   "p": 0.996
+  },
+  {
+   "w": "the",
+   "start": 49.26,
+   "end": 49.4,
+   "p": 0.973
   },
   {
    "w": "shingles",
-   "start": 46.3,
-   "end": 46.72,
-   "p": 0.82
+   "start": 49.4,
+   "end": 49.78,
+   "p": 0.855
   },
   {
    "w": "came",
-   "start": 46.72,
-   "end": 46.92,
+   "start": 49.78,
+   "end": 49.98,
    "p": 0.994
   },
   {
    "w": "off,",
-   "start": 46.92,
-   "end": 47.32,
-   "p": 0.993
+   "start": 49.98,
+   "end": 50.38,
+   "p": 0.994
   },
   {
    "w": "deputies",
-   "start": 47.7,
-   "end": 47.98,
-   "p": 0.989
+   "start": 50.72,
+   "end": 51.0,
+   "p": 0.993
   },
   {
    "w": "arrested",
-   "start": 47.98,
-   "end": 48.46,
+   "start": 51.0,
+   "end": 51.5,
    "p": 0.999
   },
   {
    "w": "him",
-   "start": 48.46,
-   "end": 48.7,
-   "p": 0.996
+   "start": 51.5,
+   "end": 51.74,
+   "p": 0.995
   },
   {
    "w": "on",
-   "start": 48.7,
-   "end": 48.9,
-   "p": 0.997
+   "start": 51.74,
+   "end": 51.94,
+   "p": 0.996
   },
   {
    "w": "two",
-   "start": 48.9,
-   "end": 49.22,
-   "p": 0.954
+   "start": 51.94,
+   "end": 52.26,
+   "p": 0.946
   },
   {
    "w": "misdemeanor",
-   "start": 49.22,
-   "end": 49.74,
-   "p": 0.993
+   "start": 52.26,
+   "end": 52.78,
+   "p": 0.989
   },
   {
-   "w": "charges,",
-   "start": 49.74,
-   "end": 50.32,
+   "w": "charges",
+   "start": 52.78,
+   "end": 53.36,
    "p": 0.999
   },
   {
    "w": "and",
-   "start": 50.7,
-   "end": 50.76,
-   "p": 0.995
+   "start": 53.36,
+   "end": 53.8,
+   "p": 0.33
   },
   {
    "w": "he",
-   "start": 50.76,
-   "end": 50.86,
-   "p": 0.991
+   "start": 53.8,
+   "end": 53.92,
+   "p": 0.957
   },
   {
    "w": "posted",
-   "start": 50.86,
-   "end": 51.2,
-   "p": 0.989
+   "start": 53.92,
+   "end": 54.24,
+   "p": 0.991
   },
   {
    "w": "a",
-   "start": 51.2,
-   "end": 51.48,
-   "p": 0.992
-  },
-  {
-   "w": "$4",
-   "start": 51.48,
-   "end": 51.64,
-   "p": 0.806
-  },
-  {
-   "w": ",500",
-   "start": 51.64,
-   "end": 52.32,
-   "p": 0.997
-  },
-  {
-   "w": "bond.",
-   "start": 52.32,
-   "end": 52.9,
-   "p": 0.98
-  },
-  {
-   "w": "But",
-   "start": 53.84,
-   "end": 54.02,
-   "p": 0.784
-  },
-  {
-   "w": "he",
-   "start": 54.02,
-   "end": 54.2,
+   "start": 54.24,
+   "end": 54.52,
    "p": 0.988
   },
   {
+   "w": "$4",
+   "start": 54.52,
+   "end": 54.66,
+   "p": 0.718
+  },
+  {
+   "w": ",500",
+   "start": 54.66,
+   "end": 55.36,
+   "p": 0.996
+  },
+  {
+   "w": "bond.",
+   "start": 55.36,
+   "end": 55.94,
+   "p": 0.952
+  },
+  {
+   "w": "But",
+   "start": 56.96,
+   "end": 57.1,
+   "p": 0.593
+  },
+  {
+   "w": "he",
+   "start": 57.1,
+   "end": 57.26,
+   "p": 0.984
+  },
+  {
    "w": "tells",
-   "start": 54.2,
-   "end": 54.46,
+   "start": 57.26,
+   "end": 57.52,
    "p": 0.996
   },
   {
    "w": "it",
-   "start": 54.46,
-   "end": 54.66,
-   "p": 0.997
+   "start": 57.52,
+   "end": 57.72,
+   "p": 0.998
   },
   {
    "w": "differently.",
-   "start": 54.66,
-   "end": 55.06,
-   "p": 0.995
+   "start": 57.72,
+   "end": 58.14,
+   "p": 0.998
   },
   {
    "w": "He",
-   "start": 55.8,
-   "end": 55.88,
-   "p": 0.998
+   "start": 58.8,
+   "end": 58.92,
+   "p": 0.999
   },
   {
    "w": "calls",
-   "start": 55.88,
-   "end": 56.14,
-   "p": 0.994
+   "start": 58.92,
+   "end": 59.18,
+   "p": 0.997
   },
   {
    "w": "her",
-   "start": 56.14,
-   "end": 56.32,
-   "p": 0.993
+   "start": 59.18,
+   "end": 59.36,
+   "p": 0.997
   },
   {
    "w": "story",
-   "start": 56.32,
-   "end": 56.68,
+   "start": 59.36,
+   "end": 59.72,
    "p": 0.998
   },
   {
-   "w": "Hogwash,",
-   "start": 56.68,
-   "end": 57.4,
-   "p": 0.546
+   "w": "hogwash,",
+   "start": 59.72,
+   "end": 60.5,
+   "p": 0.576
   },
   {
    "w": "and",
-   "start": 57.8,
-   "end": 57.88,
-   "p": 0.995
+   "start": 60.84,
+   "end": 61.02,
+   "p": 0.997
   },
   {
    "w": "he",
-   "start": 57.88,
-   "end": 58.0,
-   "p": 0.937
+   "start": 61.02,
+   "end": 61.16,
+   "p": 0.973
   },
   {
    "w": "says",
-   "start": 58.0,
-   "end": 58.22,
-   "p": 0.997
+   "start": 61.16,
+   "end": 61.38,
+   "p": 0.996
   },
   {
    "w": "he's",
-   "start": 58.22,
-   "end": 58.68,
-   "p": 0.969
+   "start": 61.38,
+   "end": 61.8,
+   "p": 0.986
   },
   {
    "w": "the",
-   "start": 58.68,
-   "end": 58.78,
-   "p": 0.997
+   "start": 61.8,
+   "end": 61.92,
+   "p": 0.998
   },
   {
    "w": "one",
-   "start": 58.78,
-   "end": 58.98,
+   "start": 61.92,
+   "end": 62.1,
    "p": 0.999
   },
   {
    "w": "who",
-   "start": 58.98,
-   "end": 59.14,
-   "p": 0.986
+   "start": 62.1,
+   "end": 62.26,
+   "p": 0.992
   },
   {
    "w": "got",
-   "start": 59.14,
-   "end": 59.32,
-   "p": 0.997
+   "start": 62.26,
+   "end": 62.44,
+   "p": 0.998
   },
   {
    "w": "scammed.",
-   "start": 59.32,
-   "end": 59.88,
-   "p": 0.993
+   "start": 62.44,
+   "end": 62.92,
+   "p": 0.999
   },
   {
    "w": "The",
-   "start": 60.64,
-   "end": 60.72,
-   "p": 0.997
+   "start": 63.6,
+   "end": 63.68,
+   "p": 0.998
   },
   {
    "w": "reports",
-   "start": 60.72,
-   "end": 61.12,
-   "p": 0.968
+   "start": 63.68,
+   "end": 64.08,
+   "p": 0.957
   },
   {
    "w": "stop",
-   "start": 61.12,
-   "end": 61.54,
-   "p": 0.877
+   "start": 64.08,
+   "end": 64.44,
+   "p": 0.848
   },
   {
    "w": "there.",
-   "start": 61.54,
-   "end": 61.88,
+   "start": 64.44,
+   "end": 64.76,
    "p": 0.999
   },
   {
    "w": "So",
-   "start": 62.88,
-   "end": 63.12,
-   "p": 0.933
+   "start": 65.68,
+   "end": 65.88,
+   "p": 0.94
   },
   {
    "w": "who",
-   "start": 63.12,
-   "end": 63.44,
-   "p": 0.665
+   "start": 65.88,
+   "end": 66.06,
+   "p": 0.898
   },
   {
    "w": "was",
-   "start": 63.44,
-   "end": 63.64,
-   "p": 0.988
+   "start": 66.06,
+   "end": 66.24,
+   "p": 0.986
   },
   {
    "w": "more",
-   "start": 63.64,
-   "end": 63.88,
-   "p": 0.995
+   "start": 66.24,
+   "end": 66.46,
+   "p": 0.996
   },
   {
    "w": "wrong?",
-   "start": 63.88,
-   "end": 64.26,
+   "start": 66.46,
+   "end": 66.84,
    "p": 0.998
   },
   {
    "w": "The",
-   "start": 64.86,
-   "end": 64.92,
-   "p": 0.964
-  },
-  {
-   "w": "homeowner",
-   "start": 64.92,
-   "end": 65.38,
-   "p": 0.985
-  },
-  {
-   "w": "who",
-   "start": 65.38,
-   "end": 65.66,
+   "start": 67.4,
+   "end": 67.48,
    "p": 0.963
   },
   {
+   "w": "homeowner",
+   "start": 67.48,
+   "end": 67.92,
+   "p": 0.986
+  },
+  {
+   "w": "who",
+   "start": 67.92,
+   "end": 68.18,
+   "p": 0.966
+  },
+  {
    "w": "couldn't",
-   "start": 65.66,
-   "end": 66.02,
+   "start": 68.18,
+   "end": 68.58,
    "p": 0.996
   },
   {
    "w": "pay",
-   "start": 66.02,
-   "end": 66.18,
+   "start": 68.58,
+   "end": 68.74,
    "p": 0.997
   },
   {
    "w": "in",
-   "start": 66.18,
-   "end": 66.3,
+   "start": 68.74,
+   "end": 68.86,
    "p": 0.996
   },
   {
    "w": "full",
-   "start": 66.3,
-   "end": 66.64,
-   "p": 0.997
+   "start": 68.86,
+   "end": 69.2,
+   "p": 0.998
   },
   {
    "w": "or",
-   "start": 67.02,
-   "end": 67.3,
-   "p": 0.363
+   "start": 69.58,
+   "end": 69.84,
+   "p": 0.325
   },
   {
    "w": "the",
-   "start": 67.3,
-   "end": 67.44,
+   "start": 69.84,
+   "end": 69.98,
    "p": 0.997
   },
   {
    "w": "roofer",
-   "start": 67.44,
-   "end": 67.9,
-   "p": 0.993
+   "start": 69.98,
+   "end": 70.48,
+   "p": 0.992
   },
   {
    "w": "charged",
-   "start": 67.9,
-   "end": 68.32,
-   "p": 0.99
+   "start": 70.48,
+   "end": 70.9,
+   "p": 0.986
   },
   {
    "w": "with",
-   "start": 68.32,
-   "end": 68.54,
+   "start": 70.9,
+   "end": 71.14,
    "p": 0.998
   },
   {
    "w": "stripping",
-   "start": 68.54,
-   "end": 68.94,
+   "start": 71.14,
+   "end": 71.54,
    "p": 0.998
   },
   {
    "w": "her",
-   "start": 68.94,
-   "end": 69.18,
-   "p": 0.989
+   "start": 71.54,
+   "end": 71.76,
+   "p": 0.991
   },
   {
    "w": "roof?",
-   "start": 69.18,
-   "end": 69.46,
+   "start": 71.76,
+   "end": 72.04,
    "p": 0.999
   }
  ]

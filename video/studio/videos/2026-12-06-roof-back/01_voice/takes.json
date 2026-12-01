@@ -1,0 +1,88 @@
+{
+ "schema": "pnf.studio.takes.v1",
+ "requestedAt": "2026-11-30T22:50:02-05:00",
+ "voice": "W3pJy9ibur1FKUihVxzY",
+ "model": "eleven_v4",
+ "scriptSha256": "b3f26441fd9ad9a85ee35d4831b04bccceae82f15c668b46a405358b4bd06c2d",
+ "voiceSha256": "634fc360b93ffab5f88b9788090720a93716e5f40c907d16a7b5f4b74df73020",
+ "takes": [
+  {
+   "n": 1,
+   "file": "takes/01.mp3",
+   "sha256": "bc7d37e3866aa51ed99f86451740eff75df018562c557faeb2151271f1e7c51c",
+   "seconds": 4.48,
+   "chars": 90,
+   "start": 0.0,
+   "end": 4.48,
+   "wpm": 174
+  },
+  {
+   "n": 2,
+   "file": "takes/02.mp3",
+   "sha256": "62053b9af2f0b6db105b250b38466952df9724a8e5d6322d96ec33d8974177f7",
+   "seconds": 8.8,
+   "chars": 134,
+   "start": 4.8,
+   "end": 13.6,
+   "wpm": 184
+  },
+  {
+   "n": 3,
+   "file": "takes/03.mp3",
+   "sha256": "6020f141d5cba51d72ad673816176f9568c0b509bcf6486a51876e895442b670",
+   "seconds": 15.2,
+   "chars": 236,
+   "start": 13.92,
+   "end": 29.12,
+   "wpm": 189
+  },
+  {
+   "n": 4,
+   "file": "takes/04.mp3",
+   "sha256": "4817b30ce2c7c6afeb0aa17bdb166aec3adfc8ca7418a89dbb5f1951e0c10759",
+   "seconds": 15.2,
+   "chars": 242,
+   "start": 29.44,
+   "end": 44.64,
+   "wpm": 178
+  },
+  {
+   "n": 5,
+   "file": "takes/05.mp3",
+   "sha256": "9c3bab39fb233e4eda5cb4894a86076c5b3bc9c9d8eb368d83423a5e37e8c8f5",
+   "seconds": 8.56,
+   "chars": 143,
+   "start": 44.96,
+   "end": 53.52,
+   "wpm": 168
+  },
+  {
+   "n": 6,
+   "file": "takes/06.mp3",
+   "sha256": "1eadc588e331413650e41619add6a8a610b38ffced6dbe1a8bf2da81c621526c",
+   "seconds": 8.72,
+   "chars": 122,
+   "start": 53.84,
+   "end": 62.56,
+   "wpm": 158
+  },
+  {
+   "n": 7,
+   "file": "takes/07.mp3",
+   "sha256": "9049ebeabedc90527248cf336ee83c9acff16d2848dd7ab1b5a4e1e80400fe25",
+   "seconds": 6.88,
+   "chars": 109,
+   "start": 62.88,
+   "end": 69.76,
+   "wpm": 174
+  }
+ ],
+ "chars": 1076,
+ "at": "2026-11-30T22:56:45-05:00",
+ "credits": {
+  "used": 474,
+  "limit": 217909,
+  "tier": "creator",
+  "resetsAt": 1798768220
+ }
+}

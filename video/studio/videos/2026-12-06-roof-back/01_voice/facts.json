@@ -1,0 +1,46 @@
+{
+ "about": "Every number and claim this lesson shows or says, with its source. Monroe, Louisiana: a roofer verbally agreed in June 2016 to replace a woman's roof and wait for payment until her insurance paid; by mid-December he demanded the full sum, refused her offer to pay part, and (she says) warned he would take the roof and rain would damage the house. On Dec 22, 2016 she found the shingles and roofing paper gone; she could not cover it and rain did $11,500 of damage to her ceiling and furniture (The News-Star via WPXI). Deputies took the complaint Dec 29, 2016. He was arrested on a Tuesday in early April 2018, charged with simple criminal damage to property and criminal trespass, released on a $4,500 bond (AP via WAFB, Apr 7, 2018). He calls the allegations hogwash and says he is the victim of a scam (KFI, Apr 9, 2018). No court result reported. All pages opened and read Nov 30, 2026 (WebSearch, then WebFetch on the result's address). We name no person and no business. Not used: his name and age, the parish name, the 'nearly two years' wording (KFI; Dec 2016 to Apr 2018 is about 16 months, said as 'more than a year').",
+ "story": {
+  "title": "Louisiana roofer arrested after taking back roof",
+  "publisher": "The Associated Press via WAFB",
+  "date": "2018-04-07",
+  "url": "https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp",
+  "reread": "2026-11-30"
+ },
+ "sources": {
+  "wafb": {
+   "url": "https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp",
+   "read": "2026-11-30",
+   "label": "AP via WAFB, Apr 7, 2018: Louisiana roofer arrested after taking back roof"
+  },
+  "wpxi": {
+   "url": "https://www.wpxi.com/news/trending-now/roofer-charged-after-repossessing-roof-police-say/729340933",
+   "read": "2026-11-30",
+   "label": "WPXI (Cox Media Group), Apr 9, 2018: Roofer charged after repossessing roof, police say (citing The News Star)"
+  },
+  "kfi": {
+   "url": "https://kfiam640.iheart.com/content/2018-04-09-roofer-arrested-for-taking-back-roof-after-homeowner-never-paid",
+   "read": "2026-11-30",
+   "label": "KFI AM 640 (iHeartMedia), Apr 9, 2018: Roofer arrested for taking back roof after homeowner never paid"
+  }
+ },
+ "place": "Monroe, La. dateline, Ouachita Parish (AP via WAFB); said as 'Louisiana'",
+ "year": 2016,
+ "yearNote": "verbal agreement to replace her roof in 2016 (WPXI); Dec 22, 2016 (WPXI); complaint Dec 29, 2016 (AP)",
+ "deal": "verbally agreed in June to replace her roof and wait for payment until her insurance paid (AP via WAFB); defer payment until her insurance company issued her a check (WPXI); said as 'she says'",
+ "demand": "began demanding payment around mid-December; wanted the full sum (AP via WAFB); said as 'she says'",
+ "offer": "she offered to pay part of the amount (AP); couldn't pay the full amount and offered to make payments (WPXI)",
+ "refused": "Higdon declined (WPXI); refused (KFI)",
+ "warning": "she says he told her that if she did not pay he would take the roof and her house would be damaged when it rained (AP via WAFB); said as 'she says'",
+ "christmas": "Dec 22, 2016 (WPXI); said as 'three days before Christmas'",
+ "stripped": "returned home to find her roof missing shingles and roofing paper (WPXI)",
+ "cover": "she couldn't cover the exposed roof (WPXI)",
+ "damage": 11500,
+ "damageNote": "rain caused $11,500 in damage to her ceiling and furniture, per The News Star (WPXI); KFI 'about $11,500'; said as 'by the local paper's count'",
+ "arrest": "arrested on a Tuesday, AP story Apr 7, 2018 (AP via WAFB); said as 'more than a year later' (Dec 2016 to Apr 2018)",
+ "charges": "simple criminal damage to property and criminal trespass (AP via WAFB); criminal damage to property and criminal trespass (WPXI)",
+ "bond": 4500,
+ "bondNote": "released after posting a $4,500 bond (AP via WAFB, citing The News-Star; WPXI)",
+ "denial": "denies the allegations, calling them 'hogwash'; says he is the victim of a scam (KFI, Apr 9, 2018)",
+ "personWords": {}
+}

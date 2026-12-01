@@ -568,7 +568,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 6,Lake View,2026-08,15,25
 6,Lake View,2026-09,4,6
 6,Lake View,2026-10,2,11
-6,Lake View,2026-11,1,8
+6,Lake View,2026-11,1,9
 7,Lincoln Park,2019-01,1,4
 7,Lincoln Park,2019-02,0,17
 7,Lincoln Park,2019-03,7,19
@@ -1803,7 +1803,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 19,Belmont Cragin,2026-08,13,40
 19,Belmont Cragin,2026-09,7,25
 19,Belmont Cragin,2026-10,3,12
-19,Belmont Cragin,2026-11,2,11
+19,Belmont Cragin,2026-11,2,12
 20,Hermosa,2019-01,0,2
 20,Hermosa,2019-02,0,5
 20,Hermosa,2019-03,0,6
@@ -4083,7 +4083,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 43,South Shore,2026-08,14,22
 43,South Shore,2026-09,8,7
 43,South Shore,2026-10,10,10
-43,South Shore,2026-11,3,5
+43,South Shore,2026-11,5,5
 44,Chatham,2019-01,0,3
 44,Chatham,2019-02,1,5
 44,Chatham,2019-03,6,10
@@ -4653,7 +4653,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 49,Roseland,2026-08,35,26
 49,Roseland,2026-09,26,22
 49,Roseland,2026-10,14,11
-49,Roseland,2026-11,13,5
+49,Roseland,2026-11,14,5
 50,Pullman,2019-01,0,0
 50,Pullman,2019-02,0,2
 50,Pullman,2019-03,2,5
@@ -6363,7 +6363,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 67,West Englewood,2026-08,7,12
 67,West Englewood,2026-09,7,15
 67,West Englewood,2026-10,3,11
-67,West Englewood,2026-11,2,8
+67,West Englewood,2026-11,3,8
 68,Englewood,2019-01,0,5
 68,Englewood,2019-02,2,5
 68,Englewood,2019-03,9,7

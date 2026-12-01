@@ -85,25 +85,20 @@ const house = (k, f, roof = 'new', season = 'summer', o = {}) => {
     if (o.bundle) { P(150, y - 40, 30, 12, INK); P(152, y - 38, 26, 8, SHING); }
   });
 };
-/* storm clouds rolling over a bare roof, rain starting */
+/* storm clouds rolling in over the street, rain starting (no house: the roof is still on at this point in the story) */
 const storm = (k, T, t0) => {
-  focus(k, 180, 210, 1.6, (P) => {
-    P(-400, -400, 1200, 900, STORM);
-    const dx = Math.round((T - t0) * 14);
-    for (let i = 0; i < 7; i++) { const cx = -60 + i * 70 + (dx % 70); P(cx, 90 + (i % 3) * 18, 90, 34, '#3A404C'); P(cx + 14, 76 + (i % 3) * 18, 56, 24, '#454C59'); }
-    for (let i = 0; i < 22; i++) P(96 - 10 + i * 4, 214 - i * 2, 188 - i * 8, 2, i % 4 === 3 ? '#A9844E' : PLY);
-    P(96, 214, 168, 100, INK); P(99, 217, 162, 97, '#D6C7AE');
-    const r = Math.floor((T - t0) * 40);
-    if (T - t0 > 0.6) for (let i = 0; i < 40; i++) P((i * 37 + r * 3) % 360, (i * 53 + r * 11) % 300, 1, 8, '#BDD3E6');
-  });
+  const P = px(k); P(0, 0, 360, 640, STORM);
+  const dx = Math.round((T - t0) * 14);
+  for (let i = 0; i < 9; i++) { const cx = -80 + i * 60 + (dx % 60); P(cx, 140 + (i % 3) * 40, 100, 44, '#3A404C'); P(cx + 16, 120 + (i % 3) * 40, 60, 30, '#454C59'); }
+  P(0, 470, 360, 170, '#5E5038');
+  const r = Math.floor((T - t0) * 40);
+  if (T - t0 > 0.4) for (let i = 0; i < 46; i++) P((i * 37 + r * 3) % 360, 220 + (i * 53 + r * 11) % 260, 2, 12, '#BDD3E6');
 };
-/* her inside under the open ceiling: grey sky through the rafters, rain coming down on her */
+/* her outside in the rain, the stripped house behind her */
 const coverShot = (k, T, t0) => {
-  const P = px(k); wall(k, '#E8DCC8', '#D6C7AE');
-  P(0, 0, 360, 230, WINTER); for (let i = 0; i < 8; i++) P(i * 50 - 6, 0, 12, 230, '#2A1E14');
-  P(0, 222, 360, 10, '#2A1E14'); P(0, 232, 22, 6, '#2A1E14'); P(70, 232, 40, 8, '#2A1E14'); P(200, 232, 30, 6, '#2A1E14'); P(300, 232, 60, 8, '#2A1E14');
-  her(k, 540, 3.0, 'refuse', 'cross');
-  const r = Math.floor((T - t0) * 34); for (let i = 0; i < 30; i++) P((i * 41 + r * 2) % 360, (i * 67 + r * 9) % 560, 2, 10, '#4F8FC4');
+  house(k, [185, 300, 1.25], 'bare', 'winter');
+  her(k, 540, 2.6, 'refuse', 'cross', {feet: 1850});
+  const P = px(k), r = Math.floor((T - t0) * 34); for (let i = 0; i < 40; i++) P((i * 41 + r * 2) % 360, (i * 67 + r * 9) % 600, 2, 12, '#4F8FC4');
 };
 /* up through the open rafters: the grey sky */
 const rafters = (k, T) => {

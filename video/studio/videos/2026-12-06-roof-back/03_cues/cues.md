@@ -21,13 +21,13 @@ Winter: him close at her door, hand out; the plate DECEMBER.
 Her close at the door, holding out a few bills; on "parts" the bills split into three small stacks.
 
 ## refuse "He turned that down" [sfx: whoosh]
-Him close, shaking his head; on "rain" a plain cut to dark clouds rolling over the roof.
+Him close, shaking his head; on "rain" a plain cut to dark clouds rolling in, rain starting.
 
 ## gone "So that day, the" [sfx: stamp]
 The house close: the roof down to bare boards with dark gaps and rafters showing, the shingles and the paper gone, a pile of torn shingles on the lawn.
 
 ## cover "She had no way" [sfx: blip]
-Her close inside, under the open ceiling: grey sky through the rafters, rain coming down on her.
+Her outside in the rain, waist up, the stripped house behind her.
 
 ## rain "When the rain came" [sfx: whoosh]
 Inside: water pouring through a stained ceiling onto her couch and table.

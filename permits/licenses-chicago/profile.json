@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-11-23T16:55:21-06:00",
- "rowsUpdatedAt": "2026-11-21T10:56:34+00:00",
+ "fetchedAt": "2026-11-30T18:21:59-06:00",
+ "rowsUpdatedAt": "2026-11-28T11:17:27+00:00",
  "columns": [
   "id",
   "license_id",
@@ -48,19 +48,19 @@
  "byLicense": [
   [
    "Limited Business License",
-   161
+   148
   ],
   [
    "Retail Food Establishment",
-   116
-  ],
-  [
-   "Pop-Up Retail User",
-   110
+   109
   ],
   [
    "Regulated Business License",
-   87
+   104
+  ],
+  [
+   "Pop-Up Retail User",
+   89
   ],
   [
    "Pharmaceutical Representative",
@@ -72,22 +72,22 @@
   ],
   [
    "Shared Kitchen User (Long Term)",
-   21
+   22
   ],
   [
    "Peddler License",
-   17
-  ],
-  [
-   "Video Gaming Location",
-   17
+   18
   ],
   [
    "Commercial Garage",
-   13
+   12
   ],
   [
-   "Special Event Food",
+   "Video Gaming Location",
+   10
+  ],
+  [
+   "Children's Services Facility License",
    9
   ],
   [
@@ -95,11 +95,15 @@
    9
   ],
   [
-   "Tobacco",
+   "Motor Vehicle Services License",
    8
   ],
   [
-   "Video Gaming Terminal",
+   "Tobacco",
+   7
+  ],
+  [
+   "Outdoor Patio",
    7
   ],
   [
@@ -107,63 +111,51 @@
    7
   ],
   [
-   "Children's Services Facility License",
-   7
+   "Special Event Liquor",
+   6
   ],
   [
-   "Outdoor Patio",
+   "Special Event Food",
    6
   ],
   [
    "Public Place of Amusement",
-   6
-  ],
-  [
-   "Tavern",
-   6
-  ],
-  [
-   "Motor Vehicle Services License",
-   6
-  ],
-  [
-   "Valet Parking Operator",
-   6
-  ],
-  [
-   "Mobile Food License",
    5
   ],
   [
-   "Special Event Liquor",
+   "Tavern",
    5
   ],
   [
    "Package Goods",
-   5
+   4
+  ],
+  [
+   "Mobile Food License",
+   4
   ],
   [
    "Indoor Special Event",
-   5
+   4
   ],
   [
-   "Manufacturing Establishments",
-   3
-  ],
-  [
-   "Caterer's Liquor License",
-   3
-  ],
-  [
-   "Shared Kitchen User (Short Term)",
+   "Valet Parking Operator",
    3
   ],
   [
    "Shared Housing Unit Operator",
+   3
+  ],
+  [
+   "Video Gaming Terminal",
    2
   ],
   [
-   "Private Booting Registration",
+   "Manufacturing Establishments",
+   2
+  ],
+  [
+   "Caterer's Liquor License",
    2
   ],
   [
@@ -171,65 +163,61 @@
    2
   ],
   [
-   "Wholesale Food Establishment",
+   "Shared Kitchen User (Short Term)",
    2
   ],
   [
-   "Filling Station",
+   "Private Booting Registration",
    1
   ]
  ],
  "keptByLicense": [
   [
    "Limited Business License",
-   83
+   71
   ],
   [
    "Retail Food Establishment",
-   70
+   65
   ],
   [
    "Regulated Business License",
-   13
-  ],
-  [
-   "Commercial Garage",
-   11
+   15
   ],
   [
    "Consumption on Premises - Incidental Activity",
    11
   ],
   [
-   "Video Gaming Location",
-   6
+   "Commercial Garage",
+   10
   ],
   [
-   "Animal Care License",
+   "Video Gaming Location",
+   9
+  ],
+  [
+   "Motor Vehicle Services License",
    5
   ],
   [
    "Tobacco",
+   4
+  ],
+  [
+   "Public Place of Amusement",
    3
   ],
   [
-   "Motor Vehicle Services License",
+   "Animal Care License",
+   3
+  ],
+  [
+   "Package Goods",
    3
   ],
   [
    "Children's Services Facility License",
-   3
-  ],
-  [
-   "Public Place of Amusement",
-   2
-  ],
-  [
-   "Package Goods",
-   2
-  ],
-  [
-   "Tavern",
    2
   ],
   [
@@ -237,7 +225,7 @@
    1
   ],
   [
-   "Secondhand Dealer",
+   "Tavern",
    1
   ]
  ],

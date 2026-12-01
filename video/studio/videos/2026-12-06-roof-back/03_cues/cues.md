@@ -8,8 +8,11 @@ Frame 0, settled: her house with the roof stripped to bare boards, a wreath on t
 ## deal "Back in June, she" [sfx: blip]
 Summer: the same house with a fresh roof going on, him up on it with a bundle of shingles; the plate JUNE.
 
-## spoken "spoken deal to put" [sfx: whoosh]
+## spoken "verbal deal to put" [sfx: whoosh]
 Close on the two of them in the yard, talking, no papers in anyone's hand; on "insurance" a plain cut to an envelope on her table, not yet opened.
+
+## checkq "The reports don't say" [sfx: blip]
+Closer on the envelope on her table, still sealed.
 
 ## demand "But by mid-December, she" [sfx: stamp]
 Winter: him close at her door, hand out; the plate DECEMBER.
@@ -21,16 +24,22 @@ Her close at the door, holding out a few bills; on "parts" the bills split into 
 Him close, shaking his head; on "rain" a plain cut to dark clouds rolling over the roof.
 
 ## gone "So that day, the" [sfx: stamp]
-The roof close: bare boards, the shingles and the paper gone, a pile of torn shingles on the lawn.
+The house close: the roof down to bare boards with dark gaps and rafters showing, the shingles and the paper gone, a pile of torn shingles on the lawn.
 
 ## cover "She had no way" [sfx: blip]
-Her close, looking up through the open rafters at a grey sky.
+Her close inside, under the open ceiling: grey sky through the rafters, rain coming down on her.
 
 ## rain "When the rain came" [sfx: whoosh]
-Inside: water pouring through a stained ceiling onto her couch and table; on "eleven" the plate $11,500 stamps.
+Inside: water pouring through a stained ceiling onto her couch and table.
+
+## damage "eleven thousand five hundred" [sfx: stamp]
+Close on the soaked couch, water still dripping; the plate $11,500 OF DAMAGE stamps and clears on "by".
 
 ## arrest "More than a year after" [payoff] [sfx: stamp]
-A police car at the curb, lights going; on "two" the plate 2 MISDEMEANOR CHARGES; on "bond" the plate $4,500 BOND.
+A police car at the curb, lights going.
+
+## charges "on two misdemeanor charges" [sfx: blip]
+Closer on the car, lights going; the plate 2 MISDEMEANOR CHARGES; on "forty" the plate $4,500 BOND.
 
 ## his "But he tells it" [sfx: blip]
 Him close, arms out, shaking his head; on "scammed" he points back at her house.
@@ -39,4 +48,4 @@ Him close, arms out, shaking his head; on "scammed" he points back at her house.
 A folded newspaper on a table, the last page turned over.
 
 ## ask "So who was more" [sfx: blip]
-The split: her on the left with the few bills, him on the right with a bundle of shingles. On "pay" the left label: SHE / DIDN'T PAY IN FULL; on "charged" the right label: HE / WAS CHARGED. Ends 1 s after the last word.
+The split: her on the left, him on the right. On "pay" the left label: SHE / COULDN'T / PAY IN / FULL; on "charged" the right label: HE / WAS CHARGED. Ends 1 s after the last word.

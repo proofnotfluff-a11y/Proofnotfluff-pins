@@ -6,7 +6,7 @@ Planned Nov 30, 2026 (9:33 pm make run), from the top Ready row of the told bank
 - **Format:** told
 - **Where:** Instagram Reel, 9:16, then TikTok, Facebook, YouTube Shorts.
 - **Audience:** every homeowner who has waited on an insurance check, and every roofer or contractor who has waited on a customer's.
-- **The one idea:** A roofer who says he went unpaid stripped the shingles off a woman's new roof before Christmas, rain did $11,500 of damage, and he was charged; a deal not on paper leaves you nothing to stand on.
+- **The one idea:** A roofer who says he went unpaid is charged after her new roof was stripped three days before Christmas and rain did $11,500 of damage; who was more wrong, her or him? (Was a paper-deal lesson; pick r0 left at the spoken take, so the take was cut and the idea is the split, Nov 30.)
 - **Pull:** conflict yes (the roofer and the homeowner); dollars yes ($11,500 of rain damage, a $4,500 bond, her offer to pay in parts); send yes (the contractor friend who works on a handshake, or the friend waiting on an insurance check). Breadth: a homeowner stops because her roof could be next; a tradesperson stops because he has been stiffed.
 - **Send:** a roofer sends it to the buddy who still works on handshake deals; caption only, no spoken send line.
 - **Split:** a fair stranger can say she was more wrong (she never paid for a roof she got) or he was (he let the rain in); both sides have a case.
@@ -16,7 +16,7 @@ Planned Nov 30, 2026 (9:33 pm make run), from the top Ready row of the told bank
   3. Two people the viewer can tell apart: the roofer on the ladder and the homeowner at her door (rows 2 and 3).
   4. A dollar figure: $11,500 of damage, a $4,500 bond (rows 10 and 13).
   5. An ending: he was arrested and charged with criminal damage to property and criminal trespass, released on a $4,500 bond (AP via WAFB, Apr 7, 2018; rows 11 to 13); he denies it (row 14).
-  6. Claims: 15 rows in the table below.
+  6. Claims: 16 rows in the table below.
 - **Ending:** result
 - **Ending note:** the `[payoff]` cue is the arrest ("More than a year after the shingles came off, deputies arrested him"), about 70% in; the charges are said as two misdemeanor charges, never a conviction, his denial follows, and the voice says the reports do not say how it ended; then the closing question.
 - **Shape:** the stripped roof on frame 0; back to June and the spoken deal; December, the full sum, her offer, his warning; the stripped roof again, the rain, the ceiling; the arrest on two misdemeanor charges; his side, the turn (he says he was scammed); the reports stop there; who was more wrong. No spoken take (pick r0 left at it, a sermon before the result).
@@ -31,7 +31,8 @@ Planned Nov 30, 2026 (9:33 pm make run), from the top Ready row of the told bank
 | a Louisiana roofer (the year, 2016, is on the caption's Source line) | AP via WAFB, Apr 7, 2018: dateline Monroe, La.; complaint Dec 29, 2016 | https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp |
 | Back in June, she says, the roofer made a deal to put that roof on | AP via WAFB: the victim says he verbally agreed in June to replace her roof | https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp |
 | and she'd pay him once her insurance check came in | AP via WAFB: wait for payment until her insurance paid; WPXI: defer payment until her insurance company issued her a check | https://www.wpxi.com/news/trending-now/roofer-charged-after-repossessing-roof-police-say/729340933 |
-| a spoken deal | AP via WAFB: verbally agreed; WPXI: a verbal agreement | https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp |
+| a verbal deal | AP via WAFB: verbally agreed; WPXI: a verbal agreement |
+| The reports don't say if that check ever came | WPXI and AP: payment deferred until her insurance paid; none of the three pages says whether the check came | https://www.wpxi.com/news/trending-now/roofer-charged-after-repossessing-roof-police-say/729340933 | https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp |
 | By mid-December, she says, he wanted all of his money | AP via WAFB: began demanding payment around mid-December; wanted the full sum | https://www.wafb.com/story/37902101/louisiana-roofer-arrested-after-taking-back-roof?outputType=amp |
 | She couldn't pay it at once, so she offered to pay in parts | WPXI: she couldn't pay the full amount and offered to make payments; AP: offered to pay part | https://www.wpxi.com/news/trending-now/roofer-charged-after-repossessing-roof-police-say/729340933 |
 | He turned that down, she says | WPXI: he declined; KFI: he refused | https://www.wpxi.com/news/trending-now/roofer-charged-after-repossessing-roof-police-say/729340933 |

@@ -73,11 +73,11 @@ const house = (k, f, roof = 'new', season = 'summer', o = {}) => {
     for (let i = 0; i < 22; i++) {
       const rx = x - 10 + i * 4, rw = w + 20 - i * 8, ry = y - i * 2;
       let c = i % 4 === 3 ? SHING2 : SHING;
-      if (roof === 'bare') c = i % 4 === 3 ? '#A9844E' : PLY;
+      if (roof === 'bare') c = i % 3 === 2 ? '#2A1E14' : PLY;
       if (roof === 'half') c = i < 11 ? (i % 4 === 3 ? SHING2 : SHING) : (i % 4 === 3 ? '#A9844E' : PLY);
       P(rx, ry, rw, 2, c);
     }
-    if (roof === 'bare') for (let i = 0; i < 6; i++) P(x + 10 + i * 26, y - 36 + Math.abs(i - 2.5) * 4, 2, 30, '#8C6A3A');
+    if (roof === 'bare') { for (let i = 0; i < 7; i++) { const rx = x + 4 + i * 26, top = y - 42 + Math.round(Math.abs(rx + 1 - (x + w / 2)) / 2); P(rx, top, 4, y - top, '#2A1E14'); } P(x + 40, y - 20, 34, 12, '#2A1E14'); P(x + 104, y - 14, 26, 10, '#2A1E14'); }
     [[16, 20], [124, 20], [16, 60], [124, 60]].forEach(([a, b]) => { P(x + a, y + b, 28, 22, INK); P(x + a + 2, y + b + 2, 24, 18, season === 'winter' ? '#F7E3A8' : BLUE); });
     P(x + 68, y + 50, 30, 50, INK); P(x + 70, y + 52, 26, 48, DTEAL);
     if (season === 'winter') { for (let a = 0; a < 16; a++) { const t = a / 16 * Math.PI * 2; P(x + 83 + Math.cos(t) * 9 - 2, y + 66 + Math.sin(t) * 9 - 2, 5, 5, '#2F6B3A'); } P(x + 80, y + 74, 6, 5, RED); }
@@ -97,6 +97,14 @@ const storm = (k, T, t0) => {
     if (T - t0 > 0.6) for (let i = 0; i < 40; i++) P((i * 37 + r * 3) % 360, (i * 53 + r * 11) % 300, 1, 8, '#BDD3E6');
   });
 };
+/* her inside under the open ceiling: grey sky through the rafters, rain coming down on her */
+const coverShot = (k, T, t0) => {
+  const P = px(k); wall(k, '#E8DCC8', '#D6C7AE');
+  P(0, 0, 360, 230, WINTER); for (let i = 0; i < 8; i++) P(i * 50 - 6, 0, 12, 230, '#2A1E14');
+  P(0, 222, 360, 10, '#2A1E14'); P(0, 232, 22, 6, '#2A1E14'); P(70, 232, 40, 8, '#2A1E14'); P(200, 232, 30, 6, '#2A1E14'); P(300, 232, 60, 8, '#2A1E14');
+  her(k, 540, 3.0, 'refuse', 'cross');
+  const r = Math.floor((T - t0) * 34); for (let i = 0; i < 30; i++) P((i * 41 + r * 2) % 360, (i * 67 + r * 9) % 560, 2, 10, '#4F8FC4');
+};
 /* up through the open rafters: the grey sky */
 const rafters = (k, T) => {
   const P = px(k); P(0, 0, 360, 640, WINTER);
@@ -112,7 +120,7 @@ const leak = (k, T, t0) => {
   P(260, 380, 80, 10, INK); P(270, 390, 8, 60, INK); P(322, 390, 8, 60, INK);
   P(0, 470, 360, 170, '#8C7A5A');
   const r = (T - t0) * 60;
-  for (let i = 0; i < 14; i++) { const y = 96 + ((i * 47 + r * 4) % 260); P(140 + (i * 23) % 80, y, 2, 10, '#9CC3E0'); }
+  for (let i = 0; i < 22; i++) { const y = 96 + ((i * 47 + r * 4) % 260); P(124 + (i * 23) % 112, y, 3, 14, '#4F8FC4'); }
   const wet = clamp((T - t0) / 3); P(100, 336, 120 * wet + 10, 8, '#3A5A78'); P(0, 520, 260 * wet, 6, '#7FA9C8');
 };
 /* her table: one envelope, not opened */
@@ -137,8 +145,8 @@ const paper = (k, T, t0) => {
   if (u < 1) { P(74 + 212 - fw, 224, fw, 232, '#E3DCCF'); P(74 + 212 - fw, 224, 3, 232, '#B9B2A6'); }
 };
 /* the police car at the curb, its lights going */
-const cruiser = (k, T) => {
-  focus(k, 180, 330, 2.0, (P) => {
+const cruiser = (k, T, f = [180, 330, 2.0]) => {
+  focus(k, f[0], f[1], f[2], (P) => {
     groundWinter(P, 0); P(-400, 350, 1200, 70, '#5E6470');
     const x = 110;
     P(x, 320, 150, 40, INK); P(x + 2, 322, 146, 36, CREAM); P(x + 30, 296, 90, 28, INK); P(x + 34, 300, 82, 20, '#BDE6F5');
@@ -149,7 +157,7 @@ const cruiser = (k, T) => {
 };
 const her = (k, x, sc, pose, mood, o = {}) => owner(k, x, sc, pose, mood, Object.assign({feet: 1950}, o));
 const him = (k, x, sc, pose, o = {}) => pro(k, x, sc, pose, Object.assign({feet: 1950}, o));
-const L_HER = {cx: 290, bg: INK, rule: WINE, pad: 24}, L_HIM = {cx: 800, bg: INK, rule: GOLD, pad: 24};
+const L_HER = {cx: 282, bg: INK, rule: WINE, pad: 18}, L_HIM = {cx: 806, bg: INK, rule: GOLD, pad: 18};
 const doorBg = (k, dim = 0) => { const P = px(k); wall(k, '#E8DCC8', '#D6C7AE'); P(120, 80, 120, 420, INK); P(126, 86, 108, 414, DTEAL); P(212, 300, 10, 10, GOLD); for (let a = 0; a < 16; a++) { const t = a / 16 * Math.PI * 2; P(180 + Math.cos(t) * 24 - 4, 180 + Math.sin(t) * 24 - 4, 9, 9, '#2F6B3A'); } P(176, 200, 9, 8, RED); P(0, 500, 360, 140, '#7A6A4A'); dimmer(k, dim); };
 
 window.SCENE = {
@@ -163,7 +171,7 @@ window.SCENE = {
     /* ---- hook: frame 0 the bare roof, ROOF STRIPPED; 0.5 s her close looking up; "stripped" the roof closer ---- */
     hook: (k, T) => {
       const tH = 0.5, tS = Math.max(1.4, W(k, 'hook', /^stripped/i, 3.0));
-      if (T < tH) { house(k, [180, 260, 1.5], 'bare', 'winter'); plate(k, [['ROOF', 198, CREAM], ['STRIPPED', 198, RED]], 264); }
+      if (T < tH) { house(k, [180, 165, 1.5], 'bare', 'winter'); plate(k, [['ROOF', 198, CREAM], ['STRIPPED', 198, RED]], 264); }
       else if (T < tS) { k.cut(tH); push(k, T, tH, () => { doorBg(k, 0.15); her(k, 540, 3.0, 'stand', 'cross', {face: -1}); }, 0.05, 1000); }
       else { k.cut(tS); house(k, [180, 215, 2.4 + 0.2 * clamp((T - tS) / 2)], 'bare', 'winter'); }
       return {host: false};
@@ -183,6 +191,13 @@ window.SCENE = {
       else { k.cut(tI); envelope(k, T, tI); }
       return {host: false};
     },
+    /* ---- checkq: the envelope closer, still sealed, on her table ---- */
+    checkq: (k, T) => {
+      const t0 = k.S('checkq');
+      k.cut(t0);
+      envelope(k, T, t0 - 6);
+      return {host: false};
+    },
     /* ---- demand: winter, him close at her door, hand out; DECEMBER ---- */
     demand: (k, T) => {
       const t0 = k.S('demand'), tD = W(k, 'demand', /^(mid|december)/i, 0.6);
@@ -196,7 +211,7 @@ window.SCENE = {
       const t0 = k.S('parts'), tP = W(k, 'parts', /^parts/i, 2.4);
       k.cut(t0);
       doorBg(k, 0.1); her(k, 520, 3.0, 'pay', 'calm');
-      const P = px(k); bills(P, 70, 330, clamp((T - tP) / 0.5));
+      const P = px(k); bills(P, 30, 372, clamp((T - tP) / 0.5));
       return {host: false};
     },
     /* ---- refuse: him close, head shaking (a shrug); on "rain" the storm over the roof ---- */
@@ -210,30 +225,45 @@ window.SCENE = {
     gone: (k, T) => {
       const t0 = k.S('gone');
       k.cut(t0);
-      house(k, [200, 250, 1.9 + 0.15 * clamp((T - t0) / 4)], 'bare', 'winter', {pile: true});
+      house(k, [185, 250, 1.45 + 0.12 * clamp((T - t0) / 4)], 'bare', 'winter', {pile: true});
       return {host: false};
     },
     /* ---- cover: up through the rafters at a grey sky, rain falling ---- */
     cover: (k, T) => {
       const t0 = k.S('cover');
       k.cut(t0);
-      push(k, T, t0, () => rafters(k, T), 0.06, 900);
+      push(k, T, t0, () => coverShot(k, T, t0), 0.05, 900);
       return {host: false};
     },
-    /* ---- rain: water through the ceiling onto her couch; on "eleven" $11,500 ---- */
+    /* ---- rain: water through the ceiling onto her couch ---- */
     rain: (k, T) => {
-      const t0 = k.S('rain'), tE = W(k, 'rain', /^eleven/i, 3.6);
+      const t0 = k.S('rain');
       k.cut(t0);
       leak(k, T, t0);
-      if (T >= tE) steps(k, T, [[tE, [['$11,500', 198, GOLD], ['OF DAMAGE', 132, CREAM]], 1]]);
       return {host: false};
     },
-    /* ---- arrest (the payoff, about 70% in): the police car; on "two" 2 MISDEMEANOR CHARGES; on "bond" $4,500 BOND ---- */
-    arrest: (k, T) => {
-      const t0 = k.S('arrest'), tC = W(k, 'arrest', /^two$/i, 3.0), tB = W(k, 'arrest', /^(forty|bond)/i, 5.6);
+    /* ---- damage: closer on the soaked couch; $11,500 OF DAMAGE ---- */
+    damage: (k, T) => {
+      const t0 = k.S('damage');
       k.cut(t0);
-      cruiser(k, T);
-      if (T >= tC) steps(k, T, [[tC, [['2 MISDEMEANOR', 132, CREAM], ['CHARGES', 132, RED]], 1], [tB, [['$4,500', 198, GOLD], ['BOND', 132, CREAM]], 1]]);
+      zoom(k, 1.6 + 0.08 * clamp((T - t0) / 4), () => leak(k, T, t0 - 3));
+      const tB = W(k, 'damage', /^by$/i, 3.0);
+      if (T < tB) steps(k, T, [[t0, [['$11,500', 198, GOLD], ['OF DAMAGE', 132, CREAM]], 1]]);
+      return {host: false};
+    },
+    /* ---- arrest (the payoff, about 64% in): the police car at the curb, lights going ---- */
+    arrest: (k, T) => {
+      const t0 = k.S('arrest');
+      k.cut(t0);
+      cruiser(k, T, [180, 330, 1.6 + 0.12 * clamp((T - t0) / 3)]);
+      return {host: false};
+    },
+    /* ---- charges: closer on the car; 2 MISDEMEANOR CHARGES; on "forty" $4,500 BOND ---- */
+    charges: (k, T) => {
+      const t0 = k.S('charges'), tB = W(k, 'charges', /^forty/i, 3.0);
+      k.cut(t0);
+      cruiser(k, T, [190, 320, 2.4]);
+      steps(k, T, [[t0, [['2 MISDEMEANOR', 132, CREAM], ['CHARGES', 132, RED]], 1], [tB, [['$4,500', 198, GOLD], ['BOND', 132, CREAM]], 1]]);
       return {host: false};
     },
     /* ---- his: him close, arms out; on "scammed" he points back at her house ---- */
@@ -254,8 +284,8 @@ window.SCENE = {
     ask: (k, T) => {
       const t0 = k.S('ask'), tP = W(k, 'ask', /^pay$/i, 2.4), tC = W(k, 'ask', /^charged/i, 4.0);
       k.cut(t0);
-      push(k, T, t0, () => { split(k); her(k, 290, 2.3, 'pay', 'calm', {feet: 1850}); him(k, 800, 2.3, 'clip', {feet: 1850, face: -1}); const P = px(k); bills(P, 20, 330, 0); P(300, 300, 34, 14, INK); P(302, 302, 30, 10, SHING); }, 0.08, 1100);
-      if (T >= tP) steps(k, T, [[tP, [['SHE DIDN\'T', 132, CREAM], ['PAY IN FULL', 132, GOLD]], 1]], L_HER);
+      push(k, T, t0, () => { split(k); her(k, 290, 2.3, 'pay', 'calm', {feet: 1850}); him(k, 800, 2.3, 'clip', {feet: 1850, face: -1}); }, 0.08, 1100);
+      if (T >= tP) steps(k, T, [[tP, [['SHE', 132, CREAM], ['COULDN\'T', 132, GOLD], ['PAY IN', 132, GOLD], ['FULL', 132, GOLD]], 1]], L_HER);
       if (T >= tC) steps(k, T, [[tC, [['HE WAS', 132, CREAM], ['CHARGED', 132, GOLD]], 1]], L_HIM);
       return {host: false};
     },

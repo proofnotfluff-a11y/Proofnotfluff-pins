@@ -2,52 +2,52 @@
  "source": {
   "name": "City of Chicago Data Portal, Building Permits",
   "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu",
-  "rowsUpdatedAt": "2026-11-23T13:59:57+00:00",
-  "fetchedAt": "2026-11-23T22:41:22+00:00",
+  "rowsUpdatedAt": "2026-11-30T13:52:25+00:00",
+  "fetchedAt": "2026-12-01T00:07:31+00:00",
   "modified": "Filtered by ProofNotFluff: permits issued in the last 24 months, new construction or renovation, reported cost $500,000 or more, still open (City status Active or Phased Permitting; complete, suspended, cancelled, revoked and expired permits left out), apartment buildings of 4+ units or commercial work, with a business listed as general contractor; work that never needs a construction clean under its permit (foundation, superstructure, caisson, demolition, roof, facade, mechanical, equipment or site work only) left out; cleaning companies listed as contractor left out; a revision of a permit already on the list counted once; only project-level and business fields kept.",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
  },
  "window": {
-  "from": "2024-11-23",
-  "to": "2026-11-23"
+  "from": "2024-11-30",
+  "to": "2026-12-01"
  },
  "counts": {
-  "fetched": 3085,
-  "kept": 1141,
+  "fetched": 3102,
+  "kept": 1139,
   "excluded": {
-   "house or 2 to 3 flat": 598,
-   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 258,
+   "house or 2 to 3 flat": 607,
+   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 263,
    "one home inside a larger building": 42,
+   "no commercial or apartment wording": 76,
    "no interior finish work or new building named": 39,
    "common areas only, no homes worked on": 9,
-   "no commercial or apartment wording": 77,
    "apartment building with no unit count (could be a 2 or 3 flat)": 8,
    "no business listed as general contractor": 5,
-   "closed, complete or suspended": 894,
+   "closed, complete or suspended": 900,
    "revision or second listing of a permit already listed": 14
   },
   "keptByType": {
-   "New construction": 331,
-   "Renovation": 810
+   "New construction": 333,
+   "Renovation": 806
   },
-  "keptCost": 8641800326,
-  "keptUnits": 6062,
+  "keptCost": 8643059577,
+  "keptUnits": 6058,
   "topAreas": [
    [
     "Loop",
-    170
+    169
    ],
    [
     "Near North Side",
-    143
+    140
    ],
    [
     "Near West Side",
-    102
+    103
    ],
    [
     "West Town",
-    72
+    71
    ],
    [
     "Lincoln Park",
@@ -69,8 +69,8 @@
   "topGCs": [
    {
     "name": "Skender Construction LLC",
-    "projects": 23,
-    "cost": 638685076
+    "projects": 24,
+    "cost": 646485076
    },
    {
     "name": "Power Construction Company, LLC",
@@ -84,8 +84,13 @@
    },
    {
     "name": "JC Anderson Inc",
-    "projects": 23,
-    "cost": 47747594
+    "projects": 22,
+    "cost": 46797594
+   },
+   {
+    "name": "Bulley & Andrews, L.L.C.",
+    "projects": 20,
+    "cost": 166295924
    },
    {
     "name": "Leopardo Construction Inc",
@@ -93,14 +98,9 @@
     "cost": 135143621
    },
    {
-    "name": "Bulley & Andrews, L.L.C.",
-    "projects": 19,
-    "cost": 161175924
-   },
-   {
     "name": "Bear Construction Company",
-    "projects": 18,
-    "cost": 28229024
+    "projects": 17,
+    "cost": 28158838
    },
    {
     "name": "Clune Construction Company, L.P.",
@@ -128,7 +128,7 @@
     "cost": 676237247
    }
   ],
-  "nearFinish": 16
+  "nearFinish": 19
  },
  "projects": [
   {
@@ -322,7 +322,7 @@
    "address": "410 N Elizabeth St",
    "communityArea": "West Town",
    "status": "Active",
-   "milestone": "Permit Issued (Fee Due)",
+   "milestone": "Inspections (Certificate Of Occupancy Required)",
    "gc": [
     "Clark Construction Group Chicago LLC"
    ],
@@ -584,6 +584,24 @@
  ],
  "nearFinish": [
   {
+   "permit": "101075479",
+   "issued": "2025-12-16",
+   "type": "Renovation",
+   "scope": "Indian trails- level 2 alterations. The project involves the renovation of all 60 residential units, including mechanical, electrical, and plumbing...",
+   "units": 60,
+   "sleeping": null,
+   "cost": 7881109,
+   "address": "251 E 121st Pl",
+   "communityArea": "West Pullman",
+   "status": "Active",
+   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
+   "gc": [
+    "Walsh Construction Company II, LLC"
+   ],
+   "lat": 41.673454,
+   "lon": -87.615782
+  },
+  {
    "permit": "101070709",
    "issued": "2025-09-09",
    "type": "New construction",
@@ -656,6 +674,24 @@
    "lon": -87.841638
   },
   {
+   "permit": "101061496",
+   "issued": "2024-12-11",
+   "type": "New construction",
+   "scope": "Full building permit for 4 story 9 d.u. Building, 1st floor retail, rooftop deck, rooftop stair enclosures, 9 car garage at 1st floor & rooftop deck...",
+   "units": 9,
+   "sleeping": null,
+   "cost": 4750800,
+   "address": "2481 N Milwaukee Ave",
+   "communityArea": "Logan Square",
+   "status": "Active",
+   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
+   "gc": [
+    "BM UK Enterprise Company"
+   ],
+   "lat": 41.926468,
+   "lon": -87.702928
+  },
+  {
    "permit": "101078819",
    "issued": "2026-02-17",
    "type": "Renovation",
@@ -726,42 +762,6 @@
    ],
    "lat": 41.910432,
    "lon": -87.637457
-  },
-  {
-   "permit": "101077418",
-   "issued": "2026-01-14",
-   "type": "Renovation",
-   "scope": "Interior alterations and renovations of existing restaurant tenant space at the street level and river level within existing 8-story building...",
-   "units": null,
-   "sleeping": null,
-   "cost": 1851000,
-   "address": "315 N La Salle Dr",
-   "communityArea": "Near North Side",
-   "status": "Active",
-   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
-   "gc": [
-    "Development Solutions, Inc"
-   ],
-   "lat": 41.887921,
-   "lon": -87.63236
-  },
-  {
-   "permit": "101066773",
-   "issued": "2025-06-05",
-   "type": "New construction",
-   "scope": "Erect new 4 story, 3-unit apartment building w/stair penthouse and private roof deck, ground floor retail space and attached 2 car garage with...",
-   "units": 3,
-   "sleeping": null,
-   "cost": 900000,
-   "address": "1412 W Belmont Ave",
-   "communityArea": "Lake View",
-   "status": "Active",
-   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
-   "gc": [
-    "Desmond Builders"
-   ],
-   "lat": 41.939865,
-   "lon": -87.664396
   }
  ]
 }

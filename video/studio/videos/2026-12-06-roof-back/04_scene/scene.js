@@ -124,8 +124,8 @@ const leak = (k, T, t0) => {
   const wet = clamp((T - t0) / 3); P(100, 336, 120 * wet + 10, 8, '#3A5A78'); P(0, 520, 260 * wet, 6, '#7FA9C8');
 };
 /* her table: one envelope, not opened */
-const envelope = (k, T, t0) => {
-  zoom(k, 1 + 0.1 * clamp((T - t0) / 3), (P) => {
+const envelope = (k, T, t0, z0 = 1, rate = 0.1) => {
+  zoom(k, z0 + rate * clamp((T - t0) / 3), (P) => {
     P(0, 0, 360, 640, DWOOD); for (let y = 14; y < 640; y += 26) P(0, y, 360, 2, '#4A2E1B');
     P(90, 250, 180, 120, INK); P(94, 254, 172, 112, CREAM);
     for (let i = 0; i < 30; i++) { P(94 + i * 3, 254 + i * 2, 3, 3, '#D6C7AE'); P(263 - i * 3, 254 + i * 2, 3, 3, '#D6C7AE'); }
@@ -195,7 +195,7 @@ window.SCENE = {
     checkq: (k, T) => {
       const t0 = k.S('checkq');
       k.cut(t0);
-      envelope(k, T, t0 - 6);
+      envelope(k, T, t0, 1.25, 0.3);
       return {host: false};
     },
     /* ---- demand: winter, him close at her door, hand out; DECEMBER ---- */

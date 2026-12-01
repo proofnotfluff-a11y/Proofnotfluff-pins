@@ -1,22 +1,22 @@
 {
  "schema": "pnf.studio.qa.v1",
  "slug": "2026-12-06-roof-back",
- "mp4Sha256": "98dd45365918b20e3a155c8a3c8c9263857dc891ae5fd09ae73a5a33db3641c0",
+ "mp4Sha256": "8fd1cd17c86a811bfad48f2f163315a9b0ff81c23d527524ea402b2c6a250410",
  "checks": [
   {
    "name": "length",
-   "value": 70.467,
+   "value": 73.033,
    "pass": true,
-   "detail": "70.47 s (45.0 to 90.0, told lesson, end card included)"
+   "detail": "73.03 s (45.0 to 90.0, told lesson, end card included)"
   },
   {
    "name": "loudness",
    "value": {
     "lufs": -14.2,
-    "truePeak": -3.0
+    "truePeak": -3.2
    },
    "pass": true,
-   "detail": "-14.2 LUFS (target -14 +/- 1), true peak -3.0 dBTP (at most -1.5)"
+   "detail": "-14.2 LUFS (target -14 +/- 1), true peak -3.2 dBTP (at most -1.5)"
   },
   {
    "name": "black",
@@ -28,22 +28,22 @@
    "name": "frozen",
    "value": [],
    "pass": true,
-   "detail": "0 frozen stretch(es) of 1.0 s or more before the end card at 69.56 s"
+   "detail": "0 frozen stretch(es) of 1.0 s or more before the end card at 72.14 s"
   },
   {
    "name": "flat",
    "value": [],
    "pass": true,
-   "detail": "0 flat stretch(es) of 1.2 s or more under 0.1 before the end card at 69.56 s"
+   "detail": "0 flat stretch(es) of 1.2 s or more under 0.1 before the end card at 72.14 s"
   },
   {
    "name": "file",
    "value": {
-    "sha256": "98dd45365918b20e3a155c8a3c8c9263857dc891ae5fd09ae73a5a33db3641c0",
-    "bytes": 6617220
+    "sha256": "8fd1cd17c86a811bfad48f2f163315a9b0ff81c23d527524ea402b2c6a250410",
+    "bytes": 7148788
    },
    "pass": true,
-   "detail": "H.264 1080x1920 30 fps, AAC, 6.6 MB, decodes clean"
+   "detail": "H.264 1080x1920 30 fps, AAC, 7.1 MB, decodes clean"
   },
   {
    "name": "voice",
@@ -53,5 +53,5 @@
   }
  ],
  "pass": true,
- "at": "2026-11-30T23:16:11-05:00"
+ "at": "2026-11-30T23:44:44-05:00"
 }

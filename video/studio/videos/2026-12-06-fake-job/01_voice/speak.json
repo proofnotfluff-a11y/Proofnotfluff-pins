@@ -1,0 +1,12 @@
+{
+ "schema": "pnf.studio.speak.v1",
+ "voice": "W3pJy9ibur1FKUihVxzY",
+ "model": "eleven_v4",
+ "takes": "all",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.7
+ },
+ "scriptSha256": "6877ddc9365517309f4706236e6917784ed91119919b42fd9c7735acff30062a",
+ "requestedAt": "2026-12-01T22:44:03-05:00"
+}

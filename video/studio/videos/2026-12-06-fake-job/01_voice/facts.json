@@ -1,0 +1,40 @@
+{
+ "about": "Every number and claim this lesson shows or says, with its source. A Bellevue, Pennsylvania homeowner (near Pittsburgh) hired a roofing company after a home inspector said her roof would not last; it took a deposit of more than $3,000 and the owner and crew never returned; water leaked from the ceiling and through the walls; she won a judgment of more than $12,000 against the owner for breach of contract; he has not paid it and could not be found; other unpaid judgments exist against him, one for $7,200 for taking a deposit and never doing the work; he refused to meet in person; she had a friend call him for a prospective job and she and a KDKA investigator staked out the scene; a man showed up, said he was not the owner, said 'I ripped you guys off', got in his truck and drove off; the State Attorney General launched its own investigation and urges consumers to check a contractor is registered (KDKA, Aug 2, 2011). Page found by WebSearch and read by WebFetch on its own address Dec 1, 2026. We name no person and no business. No later result was found: a Dec 3, 2012 KDKA follow-up in the same search is about a different roofer, not used.",
+ "story": {
+  "title": "KD Investigators, Woman Confront Scamming Roofer",
+  "publisher": "KDKA (CBS Pittsburgh)",
+  "date": "2011-08-02",
+  "url": "https://www.cbsnews.com/pittsburgh/news/kd-investigators-woman-confront-scamming-roofer",
+  "reread": "2026-12-01"
+ },
+ "sources": {
+  "kdka": {
+   "url": "https://www.cbsnews.com/pittsburgh/news/kd-investigators-woman-confront-scamming-roofer",
+   "read": "2026-12-01",
+   "label": "KDKA (CBS Pittsburgh), Aug 2, 2011: KD Investigators, Woman Confront Scamming Roofer"
+  }
+ },
+ "place": "Bellevue, Pennsylvania (KDKA); said as 'near Pittsburgh'",
+ "inspector": "'the home inspector said her roof wouldn't last' (KDKA)",
+ "deposit": 3000,
+ "depositNote": "'after taking a deposit of more than $3,000' (KDKA); said as 'more than three thousand dollars'",
+ "neverReturned": "'and crew never returned' (KDKA)",
+ "leak": "'Water began leaking from the ceiling and through the walls' (KDKA); her words 'They made my house leak': said as 'she says they're the reason her house leaked'",
+ "judgment": 12000,
+ "judgmentNote": "'judgment of more than $12,000 against [the owner] for breach of contract' (KDKA); she tells the man the company 'owes me $12,000'; the hook says 'owed her twelve thousand dollars'",
+ "unpaid": "'[he] hasn't paid it and now is nowhere to be found' (KDKA)",
+ "otherJudgment": 7200,
+ "otherJudgmentNote": "other unpaid judgments exist; 'One is for $7,200 for taking a deposit and never doing the work' (KDKA)",
+ "refusedToMeet": "the reporter called the owner 'but he refused to meet in person' (KDKA): said as 'When a TV reporter called him, he wouldn't even meet in person'",
+ "fakeJob": "'arranged for a friend to call [him] for a prospective job' (KDKA); said as 'a roof job that didn't exist' (the job was a set-up to confront him, KDKA)",
+ "stakeout": "she and the KD investigator 'staked out the scene until a man named Mike showed up' (KDKA); said as 'waited at the address with a TV reporter'",
+ "notOwner": "the man says he is not the owner and that he was a subcontractor for the owner (KDKA)",
+ "admitted": "the man says 'I ripped you guys off' (KDKA): narrated as his reported words, 5 words",
+ "droveOff": "'got in his truck and drove off' (KDKA)",
+ "ag": "'after [the reporter] made inquiries, the State Attorney General has launched its own investigation' (KDKA)",
+ "agAdvice": "the Attorney General 'urges all consumers to determine whether a contractor is registered' and to check references (KDKA)",
+ "notPaidAfter": "the report ends with no payment reported; said as 'The report doesn't say she ever got paid'",
+ "personWords": {
+  "man": "I'm not [the owner]; I ripped you guys off (KDKA): narrated, not acted"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "schema": "pnf.studio.takes.v1",
+ "requestedAt": "2026-12-01T22:44:03-05:00",
+ "voice": "W3pJy9ibur1FKUihVxzY",
+ "model": "eleven_v4",
+ "scriptSha256": "6877ddc9365517309f4706236e6917784ed91119919b42fd9c7735acff30062a",
+ "voiceSha256": "73d2a1572db27143c318f77ecd88b236639562410ab419dfc28a1df67631af43",
+ "takes": [
+  {
+   "n": 1,
+   "file": "takes/01.mp3",
+   "sha256": "c7e0434539370e1135321e5801db1ab8eae678e681c4be037344b119005e42ba",
+   "seconds": 2.4,
+   "chars": 60,
+   "start": 0.0,
+   "end": 2.4,
+   "wpm": 225
+  },
+  {
+   "n": 2,
+   "file": "takes/02.mp3",
+   "sha256": "bb8a244998211e1053bcba93e6b87bc6c29c6075707486a33aad540dbcbabeaa",
+   "seconds": 15.2,
+   "chars": 246,
+   "start": 2.72,
+   "end": 17.92,
+   "wpm": 178
+  },
+  {
+   "n": 3,
+   "file": "takes/03.mp3",
+   "sha256": "a8c8259a77efc890a57cb52fb6b0da217dd75ce202b0102e934115395db34806",
+   "seconds": 8.56,
+   "chars": 141,
+   "start": 18.24,
+   "end": 26.8,
+   "wpm": 182
+  },
+  {
+   "n": 4,
+   "file": "takes/04.mp3",
+   "sha256": "63780528f32e15b5f0f46c8f88c8ad9a91ee7a0c6e2be74b41c1cbbbf5bc9fa3",
+   "seconds": 10.16,
+   "chars": 163,
+   "start": 27.12,
+   "end": 37.28,
+   "wpm": 177
+  },
+  {
+   "n": 5,
+   "file": "takes/05.mp3",
+   "sha256": "e0db64d1dafecbb952e516c21a792c8bfbd7eef11b6e0673e219a670acf4eab1",
+   "seconds": 11.52,
+   "chars": 186,
+   "start": 37.6,
+   "end": 49.12,
+   "wpm": 198
+  },
+  {
+   "n": 6,
+   "file": "takes/06.mp3",
+   "sha256": "55cb5d1a1d4ee8fd240a7745326e91e11c9df5e11c6dce0262a804161ffc5b7f",
+   "seconds": 11.6,
+   "chars": 169,
+   "start": 49.44,
+   "end": 61.04,
+   "wpm": 171
+  },
+  {
+   "n": 7,
+   "file": "takes/07.mp3",
+   "sha256": "a0f10b7c0d79c6e88735a380cd387f26ce679ec6823b45e807c7c33359a52206",
+   "seconds": 9.28,
+   "chars": 149,
+   "start": 61.36,
+   "end": 70.64,
+   "wpm": 149
+  },
+  {
+   "n": 8,
+   "file": "takes/08.mp3",
+   "sha256": "821eb1adc13de3b20a35292aa0726c747f9a87dcb7222e6a3783dc7684cced35",
+   "seconds": 8.16,
+   "chars": 117,
+   "start": 70.96,
+   "end": 79.12,
+   "wpm": 176
+  }
+ ],
+ "chars": 1231,
+ "at": "2026-12-01T22:50:55-05:00",
+ "credits": {
+  "used": 1510,
+  "limit": 217909,
+  "tier": "creator",
+  "resetsAt": 1798768220
+ }
+}

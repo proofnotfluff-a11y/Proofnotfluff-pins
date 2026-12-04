@@ -10,7 +10,7 @@ One job: prove this Monday's Entity A data is fresh, complete and true. Code fet
 ## Process (Executes)
 1. A failed or missing workflow run today is the first FIX line.
 2. Gates, all must exit 0: `python3 tools/validate_leads.py gc --max-age-days 2`, `python3 tools/ingest_downstream.py --selftest`, `python3 tools/permits_chicago.py --selftest`, `python3 tools/permits_austin.py --selftest`, `python3 tools/inspections_chicago.py --selftest`. Each non-zero exit is a FIX line with its ERROR text.
-3. Holdout (semantic): a fresh subagent that never opens tools/ or any test gets the inputs above and checks 10 GC leads per city against the City's own API by WebFetch: permit id, address, general contractor, the stage text, and the signal record (Chicago 4ijn-s7e5 inspection_id, Austin certificate_of_occupancy). It also checks every number on each free page against this week's file. It returns PASS or numbered problems with the record id and URL read.
+3. Holdout (semantic, coo/REVIEW.md): a fresh subagent that never opens tools/ or any test gets the inputs above and checks 10 GC leads per city against the City's own API by WebFetch: permit id, address, general contractor, the stage text, and the signal record (Chicago 4ijn-s7e5 inspection_id, Austin certificate_of_occupancy). It also checks every number on each free page against this week's file. It returns PASS or numbered problems with the record id and URL read.
 4. Pages: Playwright at 390 px and 1280 px on each live members' app and free page: loads, password form, #/terms opens, this week's date, each checkout link opens the right Gumroad product (never buy).
 
 ## Outputs (Writes)

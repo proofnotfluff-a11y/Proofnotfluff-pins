@@ -60,6 +60,11 @@ Checks
                 preflight for video-engine (Todd, Oct 27, 2026). A machine without ffmpeg, Tesseract or the Python
                 packages runs tools/setup_cloud.sh first; without the face model (video/models/) the face selftest is
                 skipped with a note, while a real video's face check still fails closed (Oct 29, 2026)
+  fail-log      tools/fail_log.py check on coo/FAILURES.md (Todd, Dec 4, 2026: log the repeat failures): 9 fields per line,
+                none empty, a spot that names a place, a real date, a score of 1 to 5 or blocker, note, fail, a kind slug, no em
+                or en dash, at most the CAP in tools/fail_log.py; a kind seen twice with no "Known repeat <kind>" in a contract prints a FLAG but does not fail; in every
+                preflight
+  review-stats  tools/test_review_stats.py: the weekly review metrics (tools/review_stats.py) catch their planted cases
   gate-selftest tools/test_gates.py plants a failure for each of the four gates above and confirms each is caught
   gate-guard    the gate files (GATE_FILES) match tools/gate_seal.json, and each seal names a coo/DECISIONS file holding a
                 [stated] line from Todd that names that file; the planted-test counts never fall below FLOORS (Todd, Nov 7,
@@ -72,7 +77,8 @@ Checks
 
 Usage: python3 tools/check_repo.py [--only name,name]
        python3 tools/check_repo.py --preflight <job>   the fast pre-run gate every scheduled run starts with: context
-                                                       (with that job's SKILL.md), moat, schema, copy and gate-selftest
+                                                       (with that job's SKILL.md), moat, schema, copy, fail-log and
+                                                       gate-selftest
 """
 import argparse, filecmp, glob, importlib.util, json, os, re, shutil, subprocess, sys, tempfile
 
@@ -82,7 +88,7 @@ SECRETS = [("github_token", r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]
            ("aws_key", r"AKIA[0-9A-Z]{16}"), ("slack_token", r"xox[baprs]-[A-Za-z0-9-]{10,}"), ("private_key", r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
            ("etsy_token", r"\b\d{5,12}\.[A-Za-z0-9_-]{40,}"),
            ("etsy_key", r"(?i:ETSY_[A-Z_]*|keystring|shared[_-]?secret|refresh[_-]?token|access[_-]?token)[\"']?\s*[:=]\s*[\"']?[A-Za-z0-9]{10,}")]
-GATE_FILES = ["tools/check_repo.py", "tools/test_check_repo.py", "tools/test_gates.py", "tools/context_gate.py", "tools/copy_gate.py"]
+GATE_FILES = ["tools/check_repo.py", "tools/test_check_repo.py", "tools/test_gates.py", "tools/context_gate.py", "tools/copy_gate.py", "tools/fail_log.py"]
 FLOORS = {"gate-tests": 44, "gate-selftest": 335}  # planted tests: totals may grow, never shrink (Todd, Nov 7, 2026)
 SEAL = os.path.join("tools", "gate_seal.json")
 SECRET = re.compile("|".join(f"(?P<{k}>{v})" for k, v in SECRETS))
@@ -639,6 +645,27 @@ def check_video():
         ok("video", last.split(": ", 1)[-1] + note)
 
 
+def check_fail_log():
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import fail_log
+    lines, code, fails, flags = fail_log.run_check()
+    if code:
+        err("fail-log", "; ".join(l[5:] for l in lines if l.startswith("FAIL "))[:600] + "; fix the line in coo/FAILURES.md, "
+            "never the gate")
+    else:
+        ok("fail-log", lines[-1].split(": ", 1)[-1] + "".join("; " + l for l in lines if l.startswith("FLAG"))[:400])
+
+
+def check_review_stats():
+    code, lines = _run_tool([os.path.join("tools", "test_review_stats.py")])
+    last = next((l for l in reversed(lines) if l.startswith("test_review_stats:")), "")
+    if code:
+        err("review-stats", ("; ".join(l[5:] for l in lines if l.startswith("FAIL ")) or last or "test_review_stats.py failed")[:600]
+            + "; never edit tools/review_stats.py or its test to clear this, tell Todd")
+    else:
+        ok("review-stats", last.split(": ", 1)[-1])
+
+
 def check_gate_selftest():
     code, lines = _run_tool([os.path.join("tools", "test_gates.py")])
     if code:
@@ -660,7 +687,7 @@ def main():
         return seal(args.seal)
     only = {x.strip() for x in args.only.split(",") if x.strip()}
     if args.preflight:
-        only = ({"context", "moat", "schema", "copy", "gate-selftest", "gate-guard"} | ({"cos"} if args.preflight == "chief-of-staff" else set())
+        only = ({"context", "moat", "schema", "copy", "fail-log", "gate-selftest", "gate-guard"} | ({"cos"} if args.preflight == "chief-of-staff" else set())
                 | ({"video"} if args.preflight == "video-engine" else set()))
     files = tracked()
     checks = [("json", lambda: check_json(files)), ("python", lambda: check_python(files)), ("calc-tests", check_calc), ("sender-tests", check_sender),
@@ -669,7 +696,8 @@ def main():
               ("voice", lambda: check_voice(files)),
               ("fiverr-kit", check_fiverr_kit),
               ("context", lambda: check_context(args.preflight)), ("moat", check_moat), ("schema", lambda: check_schema(files)),
-              ("copy", check_copy), ("monday", check_monday), ("radar", check_radar), ("cos", check_cos), ("video", check_video), ("gate-selftest", check_gate_selftest),
+              ("copy", check_copy), ("monday", check_monday), ("radar", check_radar), ("cos", check_cos), ("video", check_video), ("fail-log", check_fail_log),
+              ("review-stats", check_review_stats), ("gate-selftest", check_gate_selftest),
               ("gate-guard", check_gate_guard), ("pins", check_pins),
               ("gate-tests", check_gate_tests)]
     for name, fn in checks:

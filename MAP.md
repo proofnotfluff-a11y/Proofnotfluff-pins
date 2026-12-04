@@ -38,6 +38,6 @@ CLAUDE.md is the router every run reads first; this map is for a person or a liv
 ## Gates, in order, for anything a buyer sees
 1. Built from the templates in tools/ or the stage contracts in video/studio/.
 2. `python3 tools/check_repo.py` exits 0 (planted-failure tests included).
-3. Fresh reviewers that never saw the build (facts, copy, design and the rest named in the SKILL).
+3. Fresh reviewers that never saw the build (facts, copy, design and the rest named in the SKILL); every finding is specific and every fix round starts with a root-cause line in the failure log (coo/REVIEW.md).
 4. Legal desk (legal/README.md) where the SKILL names it.
 5. Todd's word in chat, except minor site changes and the standing rules in the constitution.

@@ -12,7 +12,7 @@ One job: render a short programmatic React video (Remotion) that shows a web por
 2. Data: a deterministic script copies at most 5 leads from gc_leads.json into promo/remotion/walkthrough/src/data.json. No person's name, phone or email on screen, ever; sample rows only from the public file.
 3. Copy rules: plain words, no em or en dashes, no invented members, results or testimonials, no price claims beyond the live product page. Every on-screen number matches data.json.
 4. Render: `npx remotion render src/index.ts Walkthrough listing-videos/walkthrough-<city>.mp4`. Check the first 3 frames and the last with the Read tool.
-5. Review: a fresh subagent checks every on-screen number against data.json and the copy rules, PASS or numbered fixes.
+5. Review (coo/REVIEW.md): a fresh subagent checks every on-screen number against data.json and the copy rules, PASS or numbered fixes.
 
 ## Outputs (Writes)
 - promo/remotion/walkthrough/ (source, committed) and listing-videos/walkthrough-<city>.mp4.

@@ -9,7 +9,7 @@ check_repo.py runs this file as its gate-tests check, so the nightly optimizer a
 import json, os, random, re, shutil, string, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CHECKS = ["json", "python", "calc-tests", "site-sync", "drafts", "em-dash", "secrets", "permit-data", "builder-contacts", "video-specs", "voice", "fiverr-kit", "monday", "radar", "cos", "video", "gate-guard", "pins"]
+CHECKS = ["json", "python", "calc-tests", "site-sync", "drafts", "em-dash", "secrets", "permit-data", "builder-contacts", "video-specs", "voice", "fiverr-kit", "monday", "radar", "cos", "video", "fail-log", "review-stats", "gate-guard", "pins"]
 rng = random.Random()
 # Key markers are assembled here so this file never matches the secrets check itself.
 KEY_BEGIN = "-----BEGIN " + "RSA PRIVATE " + "KEY-----"
@@ -238,6 +238,14 @@ def plants(tmp):
         out.append(("fiverr-kit", "the license line removed", edit(gigs, no_license)))
     if os.path.exists(os.path.join(tmp, replies)):
         out.append(("fiverr-kit", "review bait in a reply", edit(replies, lambda t: t + "\n## Planted\n```\nPlease leave a 5-star review.\n```\n")))
+    # Failure log and review metrics (Todd, Dec 4, 2026): a log line with no spot, a dash in the log, and the review
+    # metrics passing a verdict where one gate failed.
+    flog = os.path.join("coo", "FAILURES.md")
+    out.append(("fail-log", "a failure log line with an empty spot", edit(flog, lambda t: t +
+                "2026-12-04 | video | lesson | type | 3 |  | small text | 48 px | text-too-small\n")))
+    out.append(("fail-log", "an em dash in the failure log", edit(flog, lambda t: t + "# planted \u2014 dash\n")))
+    out.append(("review-stats", "a verdict that passes when one gate failed", edit(os.path.join("tools", "review_stats.py"),
+                lambda t: t.replace("ROUND_PASSES = all ", "ROUND_PASSES = any  ", 1))))  # a size change, so no stale .pyc survives the restore
     # Gate guard and pins (Todd, Nov 7, 2026): a gate file edited without a seal, a workflow installing an unlocked package.
     out.append(("gate-guard", "a gate file edited without a new seal", edit(os.path.join("tools", "copy_gate.py"), lambda t: t + "\n# planted\n")))
     out.append(("pins", "an unlocked pip install in a workflow", new_file(os.path.join(".github", "workflows", "zz-planted.yml"),

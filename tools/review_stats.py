@@ -243,8 +243,6 @@ def gate_calls(run, piece, piece_dir, files, source):
         for i, top in enumerate(recs):
             if not isinstance(top.get("pass"), bool):
                 run.skip(p, "no true or false pass field"); continue
-            if top.get("reviewer") and not MODEL.search(str(top["reviewer"])):
-                bump(run, "reviewer names no model (code)"); continue
             try:
                 calls_in = chain(top)
             except Contradiction:
@@ -571,6 +569,16 @@ def sources_block(run, pieces):
         groups.setdefault((short(d + "/x")[:-1] if LESSON.match(d + "/x") else d + "/", w), []).append(os.path.basename(p))
     out.append(f"- Not checked ({len(run.not_checked)}): " + ("; ".join(
         f"{d}{n[0] if len(n) == 1 else '{' + ', '.join(n) + '}'} ({w})" for (d, w), n in groups.items()) or "none"))
+    part = []   # lessons counted from only some of their files: fix rounds there are a floor
+    for pc in pieces:
+        if pc.id.startswith("lesson:"):
+            d = f"video/studio/videos/{pc.id[7:]}/"
+            b = sum(1 for f in run.files["video lessons"] if run.rel(f).startswith(d))
+            miss = sum(1 for f, _ in run.not_checked if f.startswith(d))
+            if miss:
+                part.append(f"{pc.id[7:]} ({b - miss} of {b} files)")
+    if part:
+        out.append("- Counted from part of their files, so their fix rounds are a floor: " + "; ".join(part))
     out.append("- Not verdict files: " + "; ".join(f"{p} ({w})" for p, w in NOT_VERDICT))
     out.append("- Usage: no file holds Claude tokens per review (coo/USAGE.md counts runs; kimi/, video/watch/ hold other vendors')")
     return out

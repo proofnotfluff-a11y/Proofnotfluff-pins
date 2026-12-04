@@ -55,6 +55,8 @@ def build(root):
         "facts-captions.json": dict(call("facts-captions", True, "2026-10-29T10:57:13-05:00"), round="delta-ai-line",
                                     prior=dict(call("facts-captions", True, "2026-10-28T23:15:26-05:00"), round=1))})
     lesson(root, "lone-round", {"design.json": dict(call("design", True, t.format(9)), round=1), "facts.json": call("facts", True, t.format(9))})
+    lesson(root, "code-on-top", {"story.json": dict(call("story", True, t.format(15), reviewer="anim.py storycarry"), round=2,
+                                                    earlier=dict(call("story", False, t.format(9)), round=1))})
     lesson(root, "kimi", {"facts.json": call("facts", True, t.format(9), reviewer="kimi k3.1-pro")})
     lesson(root, "no-pass", {"facts.json": {"gate": "facts", "at": t.format(9), "reviewer": "fresh opus agent"}})
     lesson(root, "sunday-11pm", {"facts.json": call("facts", True, "2026-11-29T23:00:00-06:00")})
@@ -119,6 +121,7 @@ def main():
         case("a -confirm call is a later, separate verdict", seq("override-confirm") == [False, False, True, True]
              and by["override-confirm"].verdicts[2][2] == [oc.replace(".json", "-confirm.json")], by["override-confirm"].verdicts)
         case("a gate's lone call with round 1 does not add a verdict", seq("lone-round") == [True], seq("lone-round"))
+        case("a fresh call nested under a code call still counts", seq("code-on-top") == [False], seq("code-on-top"))
         case("a code check (copy.json) is left out", seq("first-try") == [True] and run.excluded, run.excluded)
         case("a piece with 1 fix round", seq("one-fix") == [False, True], seq("one-fix"))
         case("a piece failing twice counts as a second fail", R.stats([by["two-fails"]], "0")[3] == "1", seq("two-fails"))
@@ -154,6 +157,8 @@ def main():
         case("the definitions line carries numbers from code", "Fix rounds = verdicts after the first, including a re-check "
              "after a pass" in text and "(0 of the " in text and "baseline first-try passes are legal, 0 with that wording)" in text)
         case("kinds seen twice come from the failure log", "tap-target-small 2x (not in a contract)" in text)
+        case("a lesson counted from part of its files is named as a floor",
+             "Counted from part of their files, so their fix rounds are a floor: " in text and "contradict (1 of 2 files)" in text)
         case("the Sources block counts overrides with their paths", f"Overruled by Todd (each stays a FAIL): 1: {R.short(oc)}" in text and R.short(oc) == "override-confirm:render-critic.json")
         case("the Sources block lists not checked files", "scout/reviews/broken.json" in text and "Not checked (" in text)
         out = os.path.join(tmp, "stats.md")

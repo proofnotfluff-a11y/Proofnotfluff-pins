@@ -10,5 +10,4 @@ Current state only; history: coo/DECISIONS-*.md. Goal: one $1,000 net month by J
 - Box: every studio run fills the GEEKOM night queue; no Fable anywhere.
 - Open (Nov 7 foundations): Todd's account connector cleanup; his call on pausing video-line changes. Video lab: no notes since Oct 29.
 - Priority (Todd, Nov 8): perfect the social engine. Next: asset scan. Radar redesign: launches/radar-design-brief.md. Grid-down library: steps 1 to 4 live Nov 7 (geekom.local, laptop only; PNF-OFFLINE, outage port, offline-chat); Model Chat live; media models queued (scripts/media); model scout Sun; next modem test Sun 1 to 3:30 pm, then 5, 6, drill.
-- Reviews (Todd, Dec 4): findings and failure log rules coo/REVIEW.md; numbers coo/REVIEW-STATS.md (baseline before Dec 4; usage not measured here). Compare around Jan 1, 2027.
 - Parked: Back Office demo, Step 3 cities, NYC pest, builder outreach, free plan. Usage: coo/USAGE.md (Todd pauses API lister).

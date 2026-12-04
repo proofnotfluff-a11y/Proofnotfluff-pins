@@ -1,0 +1,23 @@
+# Failure log (Todd, Dec 4, 2026: log the repeat failures). One line per reviewer finding; tools/fail_log.py checks it.
+# date | job | piece | criterion | score | spot | root cause | fix | kind
+# score: 1 to 5, or blocker, note, fail. spot: the exact file:line, timestamp, screen or element. kind: a slug, e.g. tap-target-small.
+# Add a line with python3 tools/fail_log.py add. Over 12,288 bytes, the oldest lines move to archive/coo-FAILURES.md.
+# A kind seen twice goes into its builder's contract as the text "Known repeat <kind>".
+2026-12-04 | review-tracking | review_stats baseline | counts match raw files | 2 | tools/review_stats.py:184 | nested earlier calls assumed oldest first; some lessons store them newest first and no planted case had that shape | order nested calls by their round field; contradicting files go to not checked; planted two-gate case | verdict-parse-miss
+2026-12-04 | review-tracking | review_stats baseline | counts match raw files | 2 | video/studio/videos/2026-11-18-lsa-max-bid/05_render/reviews | string round labels such as r12 were each placed last as separate verdicts | read rN labels as round N | verdict-parse-miss
+2026-12-04 | review-tracking | REVIEW-STATS.md | nothing estimated | 4 | tools/review_stats.py:450 | baseline printed 0 for something never recorded | print not recorded before Dec 4 | zero-for-unknown
+2026-12-04 | review-tracking | REVIEW-STATS.md | nothing estimated | 4 | tools/review_stats.py:452 | counted marker files while the rule writes a number of findings | sum the number after the colon | rule-code-mismatch
+2026-12-04 | review-tracking | REVIEW-STATS.md | nothing estimated | 4 | coo/REVIEW-STATS.md:3 | page leaves out what fix rounds, legal passes and undated calls mean | add a definitions line | label-unclear
+2026-12-04 | review-tracking | coo/DECISIONS-2026-12-04.md | one home per fact | 4 | coo/DECISIONS-2026-12-04.md:6 | decision written before the home was chosen | name coo/REVIEW.md as the home | source-missing
+2026-12-04 | review-tracking | fail_log header | one home per fact | 4 | coo/FAILURES.md:4 | cap figure typed into the header and docstring | build the header from CAP; docstring points at CAP | cap-two-homes
+2026-12-04 | review-tracking | test_review_stats | gates catch planted fails | 4 | tools/test_review_stats.py:46 | only a single-dict nested case was planted | plant a two-gate newest-first lesson | verdict-parse-miss
+2026-12-04 | review-tracking | coo/REVIEW.md | builder can follow first time | 3 | coo/REVIEW.md:8 | rule assumed every job has a verdict file | name the verdict file per job, and seo/RESULTS.md where none | rule-gap
+2026-12-04 | review-tracking | coo/REVIEW.md | builder can follow first time | 3 | coo/REVIEW.md:12 | command placeholders never run as printed | quote free text; list lower-case fail, blocker, note | rule-not-runnable
+2026-12-04 | review-tracking | coo/REVIEW.md | builder can follow first time | 3 | coo/REVIEW.md:16 | repeat step written without who, when, or the sealed-gate limit | name the run, the REPEATS.md overflow and a report line to Todd for code checks | rule-no-actor
+2026-12-04 | review-tracking | coo/REVIEW.md | builder can follow first time | 3 | coo/REVIEW.md:22 | no step records real tokens and no one runs the numbers | add the usage field rule and who runs the script | rule-gap
+2026-12-04 | review-tracking | coo/REVIEW.md | builder can follow first time | 3 | coo/REVIEW.md:3 | video scope left open instead of stated | state that none of it binds the video line until Todd decides | rule-gap
+2026-12-04 | review-tracking | review_stats baseline | counts match raw files | 4 | tools/review_stats.py:246 | a code call on top of a file dropped the whole file, fresh calls nested under it too; no planted case | drop code calls one by one; planted code-on-top case | verdict-parse-miss
+2026-12-04 | review-tracking | REVIEW-STATS.md | nothing estimated | 4 | coo/REVIEW-STATS.md Sources, Not checked line | a partly read piece is counted with no note that its fix rounds are a floor | name partly read pieces and call their numbers a floor | label-unclear
+2026-12-04 | review-tracking | fail_log header | one home per fact | 4.5 | coo/FAILURES.md:4 | the header restates the repeat rule and the cap figure | point the header at coo/REVIEW.md | cap-two-homes
+2026-12-04 | review-tracking | test_review_stats | gates catch planted fails | 4.5 | tools/review_stats.py:246 | a new rule shipped in the fix round without its planted case | plant every new rule | test-not-wired
+2026-12-04 | review-tracking | REVIEW-STATS.md | plain words | 4.5 | coo/REVIEW-STATS.md Sources | path lists squeezed into brace lists to fit a size aim | plain path lines; let the aim give | label-unclear

@@ -2,16 +2,16 @@
  "about": "Hashes of the gate files; check_repo gate-guard fails when one changes without a new seal. Seal only after Todd's word in a live chat is in that day's coo/DECISIONS file.",
  "files": {
   "tools/check_repo.py": {
-   "sha256": "1835f26ec231ce077339c2e930b8874228f24015ae640dff0d3c7b56bd560925",
-   "approved": "coo/DECISIONS-2026-11-08.md"
+   "sha256": "8a0318db29ac0134c32fe2c6325a80350d1f3fcdf5e66e95345ed2b77bbfd592",
+   "approved": "coo/DECISIONS-2026-12-04.md"
   },
   "tools/test_check_repo.py": {
-   "sha256": "59dd77e47f5d6201eccda58257c7a4f89ad47156fa01f16fbeb75a8053fb8086",
-   "approved": "coo/DECISIONS-2026-11-07.md"
+   "sha256": "40d132e39090f68b8143cda9c12d88ced5e71d3ad0ed4f6ac9628125e837253a",
+   "approved": "coo/DECISIONS-2026-12-04.md"
   },
   "tools/test_gates.py": {
-   "sha256": "108ea05e4ca8cafcbcb71c6c22c9852562e8403a10b48715152bfafda8c15244",
-   "approved": "coo/DECISIONS-2026-11-07.md"
+   "sha256": "2c727c7e4d079d5a17a2264164f65d64dabf60e42f47009655c6df6d2d8c01cb",
+   "approved": "coo/DECISIONS-2026-12-04.md"
   },
   "tools/context_gate.py": {
    "sha256": "d996ce2e0e81e70af76a1c702b26bfd6faeb1002af65c53883e9d243f6a6a4b6",
@@ -20,6 +20,10 @@
   "tools/copy_gate.py": {
    "sha256": "c0d7eaaf348e5b94627511b48119e8ba4859fc4a94491316721edb96354c6d55",
    "approved": "coo/DECISIONS-2026-11-07.md"
+  },
+  "tools/fail_log.py": {
+   "sha256": "875d3e21ce2b64d165dc62a586d175aa319eb1f9aec3171a7054a321ccddb708",
+   "approved": "coo/DECISIONS-2026-12-04.md"
   }
  }
 }

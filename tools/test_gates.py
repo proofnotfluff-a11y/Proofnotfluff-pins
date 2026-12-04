@@ -694,6 +694,88 @@ def construction_role_cases():
            R.validate_drafts(doc(body.replace("Hi there,", "Hi Dana,")), {"chi-fixture": lead}, {pr["prospect_id"]: pr}), True)
 
 
+def fail_log_cases():
+    """tools/fail_log.py, the failure log gate (Todd, Dec 4, 2026: log the repeat failures). Each case runs on a log,
+    an archive and a contract folder in a temp dir, never the real coo/FAILURES.md."""
+    import fail_log as F
+    good = ["2026-12-04 | video | lesson-x | type | 3.5 | 05_render/sheet.jpg frame 4 | caption under 42 px | 48 px floor | text-too-small",
+            "2026-12-04 | legal | 8 | claims | fail | listing line 3 | no source for the count | source line added | unsourced-number",
+            "2026-12-04 | site | calc page | tap | note | docs/x.html button 2 | 30 px target | 44 px | tap-target-small"]
+    tmp = tempfile.mkdtemp(prefix="pnf-faillog-")
+    try:
+        log, arc, con = (os.path.join(tmp, n) for n in ("FAILURES.md", "archive.md", "contracts"))
+        os.makedirs(con)
+
+        def check(lines, strict=False, archive_lines=(), contract=""):
+            open(log, "w", encoding="utf-8").write(F.HEADER + "".join(l + "\n" for l in lines))
+            open(arc, "w", encoding="utf-8").write("".join(l + "\n" for l in archive_lines))
+            open(os.path.join(con, "SKILL.md"), "w", encoding="utf-8").write(contract)
+            out, code, fails, flags = F.run_check(log, arc, [con], strict)
+            return out, code
+
+        def caught(name, lines, **kw):
+            out, code = check(lines, **kw)
+            expect("fail log: " + name, [l for l in out if l.startswith(("FAIL", "FLAG"))] if code else [], True)
+
+        out, code = check(good)
+        expect("fail log: 3 good lines passes", [l for l in out if l.startswith("FAIL")] or ([f"exit {code}"] if code else []), False)
+        caught("a line missing its spot fails", [good[0].replace("05_render/sheet.jpg frame 4", " ")])
+        caught("a line with 8 fields fails", [good[0].rsplit(" | ", 1)[0]])
+        caught("an em dash fails", [good[0].replace("caption under", "caption \u2014 under")])
+        caught("an en dash fails", [good[0].replace("caption under", "caption \u2013 under")])
+        caught("a bad date fails", [good[0].replace("2026-12-04", "2026-13-04", 1)])
+        caught("a bad kind slug fails", [good[0].replace("text-too-small", "Text_Too_Small")])
+        caught("a score over 5 fails", [good[0].replace(" 3.5 ", " 7 ")])
+        caught("a score word not on the list fails", [good[0].replace(" 3.5 ", " meh ")])
+        for vague in ("-", "--", "...", "None", "N/A", "na", "TBD", "unknown", "?"):
+            caught(f"a spot of {vague} fails", [good[0].replace("05_render/sheet.jpg frame 4", vague)])
+        out, code = check([good[0].replace("05_render/sheet.jpg frame 4", "vague")])
+        expect("fail log: a spot of vague passes", [l for l in out if l.startswith("FAIL")], False)
+        header_cap = f"{F.CAP:,} bytes" in F.HEADER and "12,288" not in open(os.path.join(ROOT, "tools", "fail_log.py")).read()
+        expect("fail log: the header's cap comes from CAP", [] if header_cap else ["cap typed into the header"], False)
+        big = [good[0].replace("lesson-x", f"lesson-{i}") for i in range(F.CAP // len(good[0]) + 5)]
+        caught("a file over the cap fails", big)
+        check(big)
+        before = open(log, "rb").read()
+        open(arc, "w").close(); os.remove(arc)
+        moved = F.do_archive(log, arc)
+        after, archived = open(log, "rb").read(), open(arc, "rb").read()
+        old_lines = before.decode().splitlines(keepends=True)
+        data = [l for l in old_lines if l.strip() and not l.startswith("#")]
+        ok = (moved > 0 and len(after) <= F.CAP * 0.75 and archived.endswith("".join(data[:moved]).encode())
+              and after == "".join([l for l in old_lines if l.startswith("#")] + data[moved:]).encode()
+              and F.run_check(log, arc, [con])[1] == 0)
+        expect("fail log: archive brings the log under 75% of the cap, lines moved byte for byte, header kept",
+               [] if ok else [f"moved {moved}, log {len(after)} bytes"], False)
+        twice = [good[2], good[2].replace("calc page", "other page")]
+        out, code = check(twice)
+        expect("fail log: a kind seen twice with no contract entry is flagged", [l for l in out if l.startswith("FLAG")], True)
+        expect("fail log: a flag alone does not fail without --strict", [f"exit {code}"] if code else [], False)
+        caught("a kind seen twice with no contract entry fails --strict", twice, strict=True)
+        caught("a bare slug in a contract does not count as an entry", twice, strict=True, contract="Watch tap-target-small.\n")
+        caught("a kind seen once in the log and once in the archive is flagged", [good[2]], strict=True, archive_lines=[good[2]])
+        out, code = check(twice, strict=True, contract="Known repeat tap-target-small: 44 px targets.\n")
+        expect("fail log: a kind seen twice that is in a contract passes", [l for l in out if l.startswith(("FAIL", "FLAG"))], False)
+        check(good)
+        size = os.path.getsize(log)
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "fail_log.py"), "add", "--log", log, "--archive", arc,
+                            "--date", "2026-12-04", "--job", "video", "--piece", "p", "--criterion", "c", "--score", "4",
+                            "--spot", "", "--cause", "r", "--fix", "f", "--kind", "k"], capture_output=True, text=True)
+        expect("fail log: add refuses a line with an empty spot", ["refused"] if r.returncode == 1 and os.path.getsize(log) == size else [], True)
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "fail_log.py"), "add", "--log", log, "--archive", arc,
+                            "--date", "2026-12-04", "--job", "video", "--piece", "p", "--criterion", "c", "--score", "4",
+                            "--spot", "scene.js:12", "--cause", "r", "--fix", "f", "--kind", "k-one"], capture_output=True, text=True)
+        r2 = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "fail_log.py"), "add", "--log", log, "--archive", arc,
+                             "--date", "2026-12-04", "--job", "video", "--piece", "p", "--criterion", "c", "--score", "4",
+                             "--spot", "n/a", "--cause", "r", "--fix", "f", "--kind", "k"], capture_output=True, text=True)
+        expect("fail log: add refuses a spot of n/a", ["refused"] if r2.returncode == 1 and "k-one" in open(log).read()
+               and "| n/a |" not in open(log).read() else [], True)
+        expect("fail log: add appends a good line that then passes",
+               [] if r.returncode == 0 and F.run_check(log, arc, [con])[1] == 0 and "k-one" in open(log).read() else [r.stdout], False)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def main():
     moat_cases()
     inbox_cases()
@@ -707,6 +789,7 @@ def main():
     signal_cases()
     pest_role_cases()
     construction_role_cases()
+    fail_log_cases()
     bad =[(n, p) for n, good, p in results if not good]
     for n, p in bad:
         print(f"FAIL {n} {p}")

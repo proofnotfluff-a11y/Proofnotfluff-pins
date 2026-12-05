@@ -1,32 +1,24 @@
 {
  "product": "Chicago Restaurant Daily List",
- "asOf": "2026-12-04",
- "asOfText": "Dec 4, 2026",
- "through": "2026-12-03",
- "throughText": "Dec 3, 2026",
- "recentFrom": "2026-11-20",
+ "asOf": "2026-12-05",
+ "asOfText": "Dec 5, 2026",
+ "through": "2026-12-04",
+ "throughText": "Dec 4, 2026",
+ "recentFrom": "2026-11-21",
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-04T19:54:27+00:00",
-  "rowsUpdatedAt": "2026-12-04T10:06:50+00:00",
+  "fetchedAt": "2026-12-05T19:30:37+00:00",
+  "rowsUpdatedAt": "2026-12-05T10:16:09+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
  "counts": {
-  "pests": 10,
-  "hood": 4,
-  "places": 10
+  "pests": 1,
+  "hood": 0,
+  "places": 1
  },
  "history": [
-  {
-   "asOf": "2026-11-04",
-   "through": "2026-11-03",
-   "pests": 0,
-   "hood": 0,
-   "places": 0,
-   "withPhone": 0
-  },
   {
    "asOf": "2026-11-05",
    "through": "2026-11-03",
@@ -258,41 +250,27 @@
    "hood": 4,
    "places": 10,
    "withPhone": 10
+  },
+  {
+   "asOf": "2026-12-05",
+   "through": "2026-12-04",
+   "pests": 1,
+   "hood": 0,
+   "places": 1,
+   "withPhone": 1
   }
  ],
  "examples": [
   {
-   "area": "South Chicago",
-   "type": "Restaurant",
-   "result": "Pass w/ Conditions",
-   "trades": [
-    "pests",
-    "hood and exhaust"
-   ]
-  },
-  {
-   "area": "Gage Park",
+   "area": "Brighton Park",
    "type": "Restaurant",
    "result": "Fail",
-   "trades": [
-    "pests"
-   ]
-  },
-  {
-   "area": "Gage Park",
-   "type": "Bakery",
-   "result": "Pass w/ Conditions",
    "trades": [
     "pests"
    ]
   }
  ],
  "pestByDate": [
-  {
-   "date": "2026-11-20",
-   "pests": 0,
-   "restaurant": 0
-  },
   {
    "date": "2026-11-21",
    "pests": 0,
@@ -355,37 +333,42 @@
   },
   {
    "date": "2026-12-03",
+   "pests": 1,
+   "restaurant": 1
+  },
+  {
+   "date": "2026-12-04",
    "pests": 0,
    "restaurant": 0
   }
  ],
  "pestLast7": {
-  "from": "2026-11-27",
-  "to": "2026-12-03",
-  "inspections": 14,
-  "restaurantInspections": 11,
+  "from": "2026-11-28",
+  "to": "2026-12-04",
+  "inspections": 10,
+  "restaurantInspections": 8,
   "areas": [
    "Archer Heights",
+   "Brighton Park",
    "Gage Park",
    "Lincoln Square",
    "North Park",
    "South Chicago",
-   "South Deering",
    "West Town"
   ]
  },
  "note": "Places the City posted since the last daily list, with a failed or conditional result that cited a pest or a hood and exhaust violation. Business names are sent only to members.",
  "phones": {
-  "rows": 10,
-  "withPhone": 10,
+  "rows": 1,
+  "withPhone": 1,
   "coverage": 100.0
  },
  "seat": {
-  "asOf": "2026-12-04",
-  "places14": 20,
-  "new": 10,
-  "withPhone14": 16,
-  "coverage14": 80.0,
+  "asOf": "2026-12-05",
+  "places14": 21,
+  "new": 1,
+  "withPhone14": 17,
+  "coverage14": 81.0,
   "phonesChecked": true
  }
 }

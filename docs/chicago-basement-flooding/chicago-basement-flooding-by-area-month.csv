@@ -190,7 +190,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 2,West Ridge,2026-09,6,9
 2,West Ridge,2026-10,7,13
 2,West Ridge,2026-11,3,534
-2,West Ridge,2026-12,0,2
+2,West Ridge,2026-12,0,3
 3,Uptown,2019-01,0,3
 3,Uptown,2019-02,0,20
 3,Uptown,2019-03,1,16
@@ -1822,7 +1822,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 19,Belmont Cragin,2026-09,7,25
 19,Belmont Cragin,2026-10,3,12
 19,Belmont Cragin,2026-11,2,12
-19,Belmont Cragin,2026-12,0,2
+19,Belmont Cragin,2026-12,0,3
 20,Hermosa,2019-01,0,2
 20,Hermosa,2019-02,0,5
 20,Hermosa,2019-03,0,6
@@ -4126,7 +4126,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 43,South Shore,2026-09,8,7
 43,South Shore,2026-10,10,10
 43,South Shore,2026-11,5,5
-43,South Shore,2026-12,0,2
+43,South Shore,2026-12,0,3
 44,Chatham,2019-01,0,3
 44,Chatham,2019-02,1,5
 44,Chatham,2019-03,6,10
@@ -6142,7 +6142,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 64,Clearing,2026-09,2,9
 64,Clearing,2026-10,1,7
 64,Clearing,2026-11,1,6
-64,Clearing,2026-12,0,0
+64,Clearing,2026-12,0,1
 65,West Lawn,2019-01,0,11
 65,West Lawn,2019-02,0,16
 65,West Lawn,2019-03,4,12
@@ -6238,7 +6238,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 65,West Lawn,2026-09,3,13
 65,West Lawn,2026-10,2,16
 65,West Lawn,2026-11,0,8
-65,West Lawn,2026-12,0,1
+65,West Lawn,2026-12,0,2
 66,Chicago Lawn,2019-01,0,6
 66,Chicago Lawn,2019-02,1,8
 66,Chicago Lawn,2019-03,6,13
@@ -6430,7 +6430,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 67,West Englewood,2026-09,7,15
 67,West Englewood,2026-10,3,11
 67,West Englewood,2026-11,3,8
-67,West Englewood,2026-12,0,0
+67,West Englewood,2026-12,1,0
 68,Englewood,2019-01,0,5
 68,Englewood,2019-02,2,5
 68,Englewood,2019-03,9,7

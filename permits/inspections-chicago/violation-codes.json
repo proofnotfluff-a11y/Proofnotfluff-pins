@@ -1,18 +1,18 @@
 {
- "ranAt": "2026-12-01T00:18:18+00:00",
- "since": "2026-10-20",
- "inspections": 1226,
+ "ranAt": "2026-12-08T00:44:05+00:00",
+ "since": "2026-10-27",
+ "inspections": 1156,
  "codes": [
   {
    "code": 1,
    "title": "PERSON IN CHARGE PRESENT, DEMONSTRATES KNOWLEDGE, AND PERFORMS DUTIES",
-   "count": 28,
+   "count": 29,
    "keywordHits": {}
   },
   {
    "code": 2,
    "title": "CITY OF CHICAGO FOOD SERVICE SANITATION CERTIFICATE",
-   "count": 75,
+   "count": 69,
    "keywordHits": {}
   },
   {
@@ -24,13 +24,13 @@
   {
    "code": 5,
    "title": "PROCEDURES FOR RESPONDING TO VOMITING AND DIARRHEAL EVENTS",
-   "count": 28,
+   "count": 26,
    "keywordHits": {}
   },
   {
    "code": 6,
    "title": "PROPER EATING, TASTING, DRINKING, OR TOBACCO USE",
-   "count": 3,
+   "count": 4,
    "keywordHits": {}
   },
   {
@@ -48,20 +48,14 @@
   {
    "code": 10,
    "title": "ADEQUATE HANDWASHING SINKS PROPERLY SUPPLIED AND ACCESSIBLE",
-   "count": 156,
+   "count": 136,
    "keywordHits": {
-    "plumbing": 16
+    "plumbing": 17
    }
   },
   {
    "code": 11,
    "title": "FOOD OBTAINED FROM APPROVED SOURCE",
-   "count": 1,
-   "keywordHits": {}
-  },
-  {
-   "code": 12,
-   "title": "FOOD RECEIVED AT PROPER TEMPERATURE",
    "count": 1,
    "keywordHits": {}
   },
@@ -77,7 +71,7 @@
   {
    "code": 14,
    "title": "REQUIRED RECORDS AVAILABLE: SHELLSTOCK TAGS, PARASITE DESTRUCTION",
-   "count": 6,
+   "count": 4,
    "keywordHits": {}
   },
   {
@@ -89,7 +83,7 @@
   {
    "code": 16,
    "title": "FOOD-CONTACT SURFACES: CLEANED & SANITIZED",
-   "count": 80,
+   "count": 75,
    "keywordHits": {
     "roach": 1
    }
@@ -97,13 +91,13 @@
   {
    "code": 21,
    "title": "PROPER HOT HOLDING TEMPERATURES",
-   "count": 7,
+   "count": 8,
    "keywordHits": {}
   },
   {
    "code": 22,
    "title": "PROPER COLD HOLDING TEMPERATURES",
-   "count": 28,
+   "count": 27,
    "keywordHits": {}
   },
   {
@@ -115,7 +109,7 @@
   {
    "code": 25,
    "title": "CONSUMER ADVISORY PROVIDED FOR RAW/UNDERCOOKED FOOD",
-   "count": 11,
+   "count": 8,
    "keywordHits": {}
   },
   {
@@ -130,19 +124,19 @@
   {
    "code": 29,
    "title": "COMPLIANCE WITH VARIANCE/SPECIALIZED PROCESS/HACCP",
-   "count": 5,
+   "count": 3,
    "keywordHits": {}
   },
   {
    "code": 32,
    "title": "VARIANCE OBTAINED FOR SPECIALIZED PROCESSING METHODS",
-   "count": 4,
+   "count": 3,
    "keywordHits": {}
   },
   {
    "code": 33,
    "title": "PROPER COOLING METHODS USED; ADEQUATE EQUIPMENT FOR TEMPERATURE CONTROL",
-   "count": 22,
+   "count": 19,
    "keywordHits": {}
   },
   {
@@ -154,46 +148,45 @@
   {
    "code": 36,
    "title": "THERMOMETERS PROVIDED & ACCURATE",
-   "count": 45,
+   "count": 43,
    "keywordHits": {}
   },
   {
    "code": 37,
    "title": "FOOD PROPERLY LABELED; ORIGINAL CONTAINER",
-   "count": 58,
+   "count": 50,
    "keywordHits": {}
   },
   {
    "code": 38,
    "title": "INSECTS, RODENTS, & ANIMALS NOT PRESENT",
-   "count": 259,
+   "count": 243,
    "keywordHits": {
-    "rodent": 82,
-    "droppings": 58,
-    "roach": 31,
-    "insect": 49,
-    "grease": 2,
-    "grease_trap": 2,
-    "flies": 38,
-    "plumbing": 4
+    "insect": 50,
+    "rodent": 74,
+    "droppings": 52,
+    "flies": 32,
+    "roach": 30,
+    "plumbing": 5,
+    "grease": 3,
+    "grease_trap": 3
    }
   },
   {
    "code": 39,
    "title": "CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY",
-   "count": 84,
+   "count": 73,
    "keywordHits": {
     "plumbing": 2,
     "insect": 2,
     "grease": 1,
-    "grease_trap": 1,
-    "filter": 1
+    "grease_trap": 1
    }
   },
   {
    "code": 40,
    "title": "PERSONAL CLEANLINESS",
-   "count": 35,
+   "count": 31,
    "keywordHits": {}
   },
   {
@@ -211,13 +204,13 @@
   {
    "code": 43,
    "title": "IN-USE UTENSILS: PROPERLY STORED",
-   "count": 19,
+   "count": 17,
    "keywordHits": {}
   },
   {
    "code": 44,
    "title": "UTENSILS, EQUIPMENT & LINENS: PROPERLY STORED, DRIED, & HANDLED",
-   "count": 30,
+   "count": 26,
    "keywordHits": {
     "plumbing": 2
    }
@@ -225,10 +218,8 @@
   {
    "code": 45,
    "title": "SINGLE-USE/SINGLE-SERVICE ARTICLES: PROPERLY STORED & USED",
-   "count": 17,
-   "keywordHits": {
-    "plumbing": 1
-   }
+   "count": 15,
+   "keywordHits": {}
   },
   {
    "code": 46,
@@ -239,27 +230,29 @@
   {
    "code": 47,
    "title": "FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED",
-   "count": 247,
+   "count": 230,
    "keywordHits": {
-    "filter": 2,
-    "grease": 2
+    "filter": 1,
+    "grease": 1
    }
   },
   {
    "code": 48,
    "title": "WAREWASHING FACILITIES: INSTALLED, MAINTAINED & USED; TEST STRIPS",
-   "count": 52,
+   "count": 54,
    "keywordHits": {
-    "plumbing": 9,
+    "plumbing": 10,
     "grease": 1
    }
   },
   {
    "code": 49,
    "title": "NON-FOOD/FOOD CONTACT SURFACES CLEAN",
-   "count": 225,
+   "count": 213,
    "keywordHits": {
-    "grease": 56,
+    "flies": 1,
+    "grease": 58,
+    "roach": 1,
     "droppings": 1,
     "grease_trap": 6,
     "hood": 3,
@@ -269,7 +262,7 @@
   {
    "code": 50,
    "title": "HOT & COLD WATER AVAILABLE; ADEQUATE PRESSURE",
-   "count": 12,
+   "count": 13,
    "keywordHits": {
     "plumbing": 2
    }
@@ -277,9 +270,9 @@
   {
    "code": 51,
    "title": "PLUMBING INSTALLED; PROPER BACKFLOW DEVICES",
-   "count": 187,
+   "count": 167,
    "keywordHits": {
-    "plumbing": 143,
+    "plumbing": 130,
     "grease": 2,
     "grease_trap": 2
    }
@@ -287,81 +280,85 @@
   {
    "code": 52,
    "title": "SEWAGE & WASTE WATER PROPERLY DISPOSED",
-   "count": 17,
+   "count": 14,
    "keywordHits": {
-    "grease": 7,
-    "plumbing": 11,
-    "grease_trap": 5
+    "plumbing": 10,
+    "grease": 5,
+    "grease_trap": 3
    }
   },
   {
    "code": 53,
    "title": "TOILET FACILITIES: PROPERLY CONSTRUCTED, SUPPLIED, & CLEANED",
-   "count": 108,
+   "count": 100,
    "keywordHits": {
-    "plumbing": 5
+    "grease": 1,
+    "plumbing": 4
    }
   },
   {
    "code": 54,
    "title": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED",
-   "count": 49,
+   "count": 48,
    "keywordHits": {
-    "rodent": 5,
-    "grease": 6,
-    "insect": 5
+    "grease": 10,
+    "plumbing": 1,
+    "rodent": 6,
+    "insect": 4
    }
   },
   {
    "code": 55,
    "title": "PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN",
-   "count": 630,
+   "count": 582,
    "keywordHits": {
-    "rodent": 5,
-    "droppings": 5,
-    "exhaust": 10,
-    "grease": 65,
-    "roach": 2,
-    "plumbing": 63,
-    "insect": 8,
+    "grease": 64,
     "grease_trap": 15,
-    "hood": 4
+    "roach": 3,
+    "hood": 4,
+    "exhaust": 10,
+    "plumbing": 51,
+    "rodent": 6,
+    "insect": 9,
+    "droppings": 5
    }
   },
   {
    "code": 56,
    "title": "ADEQUATE VENTILATION & LIGHTING; DESIGNATED AREAS USED",
-   "count": 187,
+   "count": 178,
    "keywordHits": {
-    "hood": 83,
-    "filter": 44,
-    "exhaust": 67,
-    "grease": 39
+    "hood": 78,
+    "filter": 41,
+    "grease": 39,
+    "exhaust": 69
    }
   },
   {
    "code": 57,
    "title": "ALL FOOD EMPLOYEES HAVE FOOD HANDLER TRAINING",
-   "count": 104,
+   "count": 98,
    "keywordHits": {}
   },
   {
    "code": 58,
    "title": "ALLERGEN TRAINING AS REQUIRED",
-   "count": 123,
+   "count": 119,
    "keywordHits": {}
   },
   {
    "code": 59,
    "title": "PREVIOUS PRIORITY FOUNDATION VIOLATION CORRECTED",
-   "count": 30,
+   "count": 23,
    "keywordHits": {
-    "rodent": 9,
-    "droppings": 9,
-    "roach": 11,
-    "flies": 10,
-    "grease": 1,
+    "roach": 10,
+    "hood": 1,
+    "exhaust": 1,
     "insect": 2,
+    "rodent": 7,
+    "droppings": 7,
+    "flies": 8,
+    "grease": 1,
     "plumbing": 1
    }
   },
@@ -370,32 +367,24 @@
    "title": "PREVIOUS CORE VIOLATION CORRECTED",
    "count": 31,
    "keywordHits": {
-    "plumbing": 7,
+    "grease": 4,
+    "hood": 2,
+    "plumbing": 5,
     "rodent": 1,
     "roach": 1,
     "insect": 1,
-    "droppings": 1,
-    "grease": 4,
-    "hood": 2,
-    "exhaust": 2,
-    "filter": 1
+    "droppings": 1
    }
   },
   {
    "code": 61,
    "title": "SUMMARY REPORT DISPLAYED AND VISIBLE TO THE PUBLIC",
-   "count": 11,
+   "count": 12,
    "keywordHits": {}
   },
   {
    "code": 62,
    "title": "COMPLIANCE WITH CLEAN INDOOR AIR ORDINANCE",
-   "count": 1,
-   "keywordHits": {}
-  },
-  {
-   "code": 64,
-   "title": "MISCELLANEOUS / PUBLIC HEALTH ORDERS",
    "count": 1,
    "keywordHits": {}
   }
@@ -404,111 +393,111 @@
   {
    "result": "Pass",
    "type": "Canvass",
-   "count": 205
+   "count": 200
   },
   {
    "result": "Pass",
    "type": "Canvass Re-Inspection",
-   "count": 167
+   "count": 151
   },
   {
    "result": "Pass",
    "type": "License",
-   "count": 125
+   "count": 114
   },
   {
    "result": "Pass",
    "type": "Complaint Re-Inspection",
-   "count": 85
+   "count": 74
   },
   {
    "result": "Out of Business",
    "type": "Canvass",
-   "count": 79
+   "count": 73
   },
   {
    "result": "Fail",
    "type": "Canvass",
-   "count": 77
-  },
-  {
-   "result": "Pass",
-   "type": "Complaint",
-   "count": 49
-  },
-  {
-   "result": "Fail",
-   "type": "License",
-   "count": 49
-  },
-  {
-   "result": "Fail",
-   "type": "Complaint",
-   "count": 46
+   "count": 67
   },
   {
    "result": "No Entry",
    "type": "Non-Inspection",
-   "count": 45
+   "count": 58
+  },
+  {
+   "result": "Pass",
+   "type": "Complaint",
+   "count": 50
+  },
+  {
+   "result": "Fail",
+   "type": "License",
+   "count": 47
+  },
+  {
+   "result": "Fail",
+   "type": "Complaint",
+   "count": 43
   },
   {
    "result": "Pass",
    "type": "License Re-Inspection",
-   "count": 39
-  },
-  {
-   "result": "Pass",
-   "type": "Short Form Complaint",
-   "count": 35
+   "count": 40
   },
   {
    "result": "Pass w/ Conditions",
    "type": "Canvass",
-   "count": 34
+   "count": 38
+  },
+  {
+   "result": "Pass",
+   "type": "Short Form Complaint",
+   "count": 31
   },
   {
    "result": "Not Ready",
    "type": "License",
-   "count": 32
-  },
-  {
-   "result": "Pass w/ Conditions",
-   "type": "License",
-   "count": 25
-  },
-  {
-   "result": "Pass w/ Conditions",
-   "type": "Complaint",
-   "count": 25
-  },
-  {
-   "result": "Fail",
-   "type": "Canvass Re-Inspection",
-   "count": 22
+   "count": 28
   },
   {
    "result": "No Entry",
    "type": "Complaint",
-   "count": 21
+   "count": 23
+  },
+  {
+   "result": "Pass w/ Conditions",
+   "type": "Complaint",
+   "count": 23
+  },
+  {
+   "result": "Pass w/ Conditions",
+   "type": "License",
+   "count": 19
+  },
+  {
+   "result": "Fail",
+   "type": "Canvass Re-Inspection",
+   "count": 17
   },
   {
    "result": "Fail",
    "type": "Complaint Re-Inspection",
-   "count": 14
+   "count": 11
   },
   {
    "result": "Pass w/ Conditions",
    "type": "Canvass Re-Inspection",
-   "count": 13
-  },
-  {
-   "result": "Fail",
-   "type": "Short Form Complaint",
-   "count": 8
+   "count": 10
   },
   {
    "result": "Pass w/ Conditions",
    "type": "Complaint Re-Inspection",
+   "count": 9
+  },
+  {
+   "result": "Fail",
+   "type": "Short Form Complaint",
    "count": 8
   },
   {
@@ -519,12 +508,12 @@
   {
    "result": "Pass w/ Conditions",
    "type": "License Re-Inspection",
-   "count": 5
+   "count": 4
   },
   {
    "result": "Pass w/ Conditions",
    "type": "Short Form Complaint",
-   "count": 5
+   "count": 3
   },
   {
    "result": "Fail",
@@ -535,84 +524,102 @@
    "result": "No Entry",
    "type": "Canvass Re-Inspection",
    "count": 2
-  },
-  {
-   "result": "Not Ready",
-   "type": "Short Form Complaint",
-   "count": 1
-  },
-  {
-   "result": "No Entry",
-   "type": "Complaint Re-Inspection",
-   "count": 1
-  },
-  {
-   "result": "No Entry",
-   "type": "Canvass",
-   "count": 1
   },
   {
    "result": "Out of Business",
    "type": "Complaint",
+   "count": 1
+  },
+  {
+   "result": "Out of Business",
+   "type": "Canvass Re-Inspection",
+   "count": 1
+  },
+  {
+   "result": "Pass w/ Conditions",
+   "type": "Suspected Food Poisoning",
+   "count": 1
+  },
+  {
+   "result": "Not Ready",
+   "type": "Short Form Complaint",
+   "count": 1
+  },
+  {
+   "result": "No Entry",
+   "type": "Complaint Re-Inspection",
+   "count": 1
+  },
+  {
+   "result": "No Entry",
+   "type": "Canvass",
    "count": 1
   }
  ],
  "facilityTypes": [
   [
    "Restaurant",
-   843
+   793
   ],
   [
    "Grocery Store",
-   117
+   110
   ],
   [
    "Children's Services Facility",
-   81
+   77
   ],
   [
    "Daycare Above and Under 2 Years",
-   28
+   34
   ],
   [
    "",
-   24
-  ],
-  [
-   "School",
-   21
+   22
   ],
   [
    "Bakery",
-   20
+   22
   ],
   [
    "Daycare (2 - 6 Years)",
+   17
+  ],
+  [
+   "School",
    14
   ],
   [
    "Long Term Care",
-   13
-  ],
-  [
-   "Hospital",
-   13
+   12
   ],
   [
    "Liquor",
-   11
-  ],
-  [
-   "Mobile Food Preparer",
-   8
+   9
   ],
   [
    "Catering",
-   7
+   6
+  ],
+  [
+   "Mobile Food Preparer",
+   6
+  ],
+  [
+   "Hospital",
+   5
+  ],
+  [
+   "Shared Kitchen",
+   4
+  ],
+  [
+   "GROCERY/TAQUERIA",
+   2
   ],
   [
    "Golden Diner",
-   4
+   2
   ],
   [
    "PRIVATE SCHOOL",
@@ -627,15 +634,15 @@
    2
   ],
   [
-   "TAVERN",
-   2
-  ],
-  [
    "SUIT STORE",
    2
   ],
   [
-   "GROCERY/TAQUERIA",
+   "BANQUET HALL",
+   1
+  ],
+  [
+   "ADULT DAYCARE",
    1
   ],
   [
@@ -659,11 +666,15 @@
    1
   ],
   [
-   "CHARTER SCHOOL",
+   "TAVERN",
    1
   ],
   [
    "LIVE POULTRY",
+   1
+  ],
+  [
+   "CHARTER SCHOOL",
    1
   ],
   [
@@ -676,10 +687,6 @@
   ],
   [
    "COOKING SCHOOL",
-   1
-  ],
-  [
-   "Mobile Food Dispenser",
    1
   ]
  ]

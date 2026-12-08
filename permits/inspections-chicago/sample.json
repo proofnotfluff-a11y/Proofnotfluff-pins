@@ -2,33 +2,49 @@
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "rowsUpdatedAt": "2026-11-30T10:15:31+00:00",
-  "fetchedAt": "2026-12-01T00:18:22+00:00",
+  "rowsUpdatedAt": "2026-12-07T10:18:03+00:00",
+  "fetchedAt": "2026-12-08T00:44:09+00:00",
   "modified": "Filtered by ProofNotFluff: food inspections of the last 7 days at licensed food businesses (schools, day care, hospitals, senior meal sites and mobile vendors left out) that failed with pest violations, failed or passed with conditions with hood, grease or grease trap violations, had a license (pre-opening) inspection, or failed twice in 30 days. Violation notes are read only to set category labels; inspector notes are not republished. Business-level fields only.",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
  },
  "window": {
-  "from": "2026-11-24",
-  "to": "2026-12-01"
+  "from": "2026-12-01",
+  "to": "2026-12-08"
  },
  "counts": {
-  "fetched": 1002,
-  "kept": 21,
+  "fetched": 961,
+  "kept": 29,
   "segments": {
-   "pests": 9,
-   "hoodGrease": 4,
-   "newOpening": 17,
+   "pests": 7,
+   "hoodGrease": 5,
+   "newOpening": 20,
    "repeatFail": 2
   },
   "excluded": {
-   "no lead segment (passed, or no buyer-relevant violation)": 39,
-   "institution or mobile vendor": 4
+   "institution or mobile vendor": 15,
+   "no lead segment (passed, or no buyer-relevant violation)": 46
   },
-  "licensePlaces": 17,
+  "licensePlaces": 19,
   "areas": [
    [
-    "Norwood Park",
+    "Near North Side",
     4
+   ],
+   [
+    "Lake View",
+    3
+   ],
+   [
+    "Near West Side",
+    3
+   ],
+   [
+    "Brighton Park",
+    2
+   ],
+   [
+    "Edgewater",
+    2
    ],
    [
     "Lincoln Square",
@@ -36,34 +52,18 @@
    ],
    [
     "South Lawndale",
-    2
+    1
    ],
    [
-    "Uptown",
-    2
+    "Kenwood",
+    1
+   ],
+   [
+    "Chatham",
+    1
    ],
    [
     "Gage Park",
-    1
-   ],
-   [
-    "Near West Side",
-    1
-   ],
-   [
-    "West Town",
-    1
-   ],
-   [
-    "Clearing",
-    1
-   ],
-   [
-    "Humboldt Park",
-    1
-   ],
-   [
-    "Loop",
     1
    ]
   ]
@@ -71,107 +71,41 @@
  "segments": {
   "pests": [
    {
-    "business": "Pete's Market",
-    "address": "5724 S Kedzie Ave",
-    "communityArea": "Gage Park",
-    "facilityType": "Grocery Store",
+    "business": "Wing Wah Lau",
+    "address": "4340 S Archer Ave",
+    "communityArea": "Brighton Park",
+    "facilityType": "Restaurant",
     "result": "Fail",
-    "inspectionType": "Complaint",
-    "date": "2026-11-27",
+    "inspectionType": "Canvass",
+    "date": "2026-12-03",
     "categories": [
      "Cleaning and sanitation",
-     "Grease trap",
      "Pests",
      "Plumbing"
     ]
    },
    {
-    "business": "Hilltop Family Restaurant",
-    "address": "2800 W Foster Ave",
-    "communityArea": "Lincoln Square",
+    "business": "Gordo's Tamales",
+    "address": "2811 W 55th St",
+    "communityArea": "Gage Park",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "Complaint",
+    "date": "2026-12-02",
+    "categories": [
+     "Cleaning and sanitation",
+     "Pests",
+     "Plumbing"
+    ]
+   },
+   {
+    "business": "New Banpojung, Inc.",
+    "address": "3450 W Foster Ave",
+    "communityArea": "North Park",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-11-27",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease buildup",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Taqueria Misantla Ver, Inc.",
-    "address": "3233 W Cermak Rd",
-    "communityArea": "South Lawndale",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Rush Bowls",
-    "address": "1651 W Roosevelt Rd",
-    "communityArea": "Near West Side",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": [
-     "Pests"
-    ]
-   },
-   {
-    "business": "Goddess and the Baker Bake House",
-    "address": "2032 W Hubbard St",
-    "communityArea": "West Town",
-    "facilityType": "Bakery",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Seoulspice",
-    "address": "233 S Wacker Dr",
-    "communityArea": "Loop",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-24",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Hilltop Family Restaurant",
-    "address": "2800 W Foster Ave",
-    "communityArea": "Lincoln Square",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-11-24",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease buildup",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Bojonos",
-    "address": "4187-4189 N Clarendon Ave",
-    "communityArea": "Uptown",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
@@ -180,28 +114,70 @@
     ]
    },
    {
-    "business": "A.P. Deli Inc. Xi",
-    "address": "1759 E 75th St",
-    "communityArea": "South Shore",
+    "business": "Little Caesar Enterprises, Inc.",
+    "address": "2906 W 63rd St",
+    "communityArea": "Chicago Lawn",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Complaint",
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
+     "Pests"
+    ]
+   },
+   {
+    "business": "Hub's Gyros II Inc",
+    "address": "5540 N Lincoln Ave",
+    "communityArea": "Lincoln Square",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "Short Form Complaint",
+    "date": "2026-12-01",
+    "categories": [
+     "Pests"
+    ]
+   },
+   {
+    "business": "Hilltop Family Restaurant",
+    "address": "2800 W Foster Ave",
+    "communityArea": "Lincoln Square",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "Canvass Re-Inspection",
+    "date": "2026-12-01",
+    "categories": [
+     "Cleaning and sanitation",
+     "Grease buildup",
+     "Hood and ventilation",
+     "Pests"
+    ]
+   },
+   {
+    "business": "El Tarasco",
+    "address": "4358 W 51st St",
+    "communityArea": "Archer Heights",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "Complaint",
+    "date": "2026-12-01",
+    "categories": [
+     "Cleaning and sanitation",
+     "Grease buildup",
+     "Hood and ventilation",
      "Pests"
     ]
    }
   ],
   "hoodGrease": [
    {
-    "business": "Pete's Market",
-    "address": "5724 S Kedzie Ave",
-    "communityArea": "Gage Park",
-    "facilityType": "Grocery Store",
-    "result": "Fail",
-    "inspectionType": "Complaint",
-    "date": "2026-11-27",
+    "business": "Anthony Supermarket",
+    "address": "3557 S California Ave",
+    "communityArea": "Brighton Park",
+    "facilityType": "Grocery/Taqueria",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Canvass",
+    "date": "2026-12-02",
     "categories": [
      "Cleaning and sanitation",
      "Grease trap",
@@ -210,16 +186,31 @@
     ]
    },
    {
-    "business": "Hilltop Family Restaurant",
-    "address": "2800 W Foster Ave",
-    "communityArea": "Lincoln Square",
+    "business": "African Food Palace",
+    "address": "8928 S Commercial Ave",
+    "communityArea": "South Chicago",
+    "facilityType": "Restaurant",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Complaint",
+    "date": "2026-12-02",
+    "categories": [
+     "Cleaning and sanitation",
+     "Hood and ventilation",
+     "Pests"
+    ]
+   },
+   {
+    "business": "New Banpojung, Inc.",
+    "address": "3450 W Foster Ave",
+    "communityArea": "North Park",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
+     "Hood and ventilation",
      "Pests"
     ]
    },
@@ -230,21 +221,22 @@
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
+     "Hood and ventilation",
      "Pests"
     ]
    },
    {
-    "business": "Bojonos",
-    "address": "4187-4189 N Clarendon Ave",
-    "communityArea": "Uptown",
+    "business": "El Tarasco",
+    "address": "4358 W 51st St",
+    "communityArea": "Archer Heights",
     "facilityType": "Restaurant",
     "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-24",
+    "inspectionType": "Complaint",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
@@ -255,133 +247,129 @@
   ],
   "newOpening": [
    {
-    "business": "Taqueria Misantla Ver, Inc.",
-    "address": "3233 W Cermak Rd",
-    "communityArea": "South Lawndale",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Rush Bowls",
-    "address": "1651 W Roosevelt Rd",
-    "communityArea": "Near West Side",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": [
-     "Pests"
-    ]
-   },
-   {
-    "business": "Goddess and the Baker Bake House",
-    "address": "2032 W Hubbard St",
-    "communityArea": "West Town",
-    "facilityType": "Bakery",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Gallo Chef",
-    "address": "6531 W 63rd St",
-    "communityArea": "Clearing",
-    "facilityType": "",
-    "result": "Not Ready",
-    "inspectionType": "License",
-    "date": "2026-11-25",
-    "categories": []
-   },
-   {
     "business": "Tropical Smoothie Cafe",
     "address": "2508 W Cermak Rd",
     "communityArea": "South Lawndale",
-    "facilityType": "",
-    "result": "Not Ready",
+    "facilityType": "Restaurant",
+    "result": "Pass",
     "inspectionType": "License",
-    "date": "2026-11-24",
+    "date": "2026-12-03",
     "categories": []
    },
    {
-    "business": "Tasty Burger & Chicken",
-    "address": "901 N Pulaski Rd",
-    "communityArea": "Humboldt Park",
-    "facilityType": "Restaurant",
-    "result": "Pass w/ Conditions",
+    "business": "Hahn Liquors 2",
+    "address": "1355 W Devon Ave",
+    "communityArea": "Edgewater",
+    "facilityType": "Grocery Store",
+    "result": "Pass",
     "inspectionType": "License",
-    "date": "2026-11-24",
+    "date": "2026-12-03",
+    "categories": []
+   },
+   {
+    "business": "Hahn Liquors 2",
+    "address": "1355 W Devon Ave",
+    "communityArea": "Edgewater",
+    "facilityType": "Grocery Store",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-03",
+    "categories": []
+   },
+   {
+    "business": "The Democrat",
+    "address": "4317 S Cottage Grove Ave",
+    "communityArea": "Kenwood",
+    "facilityType": "Liquor",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-02",
     "categories": [
      "Cleaning and sanitation"
     ]
    },
    {
-    "business": "Seoulspice",
-    "address": "233 S Wacker Dr",
-    "communityArea": "Loop",
+    "business": "The Art of Pizza Inc",
+    "address": "3033-3039 N Ashland Ave",
+    "communityArea": "Lake View",
+    "facilityType": "Restaurant",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-02",
+    "categories": [
+     "Cleaning and sanitation"
+    ]
+   },
+   {
+    "business": "Subway",
+    "address": "100 W 87th St",
+    "communityArea": "Chatham",
+    "facilityType": "Restaurant",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-02",
+    "categories": []
+   },
+   {
+    "business": "Masala Bowl",
+    "address": "3166-3168 N Clark St",
+    "communityArea": "Lake View",
+    "facilityType": "Restaurant",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-02",
+    "categories": [
+     "Cleaning and sanitation",
+     "Plumbing"
+    ]
+   },
+   {
+    "business": "Chipotle Mexican Grill #6216",
+    "address": "3345 N Lincoln Ave",
+    "communityArea": "Lake View",
+    "facilityType": "",
+    "result": "Not Ready",
+    "inspectionType": "License",
+    "date": "2026-12-02",
+    "categories": []
+   },
+   {
+    "business": "Tacos & Burgers House",
+    "address": "9510 S Ewing Ave",
+    "communityArea": "East Side",
+    "facilityType": "Restaurant",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-01",
+    "categories": []
+   },
+   {
+    "business": "Omakai Sushi",
+    "address": "951 W Fulton Market",
+    "communityArea": "Near West Side",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "License",
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
-     "Pests"
+     "Plumbing"
     ]
-   },
-   {
-    "business": "Le Shrimp Noodle",
-    "address": "2101 S China Pl",
-    "communityArea": "Armour Square",
-    "facilityType": "Restaurant",
-    "result": "Pass",
-    "inspectionType": "License",
-    "date": "2026-11-24",
-    "categories": [
-     "Pests"
-    ]
-   },
-   {
-    "business": "Holy Bagels Co.",
-    "address": "50 E Chicago",
-    "communityArea": "Near North Side",
-    "facilityType": "Restaurant",
-    "result": "Pass",
-    "inspectionType": "License",
-    "date": "2026-11-24",
-    "categories": []
-   },
-   {
-    "business": "Higgins Social",
-    "address": "8101 W Higgins Rd",
-    "communityArea": "Norwood Park",
-    "facilityType": "Restaurant",
-    "result": "Pass",
-    "inspectionType": "License",
-    "date": "2026-11-24",
-    "categories": []
    }
   ],
   "repeatFail": [
    {
-    "business": "Hilltop Family Restaurant",
-    "address": "2800 W Foster Ave",
-    "communityArea": "Lincoln Square",
+    "business": "New Banpojung, Inc.",
+    "address": "3450 W Foster Ave",
+    "communityArea": "North Park",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
+     "Hood and ventilation",
      "Pests"
     ]
    },
@@ -392,10 +380,11 @@
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
+     "Hood and ventilation",
      "Pests"
     ]
    }

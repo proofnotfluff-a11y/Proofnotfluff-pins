@@ -1,95 +1,79 @@
 {
  "product": "Chicago Restaurant Inspection Leads",
- "asOf": "2026-11-30",
- "asOfText": "Nov 30, 2026",
- "through": "2026-11-27",
- "throughText": "Nov 27, 2026",
+ "asOf": "2026-12-07",
+ "asOfText": "Dec 7, 2026",
+ "through": "2026-12-04",
+ "throughText": "Dec 4, 2026",
  "window": {
-  "from": "2026-10-29",
-  "to": "2026-11-27",
-  "newFrom": "2026-11-21",
-  "repeatFrom": "2026-08-30"
+  "from": "2026-11-05",
+  "to": "2026-12-04",
+  "newFrom": "2026-11-28",
+  "repeatFrom": "2026-09-06"
  },
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-01T00:18:22+00:00",
-  "rowsUpdatedAt": "2026-11-30T10:15:31+00:00",
+  "fetchedAt": "2026-12-08T00:44:09+00:00",
+  "rowsUpdatedAt": "2026-12-07T10:18:03+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
  "counts": {
-  "places": 217,
-  "flagged": 103,
-  "opening": 116,
+  "places": 194,
+  "flagged": 88,
+  "opening": 108,
   "repeat": 13,
-  "new": 34,
+  "new": 38,
   "byCat": {
-   "pests": 73,
-   "hood": 16,
-   "drain": 21,
-   "clean": 83
+   "pests": 64,
+   "hood": 19,
+   "drain": 17,
+   "clean": 71
   },
-  "flaggedFail": 75,
+  "flaggedFail": 67,
   "openingPassed": 82,
   "excluded": {
-   "business name is a person's name": 3,
-   "school, day care, hospital, senior or mobile vendor": 34,
-   "the City's latest result is out of business or not located": 2
+   "business name is a person's name": 1,
+   "school, day care, hospital, senior or mobile vendor": 32,
+   "the City's latest result is out of business or not located": 3
   },
-  "rowsRead": 1002,
-  "historyRead": 530,
+  "rowsRead": 961,
+  "historyRead": 484,
   "areas": [
    [
-    "West Town",
-    11
-   ],
-   [
-    "Loop",
-    11
-   ],
-   [
-    "Near North Side",
-    11
+    "Gage Park",
+    10
    ],
    [
     "Near West Side",
     10
    ],
    [
-    "Gage Park",
-    9
-   ],
-   [
     "Lincoln Square",
     8
    ],
    [
+    "Loop",
+    8
+   ],
+   [
+    "West Town",
+    7
+   ],
+   [
     "Brighton Park",
-    8
-   ],
-   [
-    "Humboldt Park",
-    8
-   ],
-   [
-    "Uptown",
-    7
-   ],
-   [
-    "Lower West Side",
-    7
-   ],
-   [
-    "West Ridge",
-    7
-   ],
-   [
-    "South Lawndale",
     6
    ],
    [
-    "Logan Square",
+    "South Shore",
+    6
+   ],
+   [
+    "Lake View",
+    6
+   ],
+   [
+    "Humboldt Park",
     6
    ],
    [
@@ -97,19 +81,39 @@
     6
    ],
    [
-    "Chicago Lawn",
+    "West Ridge",
     6
    ],
    [
-    "Hyde Park",
+    "Lower West Side",
+    6
+   ],
+   [
+    "Logan Square",
+    6
+   ],
+   [
+    "Near North Side",
+    5
+   ],
+   [
+    "Albany Park",
+    5
+   ],
+   [
+    "Irving Park",
+    5
+   ],
+   [
+    "Uptown",
+    5
+   ],
+   [
+    "South Lawndale",
     4
    ],
    [
-    "South Shore",
-    4
-   ],
-   [
-    "North Lawndale",
+    "Lincoln Park",
     4
    ],
    [
@@ -117,47 +121,15 @@
     4
    ],
    [
-    "New City",
+    "North Lawndale",
     4
-   ],
-   [
-    "Albany Park",
-    4
-   ],
-   [
-    "Irving Park",
-    4
-   ],
-   [
-    "Avondale",
-    4
-   ],
-   [
-    "Norwood Park",
-    3
-   ],
-   [
-    "Garfield Ridge",
-    3
-   ],
-   [
-    "Auburn Gresham",
-    3
-   ],
-   [
-    "O'Hare",
-    3
-   ],
-   [
-    "Lake View",
-    3
    ],
    [
     "Edgewater",
     3
    ],
    [
-    "West Elsdon",
+    "Chatham",
     3
    ],
    [
@@ -165,47 +137,39 @@
     3
    ],
    [
-    "East Side",
+    "Chicago Lawn",
     3
    ],
    [
-    "Clearing",
-    2
-   ],
-   [
-    "Chatham",
-    2
-   ],
-   [
-    "Englewood",
-    2
-   ],
-   [
-    "Jefferson Park",
-    2
-   ],
-   [
-    "South Deering",
-    2
-   ],
-   [
     "Rogers Park",
+    3
+   ],
+   [
+    "Norwood Park",
+    3
+   ],
+   [
+    "Hyde Park",
+    3
+   ],
+   [
+    "O'Hare",
+    3
+   ],
+   [
+    "New City",
+    3
+   ],
+   [
+    "Avondale",
+    3
+   ],
+   [
+    "South Chicago",
     2
    ],
    [
-    "Belmont Cragin",
-    2
-   ],
-   [
-    "Ashburn",
-    2
-   ],
-   [
-    "Forest Glen",
-    2
-   ],
-   [
-    "Portage Park",
+    "North Park",
     2
    ],
    [
@@ -213,7 +177,39 @@
     2
    ],
    [
-    "Lincoln Park",
+    "East Side",
+    2
+   ],
+   [
+    "Beverly",
+    2
+   ],
+   [
+    "Garfield Ridge",
+    2
+   ],
+   [
+    "South Deering",
+    2
+   ],
+   [
+    "Clearing",
+    2
+   ],
+   [
+    "Jefferson Park",
+    2
+   ],
+   [
+    "Auburn Gresham",
+    2
+   ],
+   [
+    "Ashburn",
+    2
+   ],
+   [
+    "Portage Park",
     2
    ],
    [
@@ -221,7 +217,7 @@
     1
    ],
    [
-    "Grand Boulevard",
+    "West Elsdon",
     1
    ],
    [
@@ -229,23 +225,27 @@
     1
    ],
    [
+    "Englewood",
+    1
+   ],
+   [
+    "Grand Boulevard",
+    1
+   ],
+   [
+    "Belmont Cragin",
+    1
+   ],
+   [
     "West Pullman",
     1
    ],
    [
-    "North Park",
+    "Forest Glen",
     1
    ],
    [
     "Roseland",
-    1
-   ],
-   [
-    "Beverly",
-    1
-   ],
-   [
-    "Morgan Park",
     1
    ],
    [
@@ -262,10 +262,6 @@
    ],
    [
     "Woodlawn",
-    1
-   ],
-   [
-    "Hermosa",
     1
    ]
   ]
@@ -300,34 +296,34 @@
   "flagged": [
    {
     "type": "Restaurant",
-    "area": "Lincoln Square",
-    "date": "2026-11-27",
+    "area": "Brighton Park",
+    "date": "2026-12-03",
     "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
+    "inspectionType": "Canvass",
     "categories": [
      "Pests",
      "Cleaning"
     ]
    },
    {
-    "type": "Grocery Store",
-    "area": "Gage Park",
-    "date": "2026-11-27",
-    "result": "Fail",
+    "type": "Restaurant",
+    "area": "South Chicago",
+    "date": "2026-12-02",
+    "result": "Pass w/ Conditions",
     "inspectionType": "Complaint",
     "categories": [
      "Pests",
-     "Grease trap and drains",
-     "Cleaning"
+     "Hood and exhaust"
     ]
    },
    {
-    "type": "Bakery",
-    "area": "Brighton Park",
-    "date": "2026-11-25",
+    "type": "Restaurant",
+    "area": "Montclare",
+    "date": "2026-12-02",
     "result": "Pass w/ Conditions",
-    "inspectionType": "Canvass",
+    "inspectionType": "Complaint Re-Inspection",
     "categories": [
+     "Grease trap and drains",
      "Cleaning"
     ]
    }
@@ -336,20 +332,21 @@
    {
     "type": "Restaurant",
     "area": "Lincoln Square",
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
     "categories": [
      "Pests",
+     "Hood and exhaust",
      "Cleaning"
     ]
    },
    {
     "type": "Restaurant",
-    "area": "Lake View",
-    "date": "2026-11-19",
+    "area": "Lincoln Square",
+    "date": "2026-12-01",
     "result": "Fail",
-    "inspectionType": "Complaint Re-Inspection",
+    "inspectionType": "Short Form Complaint",
     "categories": [
      "Pests",
      "Cleaning"
@@ -357,42 +354,43 @@
    },
    {
     "type": "Restaurant",
-    "area": "West Town",
-    "date": "2026-11-19",
+    "area": "North Park",
+    "date": "2026-12-01",
     "result": "Fail",
-    "inspectionType": "Complaint Re-Inspection",
+    "inspectionType": "Canvass Re-Inspection",
     "categories": [
      "Pests",
      "Hood and exhaust",
+     "Grease trap and drains",
      "Cleaning"
     ]
    }
   ],
   "opening": [
    {
-    "name": "Dock's Famous Fish",
-    "address": "1465 E Hyde Park Blvd",
-    "area": "Hyde Park",
-    "type": "Restaurant",
-    "date": "2026-11-24",
+    "name": "Hahn Liquors 2",
+    "address": "1355 W Devon Ave",
+    "area": "Edgewater",
+    "type": "Grocery Store",
+    "date": "2026-12-03",
     "result": "Pass",
     "inspectionType": "License"
    },
    {
-    "name": "Higgins Social",
-    "address": "8101 W Higgins Rd",
-    "area": "Norwood Park",
+    "name": "Tropical Smoothie Cafe",
+    "address": "2508 W Cermak Rd",
+    "area": "South Lawndale",
     "type": "Restaurant",
-    "date": "2026-11-24",
+    "date": "2026-12-03",
     "result": "Pass",
     "inspectionType": "License"
    },
    {
-    "name": "Holy Bagels Co.",
-    "address": "50 E Chicago",
-    "area": "Near North Side",
+    "name": "Masala Bowl",
+    "address": "3166-3168 N Clark St",
+    "area": "Lake View",
     "type": "Restaurant",
-    "date": "2026-11-24",
+    "date": "2026-12-02",
     "result": "Pass",
     "inspectionType": "License"
    }

@@ -1,52 +1,52 @@
 {
  "schema": "pnf.areaweek.v1",
- "fetchedAt": "2026-12-01T00:07:31+00:00",
+ "fetchedAt": "2026-12-08T00:33:08+00:00",
  "window": {
-  "from": "2024-11-30",
-  "to": "2026-12-01"
+  "from": "2024-12-07",
+  "to": "2026-12-08"
  },
- "openCitywide": 1139,
+ "openCitywide": 1135,
  "territories": [
   {
    "slug": "loop",
-   "open": 181,
-   "newWeek": 0,
+   "open": 182,
+   "newWeek": 3,
    "nearFinish": 6,
    "builders": 64
   },
   {
    "slug": "near-north",
-   "open": 191,
+   "open": 190,
    "newWeek": 1,
    "nearFinish": 4,
-   "builders": 113
+   "builders": 112
   },
   {
    "slug": "west",
-   "open": 196,
+   "open": 194,
    "newWeek": 1,
    "nearFinish": 2,
-   "builders": 115
+   "builders": 116
   },
   {
    "slug": "northwest",
-   "open": 186,
+   "open": 187,
    "newWeek": 1,
    "nearFinish": 2,
    "builders": 135
   },
   {
    "slug": "north",
-   "open": 178,
+   "open": 177,
    "newWeek": 1,
    "nearFinish": 3,
    "builders": 125
   },
   {
    "slug": "south",
-   "open": 206,
-   "newWeek": 4,
-   "nearFinish": 2,
+   "open": 204,
+   "newWeek": 0,
+   "nearFinish": 1,
    "builders": 120
   }
  ]

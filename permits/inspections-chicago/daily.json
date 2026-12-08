@@ -1,15 +1,15 @@
 {
  "product": "Chicago Restaurant Daily List",
- "asOf": "2026-12-06",
- "asOfText": "Dec 6, 2026",
+ "asOf": "2026-12-07",
+ "asOfText": "Dec 7, 2026",
  "through": "2026-12-04",
  "throughText": "Dec 4, 2026",
  "recentFrom": "2026-11-21",
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-06T19:30:10+00:00",
-  "rowsUpdatedAt": "2026-12-06T10:14:46+00:00",
+  "fetchedAt": "2026-12-08T00:47:31+00:00",
+  "rowsUpdatedAt": "2026-12-07T10:18:03+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
@@ -19,14 +19,6 @@
   "places": 1
  },
  "history": [
-  {
-   "asOf": "2026-11-06",
-   "through": "2026-11-05",
-   "pests": 10,
-   "hood": 4,
-   "places": 11,
-   "withPhone": 5
-  },
   {
    "asOf": "2026-11-07",
    "through": "2026-11-06",
@@ -258,11 +250,19 @@
    "hood": 0,
    "places": 1,
    "withPhone": 0
+  },
+  {
+   "asOf": "2026-12-07",
+   "through": "2026-12-04",
+   "pests": 1,
+   "hood": 0,
+   "places": 1,
+   "withPhone": 1
   }
  ],
  "examples": [
   {
-   "area": "Chicago Lawn",
+   "area": "Humboldt Park",
    "type": "Restaurant",
    "result": "Fail",
    "trades": [
@@ -303,8 +303,8 @@
   },
   {
    "date": "2026-11-27",
-   "pests": 5,
-   "restaurant": 4
+   "pests": 6,
+   "restaurant": 5
   },
   {
    "date": "2026-11-28",
@@ -361,15 +361,15 @@
  "note": "Places the City posted since the last daily list, with a failed or conditional result that cited a pest or a hood and exhaust violation. Business names are sent only to members.",
  "phones": {
   "rows": 1,
-  "withPhone": 0,
-  "coverage": 0.0
+  "withPhone": 1,
+  "coverage": 100.0
  },
  "seat": {
-  "asOf": "2026-12-06",
-  "places14": 22,
+  "asOf": "2026-12-07",
+  "places14": 23,
   "new": 1,
-  "withPhone14": 17,
-  "coverage14": 77.3,
+  "withPhone14": 18,
+  "coverage14": 78.3,
   "phonesChecked": true
  }
 }

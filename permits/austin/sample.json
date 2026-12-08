@@ -2,29 +2,29 @@
  "source": {
   "name": "City of Austin, Issued Construction Permits",
   "url": "https://data.austintexas.gov/d/3syk-w9eu",
-  "rowsUpdatedAt": "2026-11-30T12:57:22+00:00",
-  "fetchedAt": "2026-12-01T00:17:20+00:00",
+  "rowsUpdatedAt": "2026-12-07T13:19:11+00:00",
+  "fetchedAt": "2026-12-08T00:43:28+00:00",
   "license": "Public Domain U.S. Government",
   "attribution": "City of Austin, Texas - data.austintexas.gov",
   "modified": "Filtered by ProofNotFluff: commercial building permits issued in the last 24 months, still Active, grouped into projects by the City's master permit, project valuation $500,000 or more (the largest valuation on its open building permits on the list, counted once; finaled, shell and garage permits do not count), with a business listed as general contractor; structures that are not buildings (carports, pergolas, canopies, enclosures, pools, EV chargers), parking garages, houses, duplexes and three-unit buildings, shell-only buildings, interior demolition, repairs, and roof, equipment, sign, elevator, site and exterior-only work left out; cleaning companies listed as contractor left out; only project-level and business fields kept.",
   "terms": "https://data.austintexas.gov/stories/s/ranj-cccq"
  },
  "window": {
-  "from": "2024-11-30",
-  "to": "2026-11-30"
+  "from": "2024-12-07",
+  "to": "2026-12-07"
  },
  "counts": {
-  "fetched": 8788,
-  "kept": 160,
+  "fetched": 8795,
+  "kept": 157,
   "excluded": {
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 258,
-   "project valuation under $500,000": 1064,
-   "kept": 160,
-   "work class Demolition (interior demolition or repair)": 60,
-   "work class Interior Demo Non-Structural (interior demolition or repair)": 56,
+   "project valuation under $500,000": 1068,
+   "shell only, no finish work": 64,
    "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 164,
-   "no open building permit in the window": 4190,
-   "shell only, no finish work": 59,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 271,
+   "work class Interior Demo Non-Structural (interior demolition or repair)": 57,
+   "work class Demolition (interior demolition or repair)": 60,
+   "kept": 157,
+   "no open building permit in the window": 4166,
    "no business listed as general contractor": 4,
    "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 3,
    "parking garage": 4,
@@ -33,35 +33,35 @@
    "second master permit of a development already listed": 1
   },
   "permitReasons": {
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 339,
-   "kept": 1930,
+   "kept": 1936,
+   "issued before the 24-month window": 520,
+   "shell only, no finish work": 144,
+   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 522,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 358,
+   "work class Interior Demo Non-Structural (interior demolition or repair)": 57,
    "work class Demolition (interior demolition or repair)": 61,
-   "work class Interior Demo Non-Structural (interior demolition or repair)": 56,
-   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 529,
-   "issued before the 24-month window": 495,
-   "permit closed (final, expired, withdrawn, void or cancelled)": 5141,
+   "permit closed (final, expired, withdrawn, void or cancelled)": 5103,
    "parking garage": 57,
-   "shell only, no finish work": 141,
-   "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 26,
+   "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 24,
    "work class Repair (interior demolition or repair)": 2,
    "house, duplex or three-unit building": 11
   },
   "keptByType": {
    "Remodel or addition": 43,
-   "New construction": 108,
-   "Finish-out": 9
+   "New construction": 106,
+   "Finish-out": 8
   },
   "byStage": {
-   "Work under way": 131,
-   "Permit issued": 28,
+   "Work under way": 127,
+   "Permit issued": 29,
    "Near finish": 1
   },
-  "keptCost": 7746305094,
-  "keptUnits": 8877,
+  "keptCost": 7724538652,
+  "keptUnits": 8521,
   "oddCosts": [
    18000001
   ],
-  "keptBuildings": 364,
+  "keptBuildings": 356,
   "topAreas": [
    [
     "78744",
@@ -84,12 +84,12 @@
     9
    ],
    [
-    "78724",
+    "78753",
     8
    ],
    [
-    "78753",
-    8
+    "78724",
+    7
    ],
    [
     "78735",
@@ -123,11 +123,6 @@
     "cost": 190960759
    },
    {
-    "name": "Skybeck Construction, LLC",
-    "projects": 4,
-    "cost": 30732435
-   },
-   {
     "name": "Cadence McShane Construction Company",
     "projects": 3,
     "cost": 739440291
@@ -156,12 +151,17 @@
     "name": "G Creek Inc.",
     "projects": 3,
     "cost": 14558020
+   },
+   {
+    "name": "Skybeck Construction, LLC",
+    "projects": 3,
+    "cost": 13965993
    }
   ],
   "nearFinish": 1,
-  "builders": 107,
-  "mapped": 139,
-  "geocoded": 57
+  "builders": 105,
+  "mapped": 137,
+  "geocoded": 55
  },
  "projects": [
   {
@@ -390,18 +390,18 @@
   },
   {
    "permit": "13208642",
-   "issued": "2024-12-03",
+   "issued": "2025-03-10",
    "type": "New construction",
    "scope": "Two New ground of construction of one story tilt wall warehouse with small office S-1 and B Occupancy - Building 1 & 2 (2) Applications",
    "units": null,
    "newUnits": 0,
    "cost": 114545000,
-   "address": "7400 Burleson Rd Bldg 1 (+1 more)",
+   "address": "7400 Burleson Rd Bldg 1",
    "communityArea": "78744",
    "district": "2",
    "status": "Active",
    "milestone": "Work under way",
-   "buildings": 2,
+   "buildings": 1,
    "buildingsFinal": 0,
    "gc": [
     "Burton Construction"

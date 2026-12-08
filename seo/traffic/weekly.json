@@ -2,17 +2,17 @@
  "about": "Counts only, from Cloudflare Web Analytics (cookie-free, sampled at low traffic, so small numbers are estimates) and the anonymous calculator stage counts. Built by tools/traffic_report.py.",
  "ownVisits": "Our own visits are left out from 2026-10-29 (automated checks and our marked browsers never count; our preview pages are set aside under ownLeftOut).",
  "ok": true,
- "fetchedAt": "2026-11-30T19:49:58-06:00",
+ "fetchedAt": "2026-12-07T19:51:38-06:00",
  "week": {
-  "from": "2026-11-23",
-  "to": "2026-11-29"
+  "from": "2026-11-30",
+  "to": "2026-12-06"
  },
  "totals": {
-  "visits": 13,
-  "views": 20,
-  "prevVisits": 0,
-  "change": null,
-  "search": 3,
+  "visits": 16,
+  "views": 23,
+  "prevVisits": 10,
+  "change": 60,
+  "search": 0,
   "uses": 0,
   "upgrades": 0,
   "pagesWithVisits": 5,
@@ -25,19 +25,7 @@
  "sources": [
   {
    "label": "Direct",
-   "visits": 9
-  },
-  {
-   "label": "DuckDuckGo",
-   "visits": 2
-  },
-  {
-   "label": "Google",
-   "visits": 1
-  },
-  {
-   "label": "Other sites",
-   "visits": 1
+   "visits": 16
   }
  ],
  "trend": [
@@ -62,35 +50,22 @@
    "visits": 20
   },
   {
-   "week": "2026-11-16",
-   "visits": 0
+   "week": "2026-11-23",
+   "visits": 10
   },
   {
-   "week": "2026-11-23",
-   "visits": 13
+   "week": "2026-11-30",
+   "visits": 16
   }
  ],
  "pages": [
-  {
-   "slug": "chicago-rat-complaints/lincoln-park",
-   "name": "Chicago rat complaints/lincoln park",
-   "kind": "Other page",
-   "published": "",
-   "visits": 6,
-   "views": 6,
-   "prev": 0,
-   "search": 1,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
   {
    "slug": "home",
    "name": "Home",
    "kind": "Other page",
    "published": "",
-   "visits": 4,
-   "views": 5,
+   "visits": 6,
+   "views": 8,
    "prev": 0,
    "search": 0,
    "uses": 0,
@@ -98,25 +73,12 @@
    "staged": false
   },
   {
-   "slug": "chicago-construction-pipeline",
-   "name": "Chicago's Big Building Jobs, by How Far Along They Are",
-   "kind": "Calculator",
+   "slug": "chicago-city-contracts/janitorial",
+   "name": "Chicago city contracts/janitorial",
+   "kind": "Other page",
    "published": "",
-   "visits": 1,
-   "views": 3,
-   "prev": 0,
-   "search": 1,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": true
-  },
-  {
-   "slug": "chicago-rat-complaints",
-   "name": "Chicago Rat Index: Rat Complaints by Neighborhood",
-   "kind": "Weekly City page",
-   "published": "",
-   "visits": 1,
-   "views": 1,
+   "visits": 6,
+   "views": 6,
    "prev": 0,
    "search": 0,
    "uses": 0,
@@ -124,24 +86,24 @@
    "staged": false
   },
   {
-   "slug": "chicago-trade-licenses/general-contractor",
-   "name": "Chicago trade licenses/general contractor",
+   "slug": "chicago-rat-complaints/lincoln-park",
+   "name": "Chicago rat complaints/lincoln park",
+   "kind": "Other page",
+   "published": "",
+   "visits": 2,
+   "views": 2,
+   "prev": 10,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
+   "slug": "shop",
+   "name": "Shop",
    "kind": "Other page",
    "published": "",
    "visits": 1,
-   "views": 1,
-   "prev": 0,
-   "search": 1,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
-   "slug": "chicago-trades-news",
-   "name": "Chicago Trades News",
-   "kind": "Calculator",
-   "published": "",
-   "visits": 0,
    "views": 2,
    "prev": 0,
    "search": 0,
@@ -150,9 +112,22 @@
    "staged": false
   },
   {
-   "slug": "chicago-city-contracts",
-   "name": "Chicago City Contracts by Trade",
-   "kind": "Calculator",
+   "slug": "chicago-post-construction-cleaning-bid-sites",
+   "name": "Is there a website to bid on post-construction cleaning jobs in Chicago?",
+   "kind": "Question page",
+   "published": "2026-10-25",
+   "visits": 1,
+   "views": 1,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
+   "slug": "chicago-new-business-licenses",
+   "name": "Chicago New Business Licenses",
+   "kind": "Lead list",
    "published": "",
    "visits": 0,
    "views": 1,
@@ -163,8 +138,34 @@
    "staged": false
   },
   {
-   "slug": "calculators",
-   "name": "Free calculators",
+   "slug": "chicago-restaurant-inspection-leads",
+   "name": "Chicago Restaurant Inspection Leads",
+   "kind": "Lead list",
+   "published": "",
+   "visits": 0,
+   "views": 1,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
+   "slug": "chicago-data",
+   "name": "Chicago data",
+   "kind": "Other page",
+   "published": "",
+   "visits": 0,
+   "views": 1,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
+   "slug": "privacy",
+   "name": "Privacy",
    "kind": "Other page",
    "published": "",
    "visits": 0,
@@ -319,6 +320,19 @@
    "staged": false
   },
   {
+   "slug": "chicago-city-contracts",
+   "name": "Chicago City Contracts by Trade",
+   "kind": "Calculator",
+   "published": "",
+   "visits": 0,
+   "views": 0,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
    "slug": "chicago-construction-cleaning-leads",
    "name": "Chicago Construction Cleaning Leads",
    "kind": "Lead list",
@@ -358,19 +372,6 @@
    "staged": false
   },
   {
-   "slug": "chicago-new-business-licenses",
-   "name": "Chicago New Business Licenses",
-   "kind": "Lead list",
-   "published": "",
-   "visits": 0,
-   "views": 0,
-   "prev": 0,
-   "search": 0,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
    "slug": "chicago-permit-wait-times",
    "name": "Chicago Permit Wait Times",
    "kind": "Calculator",
@@ -397,9 +398,9 @@
    "staged": false
   },
   {
-   "slug": "chicago-repair-demand",
-   "name": "Chicago Repair Demand by Trade",
-   "kind": "Calculator",
+   "slug": "chicago-rat-complaints",
+   "name": "Chicago Rat Index: Rat Complaints by Neighborhood",
+   "kind": "Weekly City page",
    "published": "",
    "visits": 0,
    "views": 0,
@@ -410,9 +411,9 @@
    "staged": false
   },
   {
-   "slug": "chicago-restaurant-inspection-leads",
-   "name": "Chicago Restaurant Inspection Leads",
-   "kind": "Lead list",
+   "slug": "chicago-repair-demand",
+   "name": "Chicago Repair Demand by Trade",
+   "kind": "Calculator",
    "published": "",
    "visits": 0,
    "views": 0,
@@ -438,6 +439,19 @@
   {
    "slug": "chicago-trade-licenses",
    "name": "Chicago Trade License Finder",
+   "kind": "Calculator",
+   "published": "",
+   "visits": 0,
+   "views": 0,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
+   "slug": "chicago-trades-news",
+   "name": "Chicago Trades News",
    "kind": "Calculator",
    "published": "",
    "visits": 0,
@@ -490,19 +504,6 @@
   {
    "slug": "chicago-city-contracts/hvac",
    "name": "Chicago city contracts/hvac",
-   "kind": "Other page",
-   "published": "",
-   "visits": 0,
-   "views": 0,
-   "prev": 0,
-   "search": 0,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
-   "slug": "chicago-city-contracts/janitorial",
-   "name": "Chicago city contracts/janitorial",
    "kind": "Other page",
    "published": "",
    "visits": 0,
@@ -750,19 +751,6 @@
   {
    "slug": "chicago-crew-cost/roofers",
    "name": "Chicago crew cost/roofers",
-   "kind": "Other page",
-   "published": "",
-   "visits": 0,
-   "views": 0,
-   "prev": 0,
-   "search": 0,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
-   "slug": "chicago-data",
-   "name": "Chicago data",
    "kind": "Other page",
    "published": "",
    "visits": 0,
@@ -1879,6 +1867,19 @@
    "staged": false
   },
   {
+   "slug": "chicago-trade-licenses/general-contractor",
+   "name": "Chicago trade licenses/general contractor",
+   "kind": "Other page",
+   "published": "",
+   "visits": 0,
+   "views": 0,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
    "slug": "chicago-trade-licenses/hvac-mechanical",
    "name": "Chicago trade licenses/hvac mechanical",
    "kind": "Other page",
@@ -1994,6 +1995,19 @@
    "uses": 0,
    "upgrades": 0,
    "staged": false
+  },
+  {
+   "slug": "chicago-construction-pipeline",
+   "name": "Chicago's Big Building Jobs, by How Far Along They Are",
+   "kind": "Calculator",
+   "published": "",
+   "visits": 0,
+   "views": 0,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": true
   },
   {
    "slug": "chore-split-calculator",
@@ -2180,6 +2194,19 @@
   {
    "slug": "find-post-construction-cleaning-leads-chicago",
    "name": "Find post construction cleaning leads chicago",
+   "kind": "Other page",
+   "published": "",
+   "visits": 0,
+   "views": 0,
+   "prev": 0,
+   "search": 0,
+   "uses": 0,
+   "upgrades": 0,
+   "staged": false
+  },
+  {
+   "slug": "calculators",
+   "name": "Free calculators",
    "kind": "Other page",
    "published": "",
    "visits": 0,
@@ -2442,19 +2469,6 @@
    "name": "Is putting a snow plow on the truck you already own worth it, and what are the pitfalls?",
    "kind": "Question page",
    "published": "2026-11-02",
-   "visits": 0,
-   "views": 0,
-   "prev": 0,
-   "search": 0,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
-   "slug": "chicago-post-construction-cleaning-bid-sites",
-   "name": "Is there a website to bid on post-construction cleaning jobs in Chicago?",
-   "kind": "Question page",
-   "published": "2026-10-25",
    "visits": 0,
    "views": 0,
    "prev": 0,
@@ -2958,19 +2972,6 @@
    "staged": true
   },
   {
-   "slug": "privacy",
-   "name": "Privacy",
-   "kind": "Other page",
-   "published": "",
-   "visits": 0,
-   "views": 0,
-   "prev": 0,
-   "search": 0,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
    "slug": "profit-margin-calculator",
    "name": "Profit Margin Calculator for Etsy Sellers",
    "kind": "Calculator",
@@ -3078,19 +3079,6 @@
    "slug": "shipping-cost-calculator",
    "name": "Shipping Cost Calculator",
    "kind": "Calculator",
-   "published": "",
-   "visits": 0,
-   "views": 0,
-   "prev": 0,
-   "search": 0,
-   "uses": 0,
-   "upgrades": 0,
-   "staged": false
-  },
-  {
-   "slug": "shop",
-   "name": "Shop",
-   "kind": "Other page",
    "published": "",
    "visits": 0,
    "views": 0,
@@ -3220,9 +3208,10 @@
  ],
  "flags": {
   "zero": [
-   "chicago-trades-news",
-   "chicago-city-contracts",
-   "calculators",
+   "chicago-new-business-licenses",
+   "chicago-restaurant-inspection-leads",
+   "chicago-data",
+   "privacy",
    "ecommerce-13-week-cash-flow-calculator",
    "airbnb-break-even-nights-calculator",
    "airbnb-nightly-rate-calculator",
@@ -3234,21 +3223,21 @@
    "cake-pricing-calculator",
    "christmas-lights-charge-by-foot-or-hour",
    "chicago-basement-flooding",
+   "chicago-city-contracts",
    "chicago-construction-cleaning-leads",
    "chicago-demolition-rodent-baiting",
    "chicago-dumpster-permits",
-   "chicago-new-business-licenses",
    "chicago-permit-wait-times",
    "chicago-public-way-permit-costs",
+   "chicago-rat-complaints",
    "chicago-repair-demand",
-   "chicago-restaurant-inspection-leads",
    "chicago-snow-season",
    "chicago-trade-licenses",
+   "chicago-trades-news",
    "chicago-city-contracts/demolition",
    "chicago-city-contracts/electrical",
    "chicago-city-contracts/hauling",
    "chicago-city-contracts/hvac",
-   "chicago-city-contracts/janitorial",
    "chicago-city-contracts/landscaping",
    "chicago-city-contracts/painting",
    "chicago-city-contracts/pest-control",
@@ -3268,7 +3257,6 @@
    "chicago-crew-cost/pest-control-workers",
    "chicago-crew-cost/plumbers",
    "chicago-crew-cost/roofers",
-   "chicago-data",
    "chicago-permit-wait-times/elevator-equipment",
    "chicago-permit-wait-times/express-permit-program",
    "chicago-permit-wait-times/new-construction",
@@ -3354,6 +3342,7 @@
    "chicago-rat-complaints/woodlawn",
    "chicago-trade-licenses/cleaning",
    "chicago-trade-licenses/electrical",
+   "chicago-trade-licenses/general-contractor",
    "chicago-trade-licenses/hvac-mechanical",
    "chicago-trade-licenses/junk-removal-hauling",
    "chicago-trade-licenses/landscaping-pesticides",
@@ -3363,6 +3352,7 @@
    "chicago-trade-licenses/pressure-washing",
    "chicago-trade-licenses/roofing",
    "chicago-trade-licenses/snow-removal",
+   "chicago-construction-pipeline",
    "chore-split-calculator",
    "christmas-light-installation-pricing-calculator",
    "cleaning-business-startup-cost-calculator",
@@ -3378,6 +3368,7 @@
    "estate-cleanout-cost-calculator",
    "etsy-fee-calculator",
    "find-post-construction-cleaning-leads-chicago",
+   "calculators",
    "free-cleaning-price-cheat-sheet",
    "free-job-estimate-template",
    "free-price-increase-letter-template",
@@ -3398,7 +3389,6 @@
    "price-post-construction-cleaning-bid",
    "inventory-turnover-calculator",
    "snow-plow-on-your-own-truck-worth-it",
-   "chicago-post-construction-cleaning-bid-sites",
    "junk-removal-startup-cost-calculator",
    "junk-removal-price-calculator",
    "junk-removal-pricing-calculator-by-truck-load",
@@ -3437,7 +3427,6 @@
    "pressure-washing-price-calculator",
    "pressure-washing-price-per-square-foot-calculator",
    "price-increase-calculator",
-   "privacy",
    "profit-margin-calculator",
    "profit-and-loss-calculator",
    "questions",
@@ -3447,7 +3436,6 @@
    "snow-plowing-seasonal-or-per-push",
    "self-employment-tax-calculator",
    "shipping-cost-calculator",
-   "shop",
    "snow-removal-pricing-calculator",
    "soft-wash-pricing-calculator",
    "terms",

@@ -30,7 +30,7 @@ Body: {"model": "gemini-nano-banana-3", "input": ..., "response_format": {...}, 
 ## Proven recipes (Dec 10, 2026, all HTTP 200)
 | Job | What to send | Cost | Result |
 |---|---|---|---|
-| New picture in a set style | Paper Land screen + Oot crop as image parts, then the prompt; 2K, thinking high | $0.10 at 2K, $0.07 to $0.10 at 1K | On model first try, real paper texture |
+| New picture in a set style | Paper Land screen + Oot crop as image parts, then the prompt; 2K, thinking high | $0.10 at 2K, $0.07 to $0.10 at 1K | Hero and sticker on model, real paper texture; the story drifted (see below) |
 | Words in the picture | Say "reads exactly ... Spell both exactly, nothing else written" | $0.10 | "Wobblebop" and "Oot's Story" spelled right |
 | Sticker | background transparent | $0.07 | True alpha |
 | Move or resize a piece | previous_interaction_id of the picture, prompt: move X, fill where it was, keep everything else exactly | $0.11 at 2K | Moved cleanly, 11% of pixels changed; grew about 15% when 30% was asked, so check sizes |

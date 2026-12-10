@@ -1,0 +1,89 @@
+{
+  "step": "g1-hero",
+  "what": "Website hero, 16:9 at 2K",
+  "http": 200,
+  "seconds": 42.0,
+  "attempt": 1,
+  "worst_case_usd": 0.1404,
+  "files": [
+    "g1-hero.png"
+  ],
+  "interaction_id": "v1_ChdBQU1iYTZ2REpwRE8wUEVQa19hNm1BTRIXQUFNYmE2dkRKcERPMFBFUGtfYTZtQU0",
+  "usage": {
+    "total_tokens": 8348,
+    "total_input_tokens": 2582,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 342
+      },
+      {
+        "modality": "image",
+        "tokens": 2240
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1680
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 4086,
+    "initial_input_tokens": 2582
+  },
+  "text": [],
+  "response": {
+    "id": "v1_ChdBQU1iYTZ2REpwRE8wUEVQa19hNm1BTRIXQUFNYmE2dkRKcERPMFBFUGtfYTZtQU0",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 8348,
+      "total_input_tokens": 2582,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 342
+        },
+        {
+          "modality": "image",
+          "tokens": 2240
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 1680,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1680
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 4086,
+      "initial_input_tokens": 2582
+    },
+    "created": "2026-12-10T19:53:07Z",
+    "updated": "2026-12-10T19:53:07Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "<24946452 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<8726388 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.1017
+}

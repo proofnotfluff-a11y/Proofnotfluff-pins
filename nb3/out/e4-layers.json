@@ -1,0 +1,134 @@
+{
+  "step": "e4-layers",
+  "what": "Split the hero into separate layers",
+  "http": 200,
+  "seconds": 41.2,
+  "attempt": 1,
+  "worst_case_usd": 0.3824,
+  "files": [
+    "e4-layers-0.png",
+    "e4-layers-1.png",
+    "e4-layers-2.png",
+    "e4-layers-3.png"
+  ],
+  "interaction_id": "v1_Chc0Z01iYTZPOUI0RGtqZG9QN2RYazRBURIXNGdNYmE2TzlCNERramRvUDdkWGs0QVE",
+  "usage": {
+    "total_tokens": 9255,
+    "total_input_tokens": 1214,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      },
+      {
+        "modality": "text",
+        "tokens": 94
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 4480,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 4480
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 3561,
+    "initial_input_tokens": 1214
+  },
+  "text": [],
+  "response": {
+    "id": "v1_Chc0Z01iYTZPOUI0RGtqZG9QN2RYazRBURIXNGdNYmE2TzlCNERramRvUDdkWGs0QVE",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 9255,
+      "total_input_tokens": 1214,
+      "input_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1120
+        },
+        {
+          "modality": "text",
+          "tokens": 94
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 4480,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 4480
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 3561,
+      "initial_input_tokens": 1214
+    },
+    "created": "2026-12-10T19:56:52Z",
+    "updated": "2026-12-10T19:56:52Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "<7982496 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<2003864 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      },
+      {
+        "signature": "<2152204 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<2469868 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      },
+      {
+        "signature": "<1254056 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<1526080 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      },
+      {
+        "signature": "<1137460 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<1394608 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.238
+}

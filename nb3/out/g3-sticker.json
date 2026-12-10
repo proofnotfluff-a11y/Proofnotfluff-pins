@@ -1,0 +1,89 @@
+{
+  "step": "g3-sticker",
+  "what": "Oot sticker, transparent background, 1:1 at 1K",
+  "http": 200,
+  "seconds": 23.0,
+  "attempt": 1,
+  "worst_case_usd": 0.1136,
+  "files": [
+    "g3-sticker.png"
+  ],
+  "interaction_id": "v1_ChdTZ01iYTdqLUtMVGUwUEVQNkx1cHdRdxIXU2dNYmE3ai1LTFRlMFBFUDZMdXB3UXc",
+  "usage": {
+    "total_tokens": 6040,
+    "total_input_tokens": 1261,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 141
+      },
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1120,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 3659,
+    "initial_input_tokens": 1261
+  },
+  "text": [],
+  "response": {
+    "id": "v1_ChdTZ01iYTdqLUtMVGUwUEVQNkx1cHdRdxIXU2dNYmE3ai1LTFRlMFBFUDZMdXB3UXc",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 6040,
+      "total_input_tokens": 1261,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 141
+        },
+        {
+          "modality": "image",
+          "tokens": 1120
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 1120,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1120
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 3659,
+      "initial_input_tokens": 1261
+    },
+    "created": "2026-12-10T19:54:07Z",
+    "updated": "2026-12-10T19:54:07Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "<4639704 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<2444300 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.0711
+}

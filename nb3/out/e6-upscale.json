@@ -1,0 +1,81 @@
+{
+  "step": "e6-upscale",
+  "what": "Upscale the social post from 1K to 2K",
+  "http": 200,
+  "seconds": 17.9,
+  "attempt": 1,
+  "worst_case_usd": 0.0904,
+  "files": [
+    "e6-upscale.png"
+  ],
+  "interaction_id": "v1_ChdYd1FiYV9tZEhPVEowUEVQMU95cHdRdxIXWHdRYmFfbWRIT1RKMFBFUDFPeXB3UXc",
+  "usage": {
+    "total_tokens": 1681,
+    "total_input_tokens": 1,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 1
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1680
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 1
+  },
+  "text": [],
+  "response": {
+    "id": "v1_ChdYd1FiYV9tZEhPVEowUEVQMU95cHdRdxIXWHdRYmFfbWRIT1RKMFBFUDFPeXB3UXc",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 1681,
+      "total_input_tokens": 1,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 1
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 1680,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1680
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 1
+    },
+    "created": "2026-12-10T19:58:35Z",
+    "updated": "2026-12-10T19:58:35Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "<8390152 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<9417452 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.0504
+}

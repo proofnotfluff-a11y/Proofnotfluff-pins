@@ -1,2 +1,10 @@
-g1-hero: http 429, 0 pictures, $0.0000, 0s; total $0.0000
-stopping: the key was refused or is out of quota
+g1-hero: http 200, 1 pictures, $0.1017, 42s; total $0.1017
+g2-social: http 200, 1 pictures, $0.0958, 33s; total $0.1975
+g3-sticker: http 200, 1 pictures, $0.0711, 23s; total $0.2686
+g4-story: http 200, 1 pictures, $0.0937, 31s; total $0.3623
+e1-move: http 200, 1 pictures, $0.1094, 36s; total $0.4717
+e2-recolor: http 200, 1 pictures, $0.0628, 33s; total $0.5345
+e3-mask: http 200, 1 pictures, $0.0813, 25s; total $0.6158
+e4-layers: http 200, 4 pictures, $0.2380, 41s; total $0.8538
+e5-svg: http 200, 2 pictures, $0.0973, 86s; total $0.9511
+e6-upscale: http 200, 1 pictures, $0.0504, 18s; total $1.0015

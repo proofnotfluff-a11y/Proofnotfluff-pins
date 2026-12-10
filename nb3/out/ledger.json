@@ -7,7 +7,77 @@
       "cost_usd": 0.0,
       "pictures": 0,
       "when": "2026-12-10T18:41:38Z"
+    },
+    {
+      "step": "g1-hero",
+      "http": 200,
+      "cost_usd": 0.1017,
+      "pictures": 1,
+      "when": "2026-12-10T19:53:13Z"
+    },
+    {
+      "step": "g2-social",
+      "http": 200,
+      "cost_usd": 0.0958,
+      "pictures": 1,
+      "when": "2026-12-10T19:53:46Z"
+    },
+    {
+      "step": "g3-sticker",
+      "http": 200,
+      "cost_usd": 0.0711,
+      "pictures": 1,
+      "when": "2026-12-10T19:54:09Z"
+    },
+    {
+      "step": "g4-story",
+      "http": 200,
+      "cost_usd": 0.0937,
+      "pictures": 1,
+      "when": "2026-12-10T19:54:40Z"
+    },
+    {
+      "step": "e1-move",
+      "http": 200,
+      "cost_usd": 0.1094,
+      "pictures": 1,
+      "when": "2026-12-10T19:55:16Z"
+    },
+    {
+      "step": "e2-recolor",
+      "http": 200,
+      "cost_usd": 0.0628,
+      "pictures": 1,
+      "when": "2026-12-10T19:55:49Z"
+    },
+    {
+      "step": "e3-mask",
+      "http": 200,
+      "cost_usd": 0.0813,
+      "pictures": 1,
+      "when": "2026-12-10T19:56:14Z"
+    },
+    {
+      "step": "e4-layers",
+      "http": 200,
+      "cost_usd": 0.238,
+      "pictures": 4,
+      "when": "2026-12-10T19:56:56Z"
+    },
+    {
+      "step": "e5-svg",
+      "http": 200,
+      "cost_usd": 0.0973,
+      "pictures": 2,
+      "when": "2026-12-10T19:58:22Z"
+    },
+    {
+      "step": "e6-upscale",
+      "http": 200,
+      "cost_usd": 0.0504,
+      "pictures": 1,
+      "when": "2026-12-10T19:58:40Z"
     }
   ],
-  "spent_usd": 0.0
+  "spent_usd": 1.0015
 }

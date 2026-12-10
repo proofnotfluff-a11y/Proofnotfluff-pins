@@ -1,0 +1,35 @@
+name: Nano Banana 3 test
+# Todd's go, live chat, Dec 10, 2026: test Google's Nano Banana 3 for Wobblebop site and social pictures, "$5 cap",
+# never in the game. Runs tools/nb3_test.py on nb3/plan.json with the GEMINI_API_KEY secret (never printed) and
+# commits the pictures and nb3/out/ledger.json back to the test branch. The cap is in the script.
+on:
+  push:
+    branches: [claude/project-thread-uq39qd]
+    paths: ["nb3/plan.json", "tools/nb3_test.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nb3-test
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Self-test (offline)
+        run: python3 tools/nb3_test.py --selftest
+      - name: Run the test steps
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/nb3_test.py 2>&1 | tee nb3/out/run.log
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "nb3-test"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nb3/out
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "nb3-test: results"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done

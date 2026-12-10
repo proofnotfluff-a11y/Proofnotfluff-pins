@@ -1,11 +1,11 @@
 ---
 name: nano-banana-3
-description: Make and edit Wobblebop art with Google's Nano Banana 3 (gemini-nano-banana-3): game scenery, props, hidden-object scenes and opener stills made ahead of time, plus wobblebop.com and social pictures. Covers new pictures, small fixes, moves, recolor, masked fills, layer splits, layered SVG and upscale. Draft from the Dec 10, 2026 tests (runs 2 and 3); only what they proved.
+description: "Make and edit Wobblebop art with Google's Nano Banana 3 (gemini-nano-banana-3) for game scenery, props, hidden-object scenes and opener stills made ahead of time, plus wobblebop.com and social pictures. Covers new pictures, small fixes, moves, recolor, masked fills, layer splits, layered SVG and upscale. Draft from the Dec 10, 2026 tests (runs 2 and 3); only what they proved."
 ---
 
 # Nano Banana 3 for Wobblebop art
 
-DRAFT, not installed. Installing needs skill-security-check and Todd's yes.
+Passed skill-security-check Dec 10, 2026 (APPROVE). Not installed: installing needs Todd's yes.
 
 ## Hard rules
 1. Nano Banana 3 is the art tool for all Wobblebop work: game scenery, props, hidden-object scenes, opener stills, wobblebop.com and social (Todd, Dec 10, 2026, 2:50 pm: "I say use it for everything... We should use this for the into animation too"; 4:36 pm: "Yes, all three").

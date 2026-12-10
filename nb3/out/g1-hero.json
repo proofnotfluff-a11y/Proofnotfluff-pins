@@ -1,0 +1,11 @@
+{
+  "step": "g1-hero",
+  "what": "Website hero, 16:9 at 2K",
+  "http": 429,
+  "seconds": 0.4,
+  "attempt": 1,
+  "worst_case_usd": 0.1404,
+  "files": [],
+  "error": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-nano-banana-3 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}",
+  "cost_usd": 0.0
+}

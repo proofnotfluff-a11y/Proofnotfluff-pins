@@ -33,7 +33,7 @@ Body: {"model": "gemini-nano-banana-3", "input": ..., "response_format": {...}, 
 | New picture in a set style | Paper Land screen + Oot crop as image parts, then the prompt; 2K, thinking high | $0.10 at 2K, $0.07 to $0.10 at 1K | On model first try, real paper texture |
 | Words in the picture | Say "reads exactly ... Spell both exactly, nothing else written" | $0.10 | "Wobblebop" and "Oot's Story" spelled right |
 | Sticker | background transparent | $0.07 | True alpha |
-| Move or resize a piece | previous_interaction_id of the picture, prompt: move X, fill where it was, keep everything else exactly | $0.11 at 2K | Only 11% of pixels changed |
+| Move or resize a piece | previous_interaction_id of the picture, prompt: move X, fill where it was, keep everything else exactly | $0.11 at 2K | Moved cleanly, 11% of pixels changed; grew about 15% when 30% was asked, so check sizes |
 | Recolor | previous_interaction_id, prompt: change only X to <hex>, keep the rest and transparency | $0.06 | Close hue, not exact hex (asked #2BB3A3, got about #46A598) |
 | Masked fill | base image part with annotations [{"type":"image_metadata","reference_type":"base_image"}], then a mask PNG part with reference_type "mask" (lossless, exact size of the base, white = edit, black = keep), then the prompt | $0.08 at 2K | Outside the box 0.004% changed, all within about 20 px of the edge |
 | Layer split | the picture as an image part; prompt names each full-canvas layer, asks hidden areas filled in, layers after the first on transparent | $0.17 for 4 layers | Layers restack to the original; output 1344x756 (1K) |
@@ -47,4 +47,6 @@ Pricing used (third-party pages, Dec 10, 2026): $0.0336 a picture at 1K, $0.0504
 - Upscale a layer if it must be bigger than 1K.
 - The SVG loads its font from Google Fonts; self-host the font before it goes on wobblebop.com.
 - Leave a margin around a masked box.
+- New scenes can drift Oot off model (the 9:16 story grew a long tail). Always send the Oot reference and check him against it.
+- Fresh reviewer scores on first pass were 3.8 to 4.5; plan one fix edit per picture before publishing.
 - A fresh look at every picture before it goes on the site or a post; Todd approves posts (Publer "Every post").

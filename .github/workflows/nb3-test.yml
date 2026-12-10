@@ -1,6 +1,6 @@
 name: Nano Banana 3 test
 # Todd's go, live chat, Dec 10, 2026: test Google's Nano Banana 3 for Wobblebop site and social pictures, "$5 cap",
-# never in the game. Runs tools/nb3_test.py on nb3/plan.json with the GEMINI_API_KEY secret (never printed) and
+# never in the game. Runs tools/nb3_test.py on nb3/plan.json with the GEMINI_PAID_API_KEY secret (Todd picked a new paid key, Dec 10; the free GEMINI_API_KEY stays for video watching; never printed) and
 # commits the pictures and nb3/out/ledger.json back to the test branch. The cap is in the script.
 on:
   push:
@@ -22,7 +22,7 @@ jobs:
         run: python3 tools/nb3_test.py --selftest
       - name: Run the test steps
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
         run: python3 tools/nb3_test.py 2>&1 | tee nb3/out/run.log
       - name: Commit results
         if: always()

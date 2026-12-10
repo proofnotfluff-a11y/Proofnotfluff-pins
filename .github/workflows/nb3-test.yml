@@ -20,6 +20,19 @@ jobs:
       - uses: actions/checkout@v4
       - name: Self-test (offline)
         run: python3 tools/nb3_test.py --selftest
+      - name: Render the Recraft comparison SVGs with the runner's Chrome
+        if: hashFiles('nb3/recraft/*.svg') != ''
+        continue-on-error: true
+        run: |
+          mkdir -p nb3/out/recraft
+          for f in nb3/recraft/*.svg; do
+            n=$(basename "$f" .svg); w=1024; h=1024
+            if [ "$n" = hero ]; then w=1344; h=768; fi
+            printf '<html><body style="margin:0;background:#fff"><img src="%s" style="width:100vw;height:100vh;object-fit:contain"></body></html>' "$n.svg" > "nb3/recraft/$n.html"
+            google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=$w,$h --screenshot="$PWD/nb3/out/recraft/$n.png" "file://$PWD/nb3/recraft/$n.html" || true
+            rm -f "nb3/recraft/$n.html"
+          done
+          ls -la nb3/out/recraft
       - name: Run the test steps
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}

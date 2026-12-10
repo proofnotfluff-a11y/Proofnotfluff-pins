@@ -1,226 +1,374 @@
 {
-  "note": "Nano Banana 3 test (Todd, Dec 10, 2026, $5 cap). Wobblebop site and social pictures only, never in the game. Run by .github/workflows/nb3-test.yml with tools/nb3_test.py.",
-  "rerun": [],
-  "steps": [
+ "note": "Nano Banana 3 test (Todd, Dec 10, 2026, $5 cap). Wobblebop site and social pictures only, never in the game. Run by .github/workflows/nb3-test.yml with tools/nb3_test.py. Run 3 (Todd, Dec 10: \"Run fix pass\" and \"Yes, test game art\"): three fixes and four game-art test pieces, never added to the game.",
+ "rerun": [],
+ "steps": [
+  {
+   "id": "g1-hero",
+   "what": "Website hero, 16:9 at 2K",
+   "inputs": [
     {
-      "id": "g1-hero",
-      "what": "Website hero, 16:9 at 2K",
-      "inputs": [
-        {
-          "file": "nb3/refs/paper-land.jpg"
-        },
-        {
-          "file": "nb3/refs/oot-paper.jpg"
-        }
-      ],
-      "price_size": "2K",
-      "generation_config": {
-        "thinking_level": "high"
-      },
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "aspect_ratio": "16:9",
-        "image_size": "2K"
-      },
-      "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A wide hero picture for the Wobblebop Games website. Oot stands on a winding sand-colored paper path through Paper Land at golden hour, looking up at a blue paper kite. Around the path: layered paper hills, paper pine trees and round trees, two small paper tents with bunting, a paper pinwheel, tiny red paper flowers, a little picket fence. A calm wide sky of pale cream and soft blue with a few paper clouds, with quiet empty space in the upper left for a headline. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. No text, no letters, no people, no logos."
+     "file": "nb3/refs/paper-land.jpg"
     },
     {
-      "id": "g2-social",
-      "what": "Square social post with words, 1:1 at 1K",
-      "inputs": [
-        {
-          "file": "nb3/refs/paper-land.jpg"
-        },
-        {
-          "file": "nb3/refs/oot-paper.jpg"
-        }
-      ],
-      "price_size": "1K",
-      "generation_config": {
-        "thinking_level": "high"
-      },
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "aspect_ratio": "1:1",
-        "image_size": "1K"
-      },
-      "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A square social media post. Oot sits on a paper hill under a paper tree, reading a tiny paper book. Across the top, cut-paper letters that read exactly \"Wobblebop\" in a soft rounded style, and below them in smaller cut-paper letters exactly \"Oot's Story\". Spell both exactly, nothing else written. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. "
-    },
-    {
-      "id": "g3-sticker",
-      "what": "Oot sticker, transparent background, 1:1 at 1K",
-      "inputs": [
-        {
-          "file": "nb3/refs/oot-paper.jpg"
-        }
-      ],
-      "price_size": "1K",
-      "generation_config": {
-        "thinking_level": "high"
-      },
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "aspect_ratio": "1:1",
-        "image_size": "1K",
-        "background": "transparent"
-      },
-      "prompt": "Oot alone as a die-cut paper sticker, waving one arm, centered with space around it, on a transparent background. Felt and paper texture, a thin white cut border around the whole figure, a very soft shadow. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. "
-    },
-    {
-      "id": "g4-story",
-      "what": "Phone story, 9:16 at 1K",
-      "inputs": [
-        {
-          "file": "nb3/refs/paper-land.jpg"
-        },
-        {
-          "file": "nb3/refs/oot-paper.jpg"
-        }
-      ],
-      "price_size": "1K",
-      "generation_config": {
-        "thinking_level": "high"
-      },
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "aspect_ratio": "9:16",
-        "image_size": "1K"
-      },
-      "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A tall phone story picture at bedtime. Oot sleeps curled up on a paper hill under a big pale-yellow paper moon, with paper stars on strings and a few glowing paper fireflies. Deep calm blues and soft violets, with the same paper texture and white cut edges. Quiet space at the top and bottom for words added later. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. No text."
-    },
-    {
-      "id": "e1-move",
-      "what": "Edit: move Oot left and make Oot 30% bigger (follow-up turn)",
-      "previous": "g1-hero",
-      "price_size": "2K",
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "aspect_ratio": "16:9",
-        "image_size": "2K"
-      },
-      "prompt": "Move Oot to the left third of the picture and make Oot about 30 percent bigger, standing on the same path. Fill in the spot where Oot was so it matches its surroundings. Keep every other piece exactly where it is, with the same colors, sizes and light."
-    },
-    {
-      "id": "e2-recolor",
-      "what": "Edit: recolor Oot's fur to teal #2BB3A3, keep the transparent background (follow-up turn)",
-      "previous": "g3-sticker",
-      "price_size": "1K",
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "aspect_ratio": "1:1",
-        "image_size": "1K",
-        "background": "transparent"
-      },
-      "prompt": "Change only Oot's orange fur to teal (#2BB3A3). Keep the cream belly, eyes, cheeks, ears, tuft shape, white cut border, paper texture, pose and transparent background exactly the same."
-    },
-    {
-      "id": "e3-mask",
-      "what": "Edit with a mask: add a paper sun in the top right box only",
-      "price_size": "2K",
-      "inputs": [
-        {
-          "from": "g1-hero",
-          "role": "base_image"
-        }
-      ],
-      "mask_box": [
-        0.66,
-        0.04,
-        0.96,
-        0.4
-      ],
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png"
-      },
-      "prompt": "In the white area of the mask only, add one round cut-paper sun in warm butter yellow (#F6C445) with a thin white cut edge and a soft short shadow, matching the paper style of the picture. Change nothing else."
-    },
-    {
-      "id": "e4-layers",
-      "what": "Split the hero into separate layers",
-      "inputs": [
-        {
-          "from": "g1-hero"
-        }
-      ],
-      "price_size": "2K",
-      "max_pictures": 6,
-      "generation_config": {
-        "thinking_level": "high"
-      },
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png"
-      },
-      "prompt": "Decompose this image into separate full-canvas layers that keep every element at its exact position and size: layer 0 the background (sky, clouds and far hills, with the areas hidden behind the foreground filled in), layer 1 the middle ground (path, trees, tents, flowers, fence), layer 2 Oot alone, layer 3 the kite alone. Return every layer as its own image; layers 1 to 3 on transparent backgrounds."
-    },
-    {
-      "id": "e5-svg",
-      "what": "Layered SVG with editable text (svg_layering)",
-      "inputs": [
-        {
-          "file": "nb3/refs/oot-paper.jpg"
-        }
-      ],
-      "price_size": "1K",
-      "max_pictures": 6,
-      "api_revision": "2026-05-20",
-      "response_modalities": [
-        "text",
-        "image"
-      ],
-      "generation_config": {
-        "thinking_level": "high",
-        "image_config": {
-          "aspect_ratio": "1:1",
-          "image_size": "1K",
-          "task": "svg_layering"
-        }
-      },
-      "alternates": [
-        {
-          "generation_config": {
-            "thinking_level": "high",
-            "image_config": {
-              "task": "svg_layering"
-            }
-          },
-          "response_format": {
-            "type": "image",
-            "aspect_ratio": "1:1",
-            "image_size": "1K"
-          }
-        }
-      ],
-      "prompt": "A square social card in a handmade cut-paper style: Oot holding a small glowing paper lantern on a soft green paper hill under a cream sky, and at the bottom the word \"Wobblebop\" as text. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. "
-    },
-    {
-      "id": "e6-upscale",
-      "what": "Upscale the social post from 1K to 2K",
-      "inputs": [
-        {
-          "from": "g2-social"
-        }
-      ],
-      "price_size": "2K",
-      "api_revision": "2026-05-20",
-      "generation_config": {
-        "image_config": {
-          "task": "upscale"
-        }
-      },
-      "response_format": {
-        "type": "image",
-        "mime_type": "image/png",
-        "image_size": "2K"
-      }
+     "file": "nb3/refs/oot-paper.jpg"
     }
-  ],
-  "run": 2
+   ],
+   "price_size": "2K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "16:9",
+    "image_size": "2K"
+   },
+   "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A wide hero picture for the Wobblebop Games website. Oot stands on a winding sand-colored paper path through Paper Land at golden hour, looking up at a blue paper kite. Around the path: layered paper hills, paper pine trees and round trees, two small paper tents with bunting, a paper pinwheel, tiny red paper flowers, a little picket fence. A calm wide sky of pale cream and soft blue with a few paper clouds, with quiet empty space in the upper left for a headline. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. No text, no letters, no people, no logos."
+  },
+  {
+   "id": "g2-social",
+   "what": "Square social post with words, 1:1 at 1K",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K"
+   },
+   "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A square social media post. Oot sits on a paper hill under a paper tree, reading a tiny paper book. Across the top, cut-paper letters that read exactly \"Wobblebop\" in a soft rounded style, and below them in smaller cut-paper letters exactly \"Oot's Story\". Spell both exactly, nothing else written. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. "
+  },
+  {
+   "id": "g3-sticker",
+   "what": "Oot sticker, transparent background, 1:1 at 1K",
+   "inputs": [
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K",
+    "background": "transparent"
+   },
+   "prompt": "Oot alone as a die-cut paper sticker, waving one arm, centered with space around it, on a transparent background. Felt and paper texture, a thin white cut border around the whole figure, a very soft shadow. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. "
+  },
+  {
+   "id": "g4-story",
+   "what": "Phone story, 9:16 at 1K",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "9:16",
+    "image_size": "1K"
+   },
+   "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A tall phone story picture at bedtime. Oot sleeps curled up on a paper hill under a big pale-yellow paper moon, with paper stars on strings and a few glowing paper fireflies. Deep calm blues and soft violets, with the same paper texture and white cut edges. Quiet space at the top and bottom for words added later. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. No text."
+  },
+  {
+   "id": "e1-move",
+   "what": "Edit: move Oot left and make Oot 30% bigger (follow-up turn)",
+   "previous": "g1-hero",
+   "price_size": "2K",
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "16:9",
+    "image_size": "2K"
+   },
+   "prompt": "Move Oot to the left third of the picture and make Oot about 30 percent bigger, standing on the same path. Fill in the spot where Oot was so it matches its surroundings. Keep every other piece exactly where it is, with the same colors, sizes and light."
+  },
+  {
+   "id": "e2-recolor",
+   "what": "Edit: recolor Oot's fur to teal #2BB3A3, keep the transparent background (follow-up turn)",
+   "previous": "g3-sticker",
+   "price_size": "1K",
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K",
+    "background": "transparent"
+   },
+   "prompt": "Change only Oot's orange fur to teal (#2BB3A3). Keep the cream belly, eyes, cheeks, ears, tuft shape, white cut border, paper texture, pose and transparent background exactly the same."
+  },
+  {
+   "id": "e3-mask",
+   "what": "Edit with a mask: add a paper sun in the top right box only",
+   "price_size": "2K",
+   "inputs": [
+    {
+     "from": "g1-hero",
+     "role": "base_image"
+    }
+   ],
+   "mask_box": [
+    0.66,
+    0.04,
+    0.96,
+    0.4
+   ],
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png"
+   },
+   "prompt": "In the white area of the mask only, add one round cut-paper sun in warm butter yellow (#F6C445) with a thin white cut edge and a soft short shadow, matching the paper style of the picture. Change nothing else."
+  },
+  {
+   "id": "e4-layers",
+   "what": "Split the hero into separate layers",
+   "inputs": [
+    {
+     "from": "g1-hero"
+    }
+   ],
+   "price_size": "2K",
+   "max_pictures": 6,
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png"
+   },
+   "prompt": "Decompose this image into separate full-canvas layers that keep every element at its exact position and size: layer 0 the background (sky, clouds and far hills, with the areas hidden behind the foreground filled in), layer 1 the middle ground (path, trees, tents, flowers, fence), layer 2 Oot alone, layer 3 the kite alone. Return every layer as its own image; layers 1 to 3 on transparent backgrounds."
+  },
+  {
+   "id": "e5-svg",
+   "what": "Layered SVG with editable text (svg_layering)",
+   "inputs": [
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "max_pictures": 6,
+   "api_revision": "2026-05-20",
+   "response_modalities": [
+    "text",
+    "image"
+   ],
+   "generation_config": {
+    "thinking_level": "high",
+    "image_config": {
+     "aspect_ratio": "1:1",
+     "image_size": "1K",
+     "task": "svg_layering"
+    }
+   },
+   "alternates": [
+    {
+     "generation_config": {
+      "thinking_level": "high",
+      "image_config": {
+       "task": "svg_layering"
+      }
+     },
+     "response_format": {
+      "type": "image",
+      "aspect_ratio": "1:1",
+      "image_size": "1K"
+     }
+    }
+   ],
+   "prompt": "A square social card in a handmade cut-paper style: Oot holding a small glowing paper lantern on a soft green paper hill under a cream sky, and at the bottom the word \"Wobblebop\" as text. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. "
+  },
+  {
+   "id": "e6-upscale",
+   "what": "Upscale the social post from 1K to 2K",
+   "inputs": [
+    {
+     "from": "g2-social"
+    }
+   ],
+   "price_size": "2K",
+   "api_revision": "2026-05-20",
+   "generation_config": {
+    "image_config": {
+     "task": "upscale"
+    }
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "image_size": "2K"
+   }
+  },
+  {
+   "id": "f1-hero",
+   "what": "Fix: connect the kite string to Oot's paw (follow-up on g1)",
+   "previous": "g1-hero",
+   "price_size": "2K",
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "16:9",
+    "image_size": "2K"
+   },
+   "prompt": "Draw the kite string as one continuous dashed line all the way from the kite down to Oot's raised paw, so Oot is clearly holding the kite string. Keep everything else in the picture exactly the same: every piece in the same place, size, color and light."
+  },
+  {
+   "id": "f2-story",
+   "what": "Fix: remake the bedtime story with Oot on model",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    },
+    {
+     "from": "g3-sticker"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "9:16",
+    "image_size": "1K"
+   },
+   "prompt": "Aim far past an ordinary kids' game banner: this should be the most beautiful, calm, handmade paper world a parent has ever seen on a children's website, museum-quality craft with real depth and quiet wonder, so gentle it slows the breath. A tall phone story picture at bedtime. Oot sleeps peacefully sitting on a paper hill, eyes closed as two small curved lines side by side under a big pale-yellow paper moon, with paper stars on strings and a few glowing paper fireflies. Deep calm blues and soft violets, with the same paper texture and white cut edges. Quiet space at the top and bottom for words added later. Everything is handmade cut paper and felt, like the reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft, short drop shadow, as if a real paper diorama were photographed straight on in calm, even light. Palette: warm cream paper, sand path, soft sage and meadow greens, cornflower blue, butter yellow, coral orange. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. No text. Oot must match the second and third references exactly: a round ball-shaped body, a short tail that curls tight into one small spiral close to the body (never long, never like a monkey's tail), smooth feet with no stitch or toe lines, both eyes side by side on the front of the face, the face turned toward the viewer. Same flat felt and paper look as the rest of the picture, not a thick 3D plush. The third reference is Oot as a sticker; match that Oot."
+  },
+  {
+   "id": "f3-bigger",
+   "what": "Fix: make Oot 30% bigger (follow-up on e1)",
+   "previous": "e1-move",
+   "price_size": "2K",
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "16:9",
+    "image_size": "2K"
+   },
+   "prompt": "Make Oot 30 percent bigger than Oot is now: about 1.3 times Oot's current height and width. Keep Oot's feet on the same spot of the path and Oot's paw holding the kite string. Keep every other piece exactly the same place, size, color and light."
+  },
+  {
+   "id": "gp-oot",
+   "what": "Game piece: Oot standing, transparent",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K",
+    "background": "transparent"
+   },
+   "prompt": "Aim far past ordinary kids' game art: this should be the finest handmade cut-paper game piece any children's game has ever shipped, museum-quality paper craft that a parent would want to frame, while staying simple, readable and calm for a 4 year old. Oot standing and facing forward, one arm raised in a small wave, whole body in view. Oot is the round orange felt creature in the second reference: round orange body, cream belly patch, big googly eyes, two small cream ears, a little two-point tuft on top, pink cheeks, short stubby arms and feet, a small curly tail. Keep Oot's shape, colors and face exactly. Ignore the purple line across Oot's face in the reference; it is a path marker, not part of Oot. Oot must match the second reference exactly: a round ball-shaped body, a short tail that curls tight into one small spiral close to the body (never long, never like a monkey's tail), smooth feet with no stitch or toe lines, both eyes side by side on the front of the face, the face turned toward the viewer. Same flat felt and paper look as the rest of the picture, not a thick 3D plush. Everything is handmade cut paper and felt like the first reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft short shadow between layers. Game piece rules: one subject only, whole in view, centered with space around it, on a transparent background, no ground, no scenery, no cast shadow on the background, no words."
+  },
+  {
+   "id": "gp-animal",
+   "what": "Game piece: purple antler animal, transparent",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K",
+    "background": "transparent"
+   },
+   "prompt": "Aim far past ordinary kids' game art: this should be the finest handmade cut-paper game piece any children's game has ever shipped, museum-quality paper craft that a parent would want to frame, while staying simple, readable and calm for a 4 year old. One made-up friendly little animal, whole body in view: a round plum-purple body, two short stubby cream antlers, a cream face patch, a fluffy round white tail, big round white eyes with dark pupils, pink cheeks, two small feet. It belongs in the same world as Oot in the second reference. Everything is handmade cut paper and felt like the first reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft short shadow between layers. Game piece rules: one subject only, whole in view, centered with space around it, on a transparent background, no ground, no scenery, no cast shadow on the background, no words."
+  },
+  {
+   "id": "gp-mushroom",
+   "what": "Game piece: mushroom prop, transparent",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K",
+    "background": "transparent"
+   },
+   "prompt": "Aim far past ordinary kids' game art: this should be the finest handmade cut-paper game piece any children's game has ever shipped, museum-quality paper craft that a parent would want to frame, while staying simple, readable and calm for a 4 year old. One mushroom with a red cap with cream dots and a cream stem. Everything is handmade cut paper and felt like the first reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft short shadow between layers. Game piece rules: one subject only, whole in view, centered with space around it, on a transparent background, no ground, no scenery, no cast shadow on the background, no words."
+  },
+  {
+   "id": "gp-tree",
+   "what": "Game piece: small round tree, transparent",
+   "inputs": [
+    {
+     "file": "nb3/refs/paper-land.jpg"
+    },
+    {
+     "file": "nb3/refs/oot-paper.jpg"
+    }
+   ],
+   "price_size": "1K",
+   "generation_config": {
+    "thinking_level": "high"
+   },
+   "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "aspect_ratio": "1:1",
+    "image_size": "1K",
+    "background": "transparent"
+   },
+   "prompt": "Aim far past ordinary kids' game art: this should be the finest handmade cut-paper game piece any children's game has ever shipped, museum-quality paper craft that a parent would want to frame, while staying simple, readable and calm for a 4 year old. One small round tree with a dark green round top and a short brown trunk, whole tree in view. Everything is handmade cut paper and felt like the first reference screen: soft matte paper with a fine fiber texture, every piece with a thin white cut edge and a soft short shadow between layers. Game piece rules: one subject only, whole in view, centered with space around it, on a transparent background, no ground, no scenery, no cast shadow on the background, no words."
+  }
+ ],
+ "run": 3
 }

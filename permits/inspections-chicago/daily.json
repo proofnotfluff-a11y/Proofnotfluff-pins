@@ -1,32 +1,24 @@
 {
  "product": "Chicago Restaurant Daily List",
- "asOf": "2026-12-08",
- "asOfText": "Dec 8, 2026",
- "through": "2026-12-07",
- "throughText": "Dec 7, 2026",
- "recentFrom": "2026-11-24",
+ "asOf": "2026-12-09",
+ "asOfText": "Dec 9, 2026",
+ "through": "2026-12-08",
+ "throughText": "Dec 8, 2026",
+ "recentFrom": "2026-11-25",
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-08T22:38:37+00:00",
-  "rowsUpdatedAt": "2026-12-08T10:17:57+00:00",
+  "fetchedAt": "2026-12-10T01:45:38+00:00",
+  "rowsUpdatedAt": "2026-12-09T10:04:35+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
  "counts": {
-  "pests": 14,
-  "hood": 4,
-  "places": 14
+  "pests": 6,
+  "hood": 3,
+  "places": 9
  },
  "history": [
-  {
-   "asOf": "2026-11-08",
-   "through": "2026-11-06",
-   "pests": 1,
-   "hood": 0,
-   "places": 1,
-   "withPhone": 0
-  },
   {
    "asOf": "2026-11-09",
    "through": "2026-11-06",
@@ -258,11 +250,27 @@
    "hood": 4,
    "places": 14,
    "withPhone": 9
+  },
+  {
+   "asOf": "2026-12-09",
+   "through": "2026-12-08",
+   "pests": 6,
+   "hood": 3,
+   "places": 9,
+   "withPhone": 4
   }
  ],
  "examples": [
   {
-   "area": "Lincoln Square",
+   "area": "Lower West Side",
+   "type": "Restaurant",
+   "result": "Pass w/ Conditions",
+   "trades": [
+    "pests"
+   ]
+  },
+  {
+   "area": "McKinley Park",
    "type": "Restaurant",
    "result": "Fail",
    "trades": [
@@ -270,28 +278,15 @@
    ]
   },
   {
-   "area": "East Garfield Park",
-   "type": "Grocery Store",
+   "area": "Montclare",
+   "type": "Restaurant",
    "result": "Fail",
    "trades": [
-    "pests"
-   ]
-  },
-  {
-   "area": "Near West Side",
-   "type": "Banquet",
-   "result": "Fail",
-   "trades": [
-    "pests"
+    "hood and exhaust"
    ]
   }
  ],
  "pestByDate": [
-  {
-   "date": "2026-11-24",
-   "pests": 4,
-   "restaurant": 4
-  },
   {
    "date": "2026-11-25",
    "pests": 3,
@@ -329,7 +324,7 @@
   },
   {
    "date": "2026-12-02",
-   "pests": 8,
+   "pests": 9,
    "restaurant": 6
   },
   {
@@ -354,44 +349,48 @@
   },
   {
    "date": "2026-12-07",
-   "pests": 1,
-   "restaurant": 1
+   "pests": 3,
+   "restaurant": 3
+  },
+  {
+   "date": "2026-12-08",
+   "pests": 3,
+   "restaurant": 3
   }
  ],
  "pestLast7": {
-  "from": "2026-12-01",
-  "to": "2026-12-07",
+  "from": "2026-12-02",
+  "to": "2026-12-08",
   "inspections": 20,
-  "restaurantInspections": 16,
+  "restaurantInspections": 15,
   "areas": [
-   "Archer Heights",
    "Brighton Park",
-   "Chicago Lawn",
    "East Garfield Park",
    "Gage Park",
-   "Humboldt Park",
    "Lincoln Square",
    "Logan Square",
+   "Lower West Side",
+   "McKinley Park",
    "Near West Side",
    "North Lawndale",
-   "North Park",
    "South Chicago",
    "South Lawndale",
-   "West Garfield Park"
+   "West Garfield Park",
+   "West Town"
   ]
  },
  "note": "Places the City posted since the last daily list, with a failed or conditional result that cited a pest or a hood and exhaust violation. Business names are sent only to members.",
  "phones": {
-  "rows": 14,
-  "withPhone": 9,
-  "coverage": 64.3
+  "rows": 9,
+  "withPhone": 4,
+  "coverage": 44.4
  },
  "seat": {
-  "asOf": "2026-12-08",
-  "places14": 30,
-  "new": 14,
+  "asOf": "2026-12-09",
+  "places14": 33,
+  "new": 6,
   "withPhone14": 21,
-  "coverage14": 70.0,
+  "coverage14": 63.6,
   "phonesChecked": true
  }
 }

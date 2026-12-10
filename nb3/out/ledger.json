@@ -77,7 +77,56 @@
       "cost_usd": 0.0504,
       "pictures": 1,
       "when": "2026-12-10T19:58:40Z"
+    },
+    {
+      "step": "f1-hero",
+      "http": 200,
+      "cost_usd": 0.0958,
+      "pictures": 1,
+      "when": "2026-12-10T20:25:04Z"
+    },
+    {
+      "step": "f2-story",
+      "http": 200,
+      "cost_usd": 0.1194,
+      "pictures": 1,
+      "when": "2026-12-10T20:25:52Z"
+    },
+    {
+      "step": "f3-bigger",
+      "http": 200,
+      "cost_usd": 0.1179,
+      "pictures": 1,
+      "when": "2026-12-10T20:26:16Z"
+    },
+    {
+      "step": "gp-oot",
+      "http": 200,
+      "cost_usd": 0.0912,
+      "pictures": 1,
+      "when": "2026-12-10T20:26:46Z"
+    },
+    {
+      "step": "gp-animal",
+      "http": 200,
+      "cost_usd": 0.0978,
+      "pictures": 1,
+      "when": "2026-12-10T20:27:30Z"
+    },
+    {
+      "step": "gp-mushroom",
+      "http": 200,
+      "cost_usd": 0.0812,
+      "pictures": 1,
+      "when": "2026-12-10T20:27:56Z"
+    },
+    {
+      "step": "gp-tree",
+      "http": 200,
+      "cost_usd": 0.094,
+      "pictures": 1,
+      "when": "2026-12-10T20:28:30Z"
     }
   ],
-  "spent_usd": 1.0015
+  "spent_usd": 1.6988
 }

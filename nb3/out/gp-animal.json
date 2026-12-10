@@ -1,0 +1,119 @@
+{
+  "step": "gp-animal",
+  "what": "Game piece: purple antler animal, transparent",
+  "http": 200,
+  "seconds": 44.2,
+  "attempt": 1,
+  "worst_case_usd": 0.1236,
+  "files": [
+    "gp-animal.png"
+  ],
+  "interaction_id": "v1_ChdCZ3NiYTlQbElibWl1TVlQNmZtRHVBNBIXQmdzYmE5UGxJYm1pdU1ZUDZmbUR1QTQ",
+  "usage": {
+    "total_tokens": 9967,
+    "total_input_tokens": 2441,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 201
+      },
+      {
+        "modality": "image",
+        "tokens": 2240
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1571,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 5955,
+    "initial_input_tokens": 2441
+  },
+  "text": [],
+  "response": {
+    "id": "v1_ChdCZ3NiYTlQbElibWl1TVlQNmZtRHVBNBIXQmdzYmE5UGxJYm1pdU1ZUDZmbUR1QTQ",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 9967,
+      "total_input_tokens": 2441,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 201
+        },
+        {
+          "modality": "image",
+          "tokens": 2240
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 1571,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1120
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 5955,
+      "initial_input_tokens": 2441
+    },
+    "created": "2026-12-10T20:27:27Z",
+    "updated": "2026-12-10T20:27:27Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "id": "call_172243325427188191",
+        "signature": "<5014060 chars>",
+        "type": "processing_call"
+      },
+      {
+        "call_id": "call_172243325427188191",
+        "signature": "<336 chars>",
+        "type": "processing_result"
+      },
+      {
+        "id": "call_750595352982317708",
+        "signature": "<1192 chars>",
+        "type": "processing_call"
+      },
+      {
+        "call_id": "call_750595352982317708",
+        "signature": "<388 chars>",
+        "type": "processing_result"
+      },
+      {
+        "id": "call_2617405241730019263",
+        "signature": "<2509232 chars>",
+        "type": "processing_call"
+      },
+      {
+        "call_id": "call_2617405241730019263",
+        "signature": "<368 chars>",
+        "type": "processing_result"
+      },
+      {
+        "signature": "<2508780 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<3261144 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.0978
+}

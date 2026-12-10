@@ -1,0 +1,89 @@
+{
+  "step": "gp-mushroom",
+  "what": "Game piece: mushroom prop, transparent",
+  "http": 200,
+  "seconds": 25.8,
+  "attempt": 1,
+  "worst_case_usd": 0.1236,
+  "files": [
+    "gp-mushroom.png"
+  ],
+  "interaction_id": "v1_ChdNZ3NiYV9xM0pfMkZ5dE1QNXNUd21RURIXTWdzYmFfcTNKXzJGeXRNUDVzVHdtUVE",
+  "usage": {
+    "total_tokens": 7309,
+    "total_input_tokens": 2388,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 148
+      },
+      {
+        "modality": "image",
+        "tokens": 2240
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1120,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 3801,
+    "initial_input_tokens": 2388
+  },
+  "text": [],
+  "response": {
+    "id": "v1_ChdNZ3NiYV9xM0pfMkZ5dE1QNXNUd21RURIXTWdzYmFfcTNKXzJGeXRNUDVzVHdtUVE",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 7309,
+      "total_input_tokens": 2388,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 148
+        },
+        {
+          "modality": "image",
+          "tokens": 2240
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 1120,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1120
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 3801,
+      "initial_input_tokens": 2388
+    },
+    "created": "2026-12-10T20:27:53Z",
+    "updated": "2026-12-10T20:27:53Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "<7393112 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<2815420 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.0812
+}

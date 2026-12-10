@@ -1,0 +1,89 @@
+{
+  "step": "f1-hero",
+  "what": "Fix: connect the kite string to Oot's paw (follow-up on g1)",
+  "http": 200,
+  "seconds": 21.5,
+  "attempt": 1,
+  "worst_case_usd": 0.0804,
+  "files": [
+    "f1-hero.png"
+  ],
+  "interaction_id": "v1_ChdBQU1iYTZ2REpwRE8wUEVQa19hNm1BTRIXandvYmE3Ry1MWVBLMF9nUDhzemUwQVE",
+  "usage": {
+    "total_tokens": 7407,
+    "total_input_tokens": 4907,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 401
+      },
+      {
+        "modality": "image",
+        "tokens": 4506
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1680
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 820,
+    "initial_input_tokens": 4907
+  },
+  "text": [],
+  "response": {
+    "id": "v1_ChdBQU1iYTZ2REpwRE8wUEVQa19hNm1BTRIXandvYmE3Ry1MWVBLMF9nUDhzemUwQVE",
+    "status": "completed",
+    "usage": {
+      "total_tokens": 7407,
+      "total_input_tokens": 4907,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 401
+        },
+        {
+          "modality": "image",
+          "tokens": 4506
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 1680,
+      "output_tokens_by_modality": [
+        {
+          "modality": "image",
+          "tokens": 1680
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 820,
+      "initial_input_tokens": 4907
+    },
+    "created": "2026-12-10T20:25:00Z",
+    "updated": "2026-12-10T20:25:00Z",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "<16158184 chars>",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "data": "<8761220 chars>",
+            "mime_type": "image/png",
+            "type": "image"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "object": "interaction",
+    "model": "gemini-nano-banana-3"
+  },
+  "cost_usd": 0.0958
+}

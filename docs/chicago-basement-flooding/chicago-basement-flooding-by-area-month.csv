@@ -94,7 +94,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 1,Rogers Park,2026-09,1,11
 1,Rogers Park,2026-10,4,12
 1,Rogers Park,2026-11,0,2
-1,Rogers Park,2026-12,0,0
+1,Rogers Park,2026-12,1,1
 2,West Ridge,2019-01,0,5
 2,West Ridge,2019-02,0,16
 2,West Ridge,2019-03,4,24
@@ -190,7 +190,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 2,West Ridge,2026-09,6,9
 2,West Ridge,2026-10,7,13
 2,West Ridge,2026-11,3,534
-2,West Ridge,2026-12,1,3
+2,West Ridge,2026-12,2,5
 3,Uptown,2019-01,0,3
 3,Uptown,2019-02,0,20
 3,Uptown,2019-03,1,16
@@ -286,7 +286,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 3,Uptown,2026-09,1,22
 3,Uptown,2026-10,0,5
 3,Uptown,2026-11,0,3
-3,Uptown,2026-12,1,2
+3,Uptown,2026-12,1,4
 4,Lincoln Square,2019-01,0,1
 4,Lincoln Square,2019-02,0,12
 4,Lincoln Square,2019-03,0,13
@@ -382,7 +382,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 4,Lincoln Square,2026-09,0,8
 4,Lincoln Square,2026-10,1,8
 4,Lincoln Square,2026-11,0,5
-4,Lincoln Square,2026-12,0,2
+4,Lincoln Square,2026-12,0,5
 5,North Center,2019-01,0,6
 5,North Center,2019-02,0,19
 5,North Center,2019-03,1,17
@@ -478,7 +478,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 5,North Center,2026-09,1,11
 5,North Center,2026-10,1,7
 5,North Center,2026-11,0,2
-5,North Center,2026-12,1,3
+5,North Center,2026-12,1,5
 6,Lake View,2019-01,0,6
 6,Lake View,2019-02,0,9
 6,Lake View,2019-03,3,27
@@ -670,7 +670,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 7,Lincoln Park,2026-09,2,7
 7,Lincoln Park,2026-10,0,7
 7,Lincoln Park,2026-11,0,6
-7,Lincoln Park,2026-12,0,0
+7,Lincoln Park,2026-12,0,3
 8,Near North Side,2019-01,0,5
 8,Near North Side,2019-02,1,1
 8,Near North Side,2019-03,3,8
@@ -958,7 +958,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 10,Norwood Park,2026-09,3,7
 10,Norwood Park,2026-10,2,9
 10,Norwood Park,2026-11,0,10
-10,Norwood Park,2026-12,3,0
+10,Norwood Park,2026-12,5,3
 11,Jefferson Park,2019-01,1,1
 11,Jefferson Park,2019-02,0,8
 11,Jefferson Park,2019-03,2,4
@@ -1054,7 +1054,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 11,Jefferson Park,2026-09,1,5
 11,Jefferson Park,2026-10,2,8
 11,Jefferson Park,2026-11,0,5
-11,Jefferson Park,2026-12,2,2
+11,Jefferson Park,2026-12,2,4
 12,Forest Glen,2019-01,0,0
 12,Forest Glen,2019-02,0,6
 12,Forest Glen,2019-03,3,11
@@ -1150,7 +1150,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 12,Forest Glen,2026-09,2,1
 12,Forest Glen,2026-10,0,13
 12,Forest Glen,2026-11,0,11
-12,Forest Glen,2026-12,0,3
+12,Forest Glen,2026-12,0,4
 13,North Park,2019-01,0,1
 13,North Park,2019-02,0,5
 13,North Park,2019-03,0,6
@@ -1342,7 +1342,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 14,Albany Park,2026-09,4,9
 14,Albany Park,2026-10,1,3
 14,Albany Park,2026-11,3,8
-14,Albany Park,2026-12,2,3
+14,Albany Park,2026-12,2,5
 15,Portage Park,2019-01,0,2
 15,Portage Park,2019-02,0,12
 15,Portage Park,2019-03,8,28
@@ -1534,7 +1534,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 16,Irving Park,2026-09,0,9
 16,Irving Park,2026-10,5,7
 16,Irving Park,2026-11,3,8
-16,Irving Park,2026-12,0,4
+16,Irving Park,2026-12,2,4
 17,Dunning,2019-01,0,2
 17,Dunning,2019-02,0,6
 17,Dunning,2019-03,7,14
@@ -1630,7 +1630,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 17,Dunning,2026-09,2,17
 17,Dunning,2026-10,10,5
 17,Dunning,2026-11,1,6
-17,Dunning,2026-12,2,0
+17,Dunning,2026-12,2,2
 18,Montclare,2019-01,0,1
 18,Montclare,2019-02,0,7
 18,Montclare,2019-03,1,5
@@ -1822,7 +1822,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 19,Belmont Cragin,2026-09,7,25
 19,Belmont Cragin,2026-10,3,12
 19,Belmont Cragin,2026-11,2,12
-19,Belmont Cragin,2026-12,2,4
+19,Belmont Cragin,2026-12,3,6
 20,Hermosa,2019-01,0,2
 20,Hermosa,2019-02,0,5
 20,Hermosa,2019-03,0,6
@@ -2014,7 +2014,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 21,Avondale,2026-09,3,13
 21,Avondale,2026-10,2,8
 21,Avondale,2026-11,0,4
-21,Avondale,2026-12,1,1
+21,Avondale,2026-12,2,2
 22,Logan Square,2019-01,0,6
 22,Logan Square,2019-02,0,29
 22,Logan Square,2019-03,1,19
@@ -2110,7 +2110,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 22,Logan Square,2026-09,6,9
 22,Logan Square,2026-10,2,24
 22,Logan Square,2026-11,8,3
-22,Logan Square,2026-12,2,3
+22,Logan Square,2026-12,3,6
 23,Humboldt Park,2019-01,0,7
 23,Humboldt Park,2019-02,1,14
 23,Humboldt Park,2019-03,6,16
@@ -2206,7 +2206,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 23,Humboldt Park,2026-09,3,9
 23,Humboldt Park,2026-10,2,6
 23,Humboldt Park,2026-11,5,8
-23,Humboldt Park,2026-12,2,2
+23,Humboldt Park,2026-12,2,3
 24,West Town,2019-01,0,6
 24,West Town,2019-02,0,18
 24,West Town,2019-03,4,27
@@ -2302,7 +2302,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 24,West Town,2026-09,5,16
 24,West Town,2026-10,5,17
 24,West Town,2026-11,3,11
-24,West Town,2026-12,2,5
+24,West Town,2026-12,2,8
 25,Austin,2019-01,0,2
 25,Austin,2019-02,0,22
 25,Austin,2019-03,19,30
@@ -2398,7 +2398,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 25,Austin,2026-09,17,24
 25,Austin,2026-10,19,17
 25,Austin,2026-11,2,10
-25,Austin,2026-12,2,2
+25,Austin,2026-12,3,2
 26,West Garfield Park,2019-01,0,1
 26,West Garfield Park,2019-02,1,1
 26,West Garfield Park,2019-03,5,7
@@ -2494,7 +2494,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 26,West Garfield Park,2026-09,3,6
 26,West Garfield Park,2026-10,2,2
 26,West Garfield Park,2026-11,1,1
-26,West Garfield Park,2026-12,0,0
+26,West Garfield Park,2026-12,0,1
 27,East Garfield Park,2019-01,0,0
 27,East Garfield Park,2019-02,0,0
 27,East Garfield Park,2019-03,0,8
@@ -2686,7 +2686,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 28,Near West Side,2026-09,2,10
 28,Near West Side,2026-10,2,12
 28,Near West Side,2026-11,2,9
-28,Near West Side,2026-12,1,3
+28,Near West Side,2026-12,1,4
 29,North Lawndale,2019-01,1,3
 29,North Lawndale,2019-02,0,4
 29,North Lawndale,2019-03,3,12
@@ -2782,7 +2782,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 29,North Lawndale,2026-09,0,6
 29,North Lawndale,2026-10,1,5
 29,North Lawndale,2026-11,7,6
-29,North Lawndale,2026-12,0,2
+29,North Lawndale,2026-12,1,4
 30,South Lawndale,2019-01,0,0
 30,South Lawndale,2019-02,1,7
 30,South Lawndale,2019-03,3,7
@@ -2974,7 +2974,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 31,Lower West Side,2026-09,4,8
 31,Lower West Side,2026-10,3,7
 31,Lower West Side,2026-11,2,5
-31,Lower West Side,2026-12,1,3
+31,Lower West Side,2026-12,1,5
 32,Loop,2019-01,0,1
 32,Loop,2019-02,0,2
 32,Loop,2019-03,0,2
@@ -3166,7 +3166,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 33,Near South Side,2026-09,2,3
 33,Near South Side,2026-10,0,3
 33,Near South Side,2026-11,1,2
-33,Near South Side,2026-12,0,0
+33,Near South Side,2026-12,1,1
 34,Armour Square,2019-01,0,0
 34,Armour Square,2019-02,0,2
 34,Armour Square,2019-03,0,1
@@ -3646,7 +3646,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 38,Grand Boulevard,2026-09,0,6
 38,Grand Boulevard,2026-10,2,4
 38,Grand Boulevard,2026-11,2,5
-38,Grand Boulevard,2026-12,1,1
+38,Grand Boulevard,2026-12,1,2
 39,Kenwood,2019-01,0,1
 39,Kenwood,2019-02,0,2
 39,Kenwood,2019-03,1,4
@@ -3742,7 +3742,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 39,Kenwood,2026-09,0,1
 39,Kenwood,2026-10,1,0
 39,Kenwood,2026-11,0,1
-39,Kenwood,2026-12,0,1
+39,Kenwood,2026-12,1,1
 40,Washington Park,2019-01,0,2
 40,Washington Park,2019-02,0,1
 40,Washington Park,2019-03,1,4
@@ -3934,7 +3934,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 41,Hyde Park,2026-09,1,2
 41,Hyde Park,2026-10,0,0
 41,Hyde Park,2026-11,0,2
-41,Hyde Park,2026-12,0,0
+41,Hyde Park,2026-12,0,3
 42,Woodlawn,2019-01,0,1
 42,Woodlawn,2019-02,0,4
 42,Woodlawn,2019-03,3,7
@@ -4030,7 +4030,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 42,Woodlawn,2026-09,1,4
 42,Woodlawn,2026-10,2,5
 42,Woodlawn,2026-11,2,1
-42,Woodlawn,2026-12,1,1
+42,Woodlawn,2026-12,2,1
 43,South Shore,2019-01,0,6
 43,South Shore,2019-02,0,18
 43,South Shore,2019-03,14,15
@@ -4126,7 +4126,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 43,South Shore,2026-09,8,7
 43,South Shore,2026-10,10,10
 43,South Shore,2026-11,5,5
-43,South Shore,2026-12,3,3
+43,South Shore,2026-12,4,3
 44,Chatham,2019-01,0,3
 44,Chatham,2019-02,1,5
 44,Chatham,2019-03,6,10
@@ -4222,7 +4222,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 44,Chatham,2026-09,13,17
 44,Chatham,2026-10,9,6
 44,Chatham,2026-11,7,10
-44,Chatham,2026-12,4,1
+44,Chatham,2026-12,4,2
 45,Avalon Park,2019-01,0,0
 45,Avalon Park,2019-02,1,2
 45,Avalon Park,2019-03,1,3
@@ -4510,7 +4510,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 47,Burnside,2026-09,1,2
 47,Burnside,2026-10,1,0
 47,Burnside,2026-11,1,0
-47,Burnside,2026-12,0,0
+47,Burnside,2026-12,0,1
 48,Calumet Heights,2019-01,0,3
 48,Calumet Heights,2019-02,1,5
 48,Calumet Heights,2019-03,5,2
@@ -4702,7 +4702,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 49,Roseland,2026-09,26,22
 49,Roseland,2026-10,14,11
 49,Roseland,2026-11,14,5
-49,Roseland,2026-12,6,0
+49,Roseland,2026-12,9,4
 50,Pullman,2019-01,0,0
 50,Pullman,2019-02,0,2
 50,Pullman,2019-03,2,5
@@ -4894,7 +4894,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 51,South Deering,2026-09,21,12
 51,South Deering,2026-10,3,4
 51,South Deering,2026-11,0,2
-51,South Deering,2026-12,0,2
+51,South Deering,2026-12,0,4
 52,East Side,2019-01,0,5
 52,East Side,2019-02,3,8
 52,East Side,2019-03,7,24
@@ -4990,7 +4990,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 52,East Side,2026-09,5,6
 52,East Side,2026-10,0,0
 52,East Side,2026-11,1,2
-52,East Side,2026-12,0,0
+52,East Side,2026-12,1,2
 53,West Pullman,2019-01,1,3
 53,West Pullman,2019-02,5,11
 53,West Pullman,2019-03,4,11
@@ -5086,7 +5086,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 53,West Pullman,2026-09,23,14
 53,West Pullman,2026-10,20,11
 53,West Pullman,2026-11,7,3
-53,West Pullman,2026-12,3,2
+53,West Pullman,2026-12,5,3
 54,Riverdale,2019-01,0,0
 54,Riverdale,2019-02,0,1
 54,Riverdale,2019-03,3,3
@@ -5374,7 +5374,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 56,Garfield Ridge,2026-09,5,21
 56,Garfield Ridge,2026-10,2,15
 56,Garfield Ridge,2026-11,1,10
-56,Garfield Ridge,2026-12,3,0
+56,Garfield Ridge,2026-12,6,2
 57,Archer Heights,2019-01,0,2
 57,Archer Heights,2019-02,0,1
 57,Archer Heights,2019-03,0,1
@@ -5566,7 +5566,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 58,Brighton Park,2026-09,2,9
 58,Brighton Park,2026-10,1,9
 58,Brighton Park,2026-11,2,0
-58,Brighton Park,2026-12,0,1
+58,Brighton Park,2026-12,1,2
 59,McKinley Park,2019-01,0,0
 59,McKinley Park,2019-02,0,0
 59,McKinley Park,2019-03,2,13
@@ -5950,7 +5950,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 62,West Elsdon,2026-09,4,8
 62,West Elsdon,2026-10,1,6
 62,West Elsdon,2026-11,1,2
-62,West Elsdon,2026-12,0,2
+62,West Elsdon,2026-12,0,3
 63,Gage Park,2019-01,0,0
 63,Gage Park,2019-02,3,5
 63,Gage Park,2019-03,7,7
@@ -6046,7 +6046,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 63,Gage Park,2026-09,3,12
 63,Gage Park,2026-10,2,6
 63,Gage Park,2026-11,2,8
-63,Gage Park,2026-12,2,1
+63,Gage Park,2026-12,2,2
 64,Clearing,2019-01,0,7
 64,Clearing,2019-02,2,10
 64,Clearing,2019-03,4,7
@@ -6238,7 +6238,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 65,West Lawn,2026-09,3,13
 65,West Lawn,2026-10,2,16
 65,West Lawn,2026-11,0,8
-65,West Lawn,2026-12,0,2
+65,West Lawn,2026-12,0,3
 66,Chicago Lawn,2019-01,0,6
 66,Chicago Lawn,2019-02,1,8
 66,Chicago Lawn,2019-03,6,13
@@ -6334,7 +6334,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 66,Chicago Lawn,2026-09,10,12
 66,Chicago Lawn,2026-10,4,6
 66,Chicago Lawn,2026-11,4,9
-66,Chicago Lawn,2026-12,8,1
+66,Chicago Lawn,2026-12,11,2
 67,West Englewood,2019-01,1,3
 67,West Englewood,2019-02,2,8
 67,West Englewood,2019-03,9,9
@@ -6430,7 +6430,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 67,West Englewood,2026-09,7,15
 67,West Englewood,2026-10,3,11
 67,West Englewood,2026-11,3,8
-67,West Englewood,2026-12,1,0
+67,West Englewood,2026-12,3,2
 68,Englewood,2019-01,0,5
 68,Englewood,2019-02,2,5
 68,Englewood,2019-03,9,7
@@ -6526,7 +6526,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 68,Englewood,2026-09,5,8
 68,Englewood,2026-10,8,4
 68,Englewood,2026-11,3,5
-68,Englewood,2026-12,1,0
+68,Englewood,2026-12,1,1
 69,Greater Grand Crossing,2019-01,1,2
 69,Greater Grand Crossing,2019-02,1,9
 69,Greater Grand Crossing,2019-03,10,12
@@ -6718,7 +6718,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 70,Ashburn,2026-09,16,14
 70,Ashburn,2026-10,15,10
 70,Ashburn,2026-11,7,13
-70,Ashburn,2026-12,1,1
+70,Ashburn,2026-12,1,2
 71,Auburn Gresham,2019-01,0,1
 71,Auburn Gresham,2019-02,0,8
 71,Auburn Gresham,2019-03,14,23
@@ -6814,7 +6814,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 71,Auburn Gresham,2026-09,11,18
 71,Auburn Gresham,2026-10,9,20
 71,Auburn Gresham,2026-11,8,10
-71,Auburn Gresham,2026-12,0,0
+71,Auburn Gresham,2026-12,5,3
 72,Beverly,2019-01,0,0
 72,Beverly,2019-02,0,5
 72,Beverly,2019-03,5,6
@@ -6910,7 +6910,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 72,Beverly,2026-09,6,14
 72,Beverly,2026-10,6,12
 72,Beverly,2026-11,1,12
-72,Beverly,2026-12,0,1
+72,Beverly,2026-12,0,2
 73,Washington Heights,2019-01,0,4
 73,Washington Heights,2019-02,1,10
 73,Washington Heights,2019-03,11,9
@@ -7006,7 +7006,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 73,Washington Heights,2026-09,26,14
 73,Washington Heights,2026-10,18,13
 73,Washington Heights,2026-11,8,8
-73,Washington Heights,2026-12,2,1
+73,Washington Heights,2026-12,2,2
 74,Mount Greenwood,2019-01,0,2
 74,Mount Greenwood,2019-02,0,1
 74,Mount Greenwood,2019-03,2,6
@@ -7102,7 +7102,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 74,Mount Greenwood,2026-09,7,8
 74,Mount Greenwood,2026-10,2,6
 74,Mount Greenwood,2026-11,4,4
-74,Mount Greenwood,2026-12,0,2
+74,Mount Greenwood,2026-12,0,3
 75,Morgan Park,2019-01,0,1
 75,Morgan Park,2019-02,1,4
 75,Morgan Park,2019-03,5,2
@@ -7198,7 +7198,7 @@ community_area_number,community_area,month,Water in Basement Complaint,Sewer Cle
 75,Morgan Park,2026-09,14,9
 75,Morgan Park,2026-10,5,5
 75,Morgan Park,2026-11,0,7
-75,Morgan Park,2026-12,0,4
+75,Morgan Park,2026-12,0,5
 76,O'Hare,2019-01,0,0
 76,O'Hare,2019-02,0,1
 76,O'Hare,2019-03,1,4

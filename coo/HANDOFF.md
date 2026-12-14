@@ -5,7 +5,7 @@ Current state only; history: coo/DECISIONS-*.md. Goal: one $1,000 net month by J
 - Money: 0 payers, 0 replies. Live: Chicago and Austin cleaning leads $29, restaurant $39, pest seat (3 seats), area seats (6 open), free calculators, 11 Chicago data pages.
 - Outreach: trade owners only, standing send rule, toward 120 first emails (Mon 9:40 am). Senders hello@ (25/day), sales@. Entity A: 720 GC leads. Trial offer Wed 9:50 am.
 - Legal (Nov 24, Todd's go): /terms/ live, calculator line and footer link, privacy map section; open items in legal/reviews/2026-11-23-site-terms-and-map-privacy.md.
-- Site: question pages daily (box drafts from Nov 8); news, index, radar on the 1st and 15th. Index 90/101 (Oct 30). Radar: health 4 PASS, AI 0 of 12.
+- Site RETIRED Dec 13 (coo/DECISIONS-2026-12-13.md): publish nothing to proofnotfluff.com; domain and email stay.
 - Videos: `told` live, 0 waiting; network open again Nov 29, 3 told rows back to Ready (jlconline, wafb, cbsnews hosts open); next make run takes the top row.
 - Box: every studio run fills the GEEKOM night queue; no Fable anywhere.
 - Open (Nov 7 foundations): Todd's account connector cleanup; his call on pausing video-line changes. Video lab: no notes since Oct 29.

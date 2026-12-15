@@ -1,6 +1,6 @@
 {
- "ranAt": "2026-12-01T00:21:59+00:00",
- "since": "2026-10-19",
+ "ranAt": "2026-12-15T08:56:33+00:00",
+ "since": "2026-11-03",
  "columns": [
   "id",
   "license_id",
@@ -45,62 +45,50 @@
   ":@computed_region_bdys_3d7i",
   ":@computed_region_43wa_7qmu"
  ],
- "rows": 827,
+ "rows": 726,
  "byLicense": [
   [
    "Limited Business License",
-   176
-  ],
-  [
-   "Retail Food Establishment",
-   134
+   170
   ],
   [
    "Regulated Business License",
-   118
+   117
+  ],
+  [
+   "Retail Food Establishment",
+   113
   ],
   [
    "Pop-Up Retail User",
-   114
+   73
   ],
   [
    "Pharmaceutical Representative",
-   42
+   35
   ],
   [
    "Consumption on Premises - Incidental Activity",
-   29
+   26
   ],
   [
    "Shared Kitchen User (Long Term)",
-   25
+   23
   ],
   [
    "Peddler License",
-   22
+   23
   ],
   [
    "Video Gaming Location",
-   21
+   18
   ],
   [
    "Commercial Garage",
-   13
-  ],
-  [
-   "Children's Services Facility License",
-   10
+   15
   ],
   [
    "Motor Vehicle Services License",
-   10
-  ],
-  [
-   "Animal Care License",
-   10
-  ],
-  [
-   "Special Event Food",
    10
   ],
   [
@@ -108,15 +96,11 @@
    9
   ],
   [
-   "Public Place of Amusement",
-   7
+   "Special Event Liquor",
+   9
   ],
   [
-   "Tavern",
-   7
-  ],
-  [
-   "Valet Parking Operator",
+   "Children's Services Facility License",
    7
   ],
   [
@@ -124,36 +108,40 @@
    7
   ],
   [
-   "Video Gaming Terminal",
-   7
-  ],
-  [
-   "Raffles",
-   7
-  ],
-  [
-   "Special Event Liquor",
-   6
-  ],
-  [
    "Package Goods",
    6
   ],
   [
-   "Mobile Food License",
-   5
+   "Animal Care License",
+   6
   ],
   [
-   "Indoor Special Event",
-   5
+   "Video Gaming Terminal",
+   6
   ],
   [
-   "Shared Housing Unit Operator",
-   4
+   "Raffles",
+   6
+  ],
+  [
+   "Special Event Food",
+   6
+  ],
+  [
+   "Public Place of Amusement",
+   6
   ],
   [
    "Manufacturing Establishments",
-   3
+   5
+  ],
+  [
+   "Filling Station",
+   4
+  ],
+  [
+   "Private Booting Registration",
+   4
   ],
   [
    "Caterer's Liquor License",
@@ -164,125 +152,133 @@
    3
   ],
   [
-   "Private Booting Registration",
-   2
+   "Tavern",
+   3
+  ],
+  [
+   "Valet Parking Operator",
+   3
+  ],
+  [
+   "Shared Housing Unit Operator",
+   3
+  ],
+  [
+   "Mobile Food License",
+   3
+  ],
+  [
+   "Towing - Tow Truck",
+   1
+  ],
+  [
+   "Indoor Special Event",
+   1
+  ],
+  [
+   "Explosives",
+   1
   ],
   [
    "Secondhand Dealer",
-   2
-  ],
-  [
-   "Wholesale Food Establishment",
-   2
-  ],
-  [
-   "Filling Station",
    1
   ]
  ],
  "byActivity": [
   [
    "Sale of General Merchandise at Flea Market 181-365 Consecutive Days",
-   73
+   47
   ],
   [
    "Markets / Promotes Pharmaceuticals to Health Care Professionals and Conducts Bus",
-   42
-  ],
-  [
-   "Sale of Food Prepared Onsite With Dining Area",
-   34
+   35
   ],
   [
    "Preparation of Food and Dining on Premises With Seating",
-   29
+   28
   ],
   [
    "Consumption of Liquor on Premises",
-   26
-  ],
-  [
-   "Shared Kitchen User - Long Term",
    25
   ],
   [
-   "Sale of Food Prepared Onsite Without Dining Area",
+   "Shared Kitchen User - Long Term",
    23
   ],
   [
+   "Sale of Food Prepared Onsite With Dining Area",
+   22
+  ],
+  [
+   "Sale of Food Prepared Onsite Without Dining Area",
+   18
+  ],
+  [
    "Provide Video Gaming Terminals for Customer Use",
-   21
+   18
   ],
   [
    "Vacation Rental Building Containing Five or More Dwelling Units For Transient Oc",
+   18
+  ],
+  [
+   "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Pe",
    17
   ],
   [
    "Retail Sales of General Merchandise",
-   16
-  ],
-  [
-   "Organizer of Event with Retail Vendors (1-5 Day Show)",
-   16
-  ],
-  [
-   "Hair Services",
-   15
-  ],
-  [
-   "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Pe",
    14
   ],
   [
-   "Other Home Based Businesses",
-   11
+   "Retail Sales of Clothing / Accessories / Shoes",
+   14
+  ],
+  [
+   "Hair Services",
+   13
   ],
   [
    "Operation of an Administrative Commercial Office",
    11
   ],
   [
-   "Retail Sales of Clothing / Accessories / Shoes",
-   11
-  ],
-  [
-   "Debt Collecting - Administrative Commercial Office",
+   "Street Performer, Moving Along the Public Way",
    10
   ],
   [
-   "Provide 4 or More Parking Spaces For a Fee - to Residents, Tenants, Users, Emplo",
+   "Other Home Based Businesses",
    10
+  ],
+  [
+   "Retail Sales of General Merchandise and Non-Perishable Food",
+   9
   ],
   [
    "Miscellaneous Commercial Services",
    9
   ],
   [
-   "Street Performer, Moving Along the Public Way",
-   8
-  ],
-  [
-   "Retail Sales of General Merchandise and Non-Perishable Food",
-   8
-  ],
-  [
-   "5 Day Single Event  - Special Event Food",
-   8
-  ],
-  [
-   "6-30 Day Retail Pop Up Vendor (Sale of General Merchandise)",
-   8
-  ],
-  [
-   "Tavern - Consumption of Liquor on Premises",
-   7
-  ],
-  [
    "Retail Sales of Flavored Tobacco Products | Retail Sales of Tobacco Products and",
-   7
+   8
   ],
   [
-   "Valet Parking Operator",
+   "Peddler- Retail Sales of General Merchandise, Whole Uncut Fruits/Vegetables, Flo",
+   8
+  ],
+  [
+   "Organizer of Event with Retail Vendors (1-5 Day Show)",
+   8
+  ],
+  [
+   "Debt Collecting - Administrative Commercial Office",
+   8
+  ],
+  [
+   "Provide 4 or More Parking Spaces For a Fee - to Residents, Tenants, Users, Emplo",
+   8
+  ],
+  [
+   "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Pub",
    7
   ],
   [
@@ -290,23 +286,27 @@
    7
   ],
   [
-   "Peddler- Retail Sales of General Merchandise, Whole Uncut Fruits/Vegetables, Flo",
+   "6-30 Day Retail Pop Up Vendor (Sale of General Merchandise)",
    7
   ],
   [
-   "Own, Service, or Maintain Video Gaming Terminals for Placement in Licensed Estab",
-   7
-  ],
-  [
-   "Not-For-Profit Selling Raffles for Prizes of $50 or More",
-   7
-  ],
-  [
-   "Professional Consulting (Home Based Business)",
+   "Retail Sales of Fresh Fruits and Vegetables (Leafy and Non Leafy Vegetables) | R",
    6
   ],
   [
-   "Private Scavenger Vehicle",
+   "Provide Tax Preparation Services",
+   6
+  ],
+  [
+   "Nail Services",
+   6
+  ],
+  [
+   "Own, Service, or Maintain Video Gaming Terminals for Placement in Licensed Estab",
+   6
+  ],
+  [
+   "Not-For-Profit Selling Raffles for Prizes of $50 or More",
    6
   ],
   [
@@ -314,15 +314,15 @@
    6
   ],
   [
-   "Sale of Food Prepared Onsite With Dining Area | Preparation and Sale of Coffee a",
+   "Private Scavenger Vehicle",
    6
   ],
   [
-   "61-90 Day Retail Pop Up Vendor (Sale of General Merchandise)",
+   "Professional Consulting (Home Based Business)",
    6
   ],
   [
-   "Automatic Food Vending Machine Business",
+   "Operation of a Dry Cleaning - Drop Off Location",
    5
   ],
   [
@@ -330,7 +330,7 @@
    5
   ],
   [
-   "Nail Services",
+   "Special Event Beer, Wine & Spirits",
    5
   ],
   [
@@ -338,39 +338,7 @@
    5
   ],
   [
-   "Indoor Special Event",
-   5
-  ],
-  [
-   "Hotel - 7 or More Sleeping Rooms",
-   4
-  ],
-  [
-   "Retail Sales of General Merchandise and Non-Perishable Food | Sale of Food Prepa",
-   4
-  ],
-  [
-   "Shared Housing Operator - Host of More Than One Shared Housing Unit",
-   4
-  ],
-  [
-   "Peddler (Over 65 Years of Age) - Retail Sales of General Merchandise, Whole Uncu",
-   4
-  ],
-  [
-   "Organizer of Event with Retail Vendors (One or More Shows within 6-30 Days)",
-   4
-  ],
-  [
-   "Preparation and Sale of Food (ONLY) from a Mobile Food Truck (Mobile Food Prepar",
-   4
-  ],
-  [
-   "Charges a Fee for Entertainment or Amusements or Recreational Activities",
-   4
-  ],
-  [
-   "Web / Software Development",
+   "Sale of Food Prepared Onsite With Dining Area | Preparation and Sale of Coffee a",
    4
   ],
   [
@@ -378,52 +346,88 @@
    4
   ],
   [
-   "Residential / Commercial Cleaning Services",
+   "Motor Vehicle Repair -  Engine and Transmission Work",
    4
   ],
   [
-   "Combination - Street Performer and Retail Sales of General Merchandise, Whole Un",
-   3
+   "5 Day Single Event  - Special Event Food",
+   4
   ],
   [
-   "Retail Sales of Fresh Fruits and Vegetables (Leafy and Non Leafy Vegetables) | R",
-   3
+   "Charges a Fee for Entertainment or Amusements or Recreational Activities",
+   4
   ],
   [
-   "Special Event Beer, Wine & Spirits",
-   3
+   "Operation of a Fuel Filling Station",
+   4
   ],
   [
-   "Motor Vehicle Repair -  Engine and Transmission Work",
-   3
+   "Retail Sales of General Merchandise and Non-Perishable Food | Sale of Food Prepa",
+   4
+  ],
+  [
+   "Organizer of Event with Retail Vendors (One or More Shows within 6-30 Days)",
+   4
+  ],
+  [
+   "Hotel - 7 or More Sleeping Rooms",
+   4
   ],
   [
    "Guide Clients in Yoga Instruction",
+   4
+  ],
+  [
+   "Special Event Beer & Wine",
+   4
+  ],
+  [
+   "Private Booting Registration",
+   4
+  ],
+  [
+   "61-90 Day Retail Pop Up Vendor (Sale of General Merchandise)",
+   4
+  ],
+  [
+   "Tattoo / Permanent Body Art and Make-Up / Micro Blading",
    3
   ],
   [
-   "Preparation of Food and Dining on Premises With Seating | Sale of Food Prepared ",
+   "Provide Home Health Care Services",
    3
   ],
   [
-   "Preparation of Food, Coffee or Drinks | Retail Sales of General Merchandise and ",
+   "Web / Software Development",
    3
   ],
   [
-   "Preparation of Food and Dining on Premises With Seating | Retail Sales of Genera",
+   "Catering of Liquor To Events",
    3
   ],
   [
-   "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Pub",
+   "Professional Consulting (Home Based Business) | Online Sales (Home Based Busines",
    3
   ],
   [
-   "Operation of a Dry Cleaning - Drop Off Location",
+   "Placement of Non-Gambling Automatic Amusement Devices",
+   3
+  ],
+  [
+   "Heating, Ventilation and Air Conditioning Services - Residential",
+   3
+  ],
+  [
+   "Tavern - Consumption of Liquor on Premises",
+   3
+  ],
+  [
+   "Valet Parking Operator",
    3
   ]
  ],
  "byStatus": {
-  "AAI": 826,
+  "AAI": 725,
   "AAC": 1
  }
 }

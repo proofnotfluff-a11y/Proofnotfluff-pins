@@ -2,53 +2,58 @@
  "source": {
   "name": "City of Chicago Data Portal, Business Licenses",
   "url": "https://data.cityofchicago.org/Community-Economic-Development/Business-Licenses/r5kz-chrr",
-  "rowsUpdatedAt": "2026-11-28T11:17:27+00:00",
-  "fetchedAt": "2026-11-30T18:21:59-06:00",
+  "rowsUpdatedAt": "2026-12-12T11:10:32+00:00",
+  "fetchedAt": "2026-12-15T02:56:33-06:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "modified": "Filtered by ProofNotFluff: new business licenses (application type Issue) issued in the last 30 days at a Chicago business site, one row per business and address. Left out: renewals, cancelled or revoked licenses, licenses for one person's own work, for work away from a fixed business site, or for an event or season (peddlers, special events, pop-ups, tow trucks, home-sharing, shared kitchen users, private booting), home and mail-drop addresses, and any business whose name could be a person's full name. Business-level fields only."
  },
  "window": {
-  "from": "2026-11-23",
-  "to": "2026-11-30",
-  "listFrom": "2026-10-31"
+  "from": "2026-12-08",
+  "to": "2026-12-15",
+  "listFrom": "2026-11-15"
  },
  "counts": {
-  "fetched": 672,
-  "kept30": 203,
-  "keptWeek": 46,
+  "fetched": 593,
+  "kept30": 207,
+  "keptWeek": 50,
   "segmentsWeek": {
-   "food": 19,
-   "beauty": 11,
-   "auto": 4,
-   "care": 2,
-   "venue": 0,
-   "retail": 10
+   "food": 13,
+   "beauty": 10,
+   "auto": 1,
+   "care": 1,
+   "venue": 1,
+   "retail": 24
   },
   "segments30": {
-   "food": 82,
-   "beauty": 28,
-   "auto": 6,
-   "care": 2,
-   "venue": 2,
-   "retail": 83
+   "food": 81,
+   "beauty": 34,
+   "auto": 9,
+   "care": 4,
+   "venue": 4,
+   "retail": 75
   },
   "excluded": {
-   "issued outside the window": 144,
-   "license for one person's own work, work away from a fixed site, or an event or season": 184,
-   "name could be a person's": 71,
-   "second license at the same site (listed once)": 17,
-   "home or apartment address": 34,
+   "issued outside the window": 122,
+   "second license at the same site (listed once)": 20,
+   "name could be a person's": 56,
+   "license for one person's own work, work away from a fixed site, or an event or season": 135,
+   "site outside Chicago": 19,
+   "home or apartment address": 30,
    "not a new license (renewal or change)": 2,
-   "site outside Chicago": 16,
-   "license not active (cancelled or revoked)": 1
+   "license not active (cancelled or revoked)": 1,
+   "virtual office or mailbox address": 1
   },
   "areasWeek": [
    [
-    "Near North Side",
-    5
+    "Near West Side",
+    6
    ],
    [
-    "West Ridge",
+    "Loop",
+    4
+   ],
+   [
+    "Lake View",
     3
    ],
    [
@@ -56,31 +61,27 @@
     3
    ],
    [
-    "Near West Side",
+    "Near North Side",
     3
    ],
    [
     "Belmont Cragin",
-    3
-   ],
-   [
-    "Irving Park",
     2
    ],
    [
-    "Lake View",
+    "West Ridge",
     2
    ],
    [
-    "Morgan Park",
+    "Mount Greenwood",
     2
    ],
    [
-    "Austin",
+    "Humboldt Park",
     2
    ],
    [
-    "Brighton Park",
+    "Avondale",
     2
    ]
   ],
@@ -90,13 +91,13 @@
    "foodInspections": true
   },
   "history30": {
-   "added": 32,
-   "first": 113,
-   "site": 31,
-   "relicensed": 27
+   "relicensed": 28,
+   "first": 127,
+   "site": 28,
+   "added": 24
   },
-  "foodInsp30": 77,
-  "freeLeftFailedWeek": 9
+  "foodInsp30": 73,
+  "freeLeftFailedWeek": 8
  },
  "segmentNames": {
   "food": "Restaurants, cafes, bars and food shops",
@@ -109,710 +110,689 @@
  "segments": {
   "food": [
    {
-    "business": "Pazza Pizza",
-    "address": "2037 W Roscoe St 1",
-    "communityArea": "North Center",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Sale of Food Prepared Onsite With Dining Area | Preparation and Sale of Coffee and/or Drinks",
-    "issued": "2026-11-25",
-    "history": "first"
-   },
-   {
-    "business": "McLovin Mini Mart",
-    "address": "4805 W Madison St",
-    "communityArea": "Austin",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-    "issued": "2026-11-25",
-    "history": "first"
-   },
-   {
-    "business": "Sky Mart & Tobacco",
-    "address": "4605 S Ashland Ave",
-    "communityArea": "New City",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Miami Kitchen Cafe",
-    "address": "4612 W Fullerton Ave 1st Floor",
-    "communityArea": "Belmont Cragin",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Preparation of Food and Dining on Premises With Seating | Sale of Food Prepared Onsite With Dining Area",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Bloom Cafe",
-    "address": "3757 W Lawrence Ave 1",
-    "communityArea": "Albany Park",
+    "business": "The Art of Pizza Inc",
+    "address": "3033 -3039 N Ashland Ave 1st",
+    "communityArea": "Lake View",
     "licenseType": "Retail Food Establishment",
     "activity": "Preparation of Food and Dining on Premises With Seating",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Taco & Burrito Palace",
-    "address": "3265 N Milwaukee Ave",
-    "communityArea": "Avondale",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Sale of Food Prepared Onsite With Dining Area",
-    "issued": "2026-11-23",
-    "history": "first"
-   },
-   {
-    "business": "Six Brothers Food Mart",
-    "address": "9001-9003 S Ashland Ave 1st",
-    "communityArea": "Washington Heights",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Preparation of Food, Coffee or Drinks | Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-    "issued": "2026-11-23",
-    "history": "first"
-   },
-   {
-    "business": "Ep Fresh Market",
-    "address": "6783-6785 N Northwest Hwy 1",
-    "communityArea": "Edison Park",
-    "licenseType": "Package Goods",
-    "activity": "Retail Sales of Packaged Liquor | Retail Sales of Packaged Liquor on Sundays from 8AM - 11AM",
-    "issued": "2026-11-23",
-    "history": "added"
-   },
-   {
-    "business": "Djinn Coffee Company",
-    "address": "4613 N Lincoln Ave Floor 1 Suite B",
-    "communityArea": "Lincoln Square",
-    "licenseType": "Retail Food Establishment",
-    "activity": "Sale of Food Prepared Onsite With Dining Area | Retail Sales of General Merchandise | Preparation and Sale of Coffee and/or Drinks",
-    "issued": "2026-11-23",
+    "issued": "2026-12-10",
     "history": "site"
    },
    {
-    "business": "Daddy Food",
-    "address": "4755 W North Ave",
-    "communityArea": "Austin",
+    "business": "ATK Andys Thai Kitchen",
+    "address": "950 W Diversey Pkwy",
+    "communityArea": "Lake View",
     "licenseType": "Retail Food Establishment",
-    "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-    "issued": "2026-11-23",
+    "activity": "Preparation of Food and Dining on Premises With Seating",
+    "issued": "2026-12-10",
+    "history": "first"
+   },
+   {
+    "business": "Zoomies",
+    "address": "3459 N Elston Ave",
+    "communityArea": "Avondale",
+    "licenseType": "Retail Food Establishment",
+    "activity": "Retail Sales of General Merchandise | Preparation and Sale of Coffee and/or Drinks",
+    "issued": "2026-12-09",
+    "history": "first"
+   },
+   {
+    "business": "Varold's",
+    "address": "7167 S Exchange Ave 1st",
+    "communityArea": "South Shore",
+    "licenseType": "Retail Food Establishment",
+    "activity": "Sale of Food Prepared Onsite Without Dining Area",
+    "issued": "2026-12-09",
+    "history": "first"
+   },
+   {
+    "business": "Ollie's Market",
+    "address": "1064-1070 W Berwyn Ave",
+    "communityArea": "Edgewater",
+    "licenseType": "Retail Food Establishment",
+    "activity": "Retail Sales of Fresh Fruits and Vegetables (Leafy and Non Leafy Vegetables) | Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods | Retail Sales of General Merchandise",
+    "issued": "2026-12-09",
     "history": "first"
    }
   ],
   "beauty": [
    {
-    "business": "Gem Spa",
-    "address": "4085 N Broadway Storefront",
-    "communityArea": "Uptown",
-    "licenseType": "Regulated Business License",
-    "activity": "Provide Full Body Massage Services",
-    "issued": "2026-11-27",
-    "history": "site"
-   },
-   {
-    "business": "Ascnd Barber Studio Inc",
-    "address": "4758 N Laramie Ave 1st 5219",
-    "communityArea": "Portage Park",
-    "licenseType": "Limited Business License",
-    "activity": "Hair Services",
-    "issued": "2026-11-27",
-    "history": "first"
-   },
-   {
-    "business": "Studio 306",
-    "address": "2355 W 111th St",
-    "communityArea": "Morgan Park",
-    "licenseType": "Regulated Business License",
-    "activity": "Guide Clients in Yoga Instruction",
-    "issued": "2026-11-25",
-    "history": "first"
-   },
-   {
-    "business": "Magpie Ink Studio",
-    "address": "1721 W North Ave",
-    "communityArea": "West Town",
+    "business": "Oscarink Chicago",
+    "address": "3925 N Pulaski Rd",
+    "communityArea": "Irving Park",
     "licenseType": "Regulated Business License",
     "activity": "Tattoo / Permanent Body Art and Make-Up / Micro Blading",
-    "issued": "2026-11-25",
+    "issued": "2026-12-11",
+    "history": "first"
+   },
+   {
+    "business": "Envy Me Salon",
+    "address": "3447 W Madison St 1st",
+    "communityArea": "East Garfield Park",
+    "licenseType": "Limited Business License",
+    "activity": "Hair Services",
+    "issued": "2026-12-11",
+    "history": "relicensed"
+   },
+   {
+    "business": "Black Dragon Tattoo",
+    "address": "821 S Western Ave 1",
+    "communityArea": "Near West Side",
+    "licenseType": "Regulated Business License",
+    "activity": "Tattoo / Permanent Body Art and Make-Up / Micro Blading",
+    "issued": "2026-12-10",
+    "history": "first"
+   },
+   {
+    "business": "Arsova Salon",
+    "address": "375 W Erie St 1 101c",
+    "communityArea": "Near North Side",
+    "licenseType": "Limited Business License",
+    "activity": "Hair Services | Retail Sales of General Merchandise",
+    "issued": "2026-12-10",
     "history": "site"
    },
    {
-    "business": "Lotus Lash & Facial",
-    "address": "2301 N Clark St 1st 6",
-    "communityArea": "Lincoln Park",
+    "business": "Allure Beauty Spa",
+    "address": "2341 W Roosevelt Rd",
+    "communityArea": "Near West Side",
     "licenseType": "Limited Business License",
-    "activity": "Skincare Services | Retail Sales of General Merchandise",
-    "issued": "2026-11-24",
-    "history": "first"
+    "activity": "Hair Services | Nail Services | Sales / Rental / Lease of Motorized Vehicles - Outdoor Sales",
+    "issued": "2026-12-10",
+    "history": "relicensed"
    },
    {
-    "business": "Iostudio",
-    "address": "460 W Chicago Ave 1 123",
+    "business": "LC Spa & Boutique, LLC",
+    "address": "8 E Chestnut St 3",
     "communityArea": "Near North Side",
     "licenseType": "Limited Business License",
-    "activity": "Hair Services",
-    "issued": "2026-11-24",
+    "activity": "Skincare Services",
+    "issued": "2026-12-09",
     "history": "first"
    },
    {
-    "business": "Good Moves Yoga",
-    "address": "921 S Loomis St 1",
+    "business": "Jewel Nail Spa",
+    "address": "838 W Adams St Ste 1",
     "communityArea": "Near West Side",
-    "licenseType": "Regulated Business License",
-    "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Guide Clients in Yoga Instruction",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Nail Lounge",
-    "address": "5700 N Clark St 1",
-    "communityArea": "Edgewater",
     "licenseType": "Limited Business License",
     "activity": "Nail Services",
-    "issued": "2026-11-23",
-    "history": "first"
+    "issued": "2026-12-09",
+    "history": "relicensed"
    },
    {
-    "business": "Huron Wellness and Bodywork",
-    "address": "415 W Huron St 4th 4d",
-    "communityArea": "Near North Side",
-    "licenseType": "Regulated Business License",
-    "activity": "Provide Full Body Massage Services | Skincare Services",
-    "issued": "2026-11-23",
-    "history": "first"
-   },
-   {
-    "business": "Dapper Den Barber Shop",
-    "address": "830 N Milwaukee Ave",
+    "business": "Ally Smith Hair",
+    "address": "1640 W Division St 2 201",
     "communityArea": "West Town",
     "licenseType": "Limited Business License",
     "activity": "Hair Services",
-    "issued": "2026-11-23",
+    "issued": "2026-12-09",
+    "history": "first"
+   },
+   {
+    "business": "Simplefit",
+    "address": "1817 W Lawrence Ave",
+    "communityArea": "Lincoln Square",
+    "licenseType": "Regulated Business License",
+    "activity": "Fitness Training On and Off Premises | Operation of a Health Club",
+    "issued": "2026-12-08",
+    "history": "first"
+   },
+   {
+    "business": "Chroma Beauty Studio, LLC",
+    "address": "4739 W Fullerton Ave 1st",
+    "communityArea": "Belmont Cragin",
+    "licenseType": "Limited Business License",
+    "activity": "Hair Services | Nail Services",
+    "issued": "2026-12-08",
     "history": "first"
    }
   ],
   "auto": [
    {
-    "business": "De La Torre Muffler and Brake",
-    "address": "2621-2625 W 47th St",
-    "communityArea": "Brighton Park",
-    "licenseType": "Motor Vehicle Services License",
-    "activity": "Motor Vehicle Repair - Engine and Transmission Work",
-    "issued": "2026-11-25",
-    "history": "first"
-   },
-   {
-    "business": "Amoco Fuel and Food",
-    "address": "7201 N Clark St",
-    "communityArea": "Rogers Park",
-    "licenseType": "Motor Vehicle Services License",
-    "activity": "Storage or Use of Hazardous Materials On Site (MVR)",
-    "issued": "2026-11-25",
-    "history": "first"
-   },
-   {
-    "business": "Ground Shaker Audio & Installation LLC",
-    "address": "4929 W Grand Ave 1",
-    "communityArea": "Belmont Cragin",
-    "licenseType": "Motor Vehicle Services License",
-    "activity": "Sale of Vehicle Parts and Accessories | Installation of Car Alarms | Installation of Car Radio/Audio Systems",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Selam Auto Repair Inc.",
-    "address": "5712-5714 N Western Ave 1st",
-    "communityArea": "West Ridge",
-    "licenseType": "Motor Vehicle Services License",
-    "activity": "Motor Vehicle Repair - Engine and Transmission Work",
-    "issued": "2026-11-23",
-    "history": "first"
+    "business": "Torrence Auto Wreckers and Used Parts",
+    "address": "9601 S Torrence Ave",
+    "communityArea": "South Deering",
+    "licenseType": "Limited Business License",
+    "activity": "Sale of Vehicle Parts and Accessories",
+    "issued": "2026-12-08",
+    "history": "relicensed"
    }
   ],
   "care": [
    {
-    "business": "The Learning Circle",
-    "address": "4250 W 63rd St",
-    "communityArea": "West Lawn",
+    "business": "University Kids Early Learning Center, Inc.",
+    "address": "6504 S Cottage Grove Ave 1st",
+    "communityArea": "Woodlawn",
     "licenseType": "Children's Services Facility License",
     "activity": "Supervision of, and Care for, Children 0-6 Years of Age, During the Day between 6am-9pm With Before and After School Programs",
-    "issued": "2026-11-25",
-    "history": "relicensed"
-   },
+    "issued": "2026-12-10",
+    "history": "site"
+   }
+  ],
+  "venue": [
    {
-    "business": "Tuff Ai Learning Academy Foundation",
-    "address": "1431 W 111th St 1st",
-    "communityArea": "Morgan Park",
-    "licenseType": "Children's Services Facility License",
-    "activity": "After School Program / Tutoring Children Under 18 Years of Age",
-    "issued": "2026-11-23",
+    "business": "Clawsthatcatch Games LLC",
+    "address": "1100 W Cermak Rd 1 B9",
+    "communityArea": "Lower West Side",
+    "licenseType": "Regulated Business License",
+    "activity": "Placement of Non-Gambling Automatic Amusement Devices",
+    "issued": "2026-12-08",
     "history": "first"
    }
   ],
-  "venue": [],
   "retail": [
    {
-    "business": "Harebrained Design",
-    "address": "3422 N Lincoln Ave 1 Store",
-    "communityArea": "Lake View",
+    "business": "R & V Superior Tax Service",
+    "address": "3826 W 79th St 1st",
+    "communityArea": "Ashburn",
     "licenseType": "Limited Business License",
-    "activity": "Retail Sales of General Merchandise",
-    "issued": "2026-11-27",
-    "history": "first"
+    "activity": "Provide Tax Preparation Services",
+    "issued": "2026-12-11",
+    "history": "relicensed"
    },
    {
-    "business": "Turner & Townsend, Inc",
-    "address": "300 N La Salle Dr 700",
-    "communityArea": "Near North Side",
+    "business": "Inteliquent",
+    "address": "1 N Wacker Dr 25 2500",
+    "communityArea": "Loop",
     "licenseType": "Limited Business License",
     "activity": "Operation of an Administrative Commercial Office",
-    "issued": "2026-11-25",
-    "history": "first"
-   },
-   {
-    "business": "Root Inn Lucky Mart",
-    "address": "234 W Root St 1",
-    "communityArea": "Fuller Park",
-    "licenseType": "Tobacco",
-    "activity": "Retail Sales of Flavored Tobacco Products | Retail Sales of Tobacco Products and Accessories (Less Than 80% Gross Revenue of Business) | Retail Sales of Electronic Cigarettes and Liquid Nicotine Products and Accessories (Under 20% of Gross Revenue of Business)",
-    "issued": "2026-11-25",
-    "history": "added"
-   },
-   {
-    "business": "The Barn Hockey Bar",
-    "address": "1659 W Ogden Ave 1st Floor",
-    "communityArea": "Near West Side",
-    "licenseType": "Video Gaming Location",
-    "activity": "Provide Video Gaming Terminals for Customer Use",
-    "issued": "2026-11-24",
-    "history": "added"
-   },
-   {
-    "business": "Sbarro",
-    "address": "5554 W Fullerton Ave",
-    "communityArea": "Belmont Cragin",
-    "licenseType": "Video Gaming Location",
-    "activity": "Provide Video Gaming Terminals for Customer Use",
-    "issued": "2026-11-24",
-    "history": "added"
-   },
-   {
-    "business": "Pawspital",
-    "address": "1538 N Clybourn Ave A121",
-    "communityArea": "Near North Side",
-    "licenseType": "Animal Care License",
-    "activity": "Operate a Veterinary Hospital",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Michael's Sports Lounge",
-    "address": "4501 S Archer Ave 1",
-    "communityArea": "Brighton Park",
-    "licenseType": "Video Gaming Location",
-    "activity": "Provide Video Gaming Terminals for Customer Use",
-    "issued": "2026-11-24",
-    "history": "added"
-   },
-   {
-    "business": "Indie City Games",
-    "address": "4551 N Kedzie Ave 1st",
-    "communityArea": "Albany Park",
-    "licenseType": "Limited Business License",
-    "activity": "Retail Sales of General Merchandise | Retail Sales of Clothing / Accessories / Shoes",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Chakra Studios",
-    "address": "1556 N La Salle Dr",
-    "communityArea": "Near North Side",
-    "licenseType": "Limited Business License",
-    "activity": "Miscellaneous Personal Services",
-    "issued": "2026-11-24",
-    "history": "first"
-   },
-   {
-    "business": "Paris312 Distribution Inc",
-    "address": "2048 W Hubbard St 1 North",
-    "communityArea": "West Town",
-    "licenseType": "Limited Business License",
-    "activity": "Engage in Wholesale Sales",
-    "issued": "2026-11-23",
+    "issued": "2026-12-11",
     "history": "relicensed"
+   },
+   {
+    "business": "Helix Hearing + Tinnitus",
+    "address": "2828 N Clark St 319",
+    "communityArea": "Lake View",
+    "licenseType": "Limited Business License",
+    "activity": "Retail Sales of General Merchandise and Non-Perishable Food",
+    "issued": "2026-12-11",
+    "history": "first"
+   },
+   {
+    "business": "Care Assist Inc.",
+    "address": "6444 N Central Ave 1 1c,1e",
+    "communityArea": "Forest Glen",
+    "licenseType": "Limited Business License",
+    "activity": "Provide Home Health Care Services",
+    "issued": "2026-12-11",
+    "history": "first"
+   },
+   {
+    "business": "Zar Diamond Jewelers",
+    "address": "2646 W Devon Ave 1",
+    "communityArea": "West Ridge",
+    "licenseType": "Limited Business License",
+    "activity": "Retail Sales of Jewelry and Jewelry Repair",
+    "issued": "2026-12-10",
+    "history": "first"
+   },
+   {
+    "business": "Orgullo Latino Income Tax Corp",
+    "address": "2703 W 47th St C",
+    "communityArea": "Brighton Park",
+    "licenseType": "Limited Business License",
+    "activity": "Provide Tax Preparation Services",
+    "issued": "2026-12-10",
+    "history": "first"
+   },
+   {
+    "business": "Laz Parking",
+    "address": "601 S Paulina St",
+    "communityArea": "Near West Side",
+    "licenseType": "Commercial Garage",
+    "activity": "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Public",
+    "issued": "2026-12-10",
+    "history": "site"
+   },
+   {
+    "business": "La Fiesta Restaurant",
+    "address": "3323 W 111th St 1st A",
+    "communityArea": "Mount Greenwood",
+    "licenseType": "Video Gaming Location",
+    "activity": "Provide Video Gaming Terminals for Customer Use",
+    "issued": "2026-12-10",
+    "history": "added"
+   },
+   {
+    "business": "Intuit Inc.",
+    "address": "1 S Dearborn St",
+    "communityArea": "Loop",
+    "licenseType": "Limited Business License",
+    "activity": "Provide Tax Preparation Services",
+    "issued": "2026-12-10",
+    "history": "first"
+   },
+   {
+    "business": "In Sight Sign Company",
+    "address": "3910 W Grand Ave",
+    "communityArea": "Humboldt Park",
+    "licenseType": "Manufacturing Establishments",
+    "activity": "Enagage in Printing Services and Related Production Activities",
+    "issued": "2026-12-10",
+    "history": "added"
    }
   ]
  },
  "week": [
   {
-   "business": "Harebrained Design",
-   "address": "3422 N Lincoln Ave 1 Store",
-   "communityArea": "Lake View",
+   "business": "R & V Superior Tax Service",
+   "address": "3826 W 79th St 1st",
+   "communityArea": "Ashburn",
    "licenseType": "Limited Business License",
-   "activity": "Retail Sales of General Merchandise",
-   "issued": "2026-11-27",
-   "history": "first",
-   "segment": "retail"
-  },
-  {
-   "business": "Gem Spa",
-   "address": "4085 N Broadway Storefront",
-   "communityArea": "Uptown",
-   "licenseType": "Regulated Business License",
-   "activity": "Provide Full Body Massage Services",
-   "issued": "2026-11-27",
-   "history": "site",
-   "segment": "beauty"
-  },
-  {
-   "business": "Ascnd Barber Studio Inc",
-   "address": "4758 N Laramie Ave 1st 5219",
-   "communityArea": "Portage Park",
-   "licenseType": "Limited Business License",
-   "activity": "Hair Services",
-   "issued": "2026-11-27",
-   "history": "first",
-   "segment": "beauty"
-  },
-  {
-   "business": "Turner & Townsend, Inc",
-   "address": "300 N La Salle Dr 700",
-   "communityArea": "Near North Side",
-   "licenseType": "Limited Business License",
-   "activity": "Operation of an Administrative Commercial Office",
-   "issued": "2026-11-25",
-   "history": "first",
-   "segment": "retail"
-  },
-  {
-   "business": "The Learning Circle",
-   "address": "4250 W 63rd St",
-   "communityArea": "West Lawn",
-   "licenseType": "Children's Services Facility License",
-   "activity": "Supervision of, and Care for, Children 0-6 Years of Age, During the Day between 6am-9pm With Before and After School Programs",
-   "issued": "2026-11-25",
+   "activity": "Provide Tax Preparation Services",
+   "issued": "2026-12-11",
    "history": "relicensed",
-   "segment": "care"
-  },
-  {
-   "business": "Studio 306",
-   "address": "2355 W 111th St",
-   "communityArea": "Morgan Park",
-   "licenseType": "Regulated Business License",
-   "activity": "Guide Clients in Yoga Instruction",
-   "issued": "2026-11-25",
-   "history": "first",
-   "segment": "beauty"
-  },
-  {
-   "business": "Root Inn Lucky Mart",
-   "address": "234 W Root St 1",
-   "communityArea": "Fuller Park",
-   "licenseType": "Tobacco",
-   "activity": "Retail Sales of Flavored Tobacco Products | Retail Sales of Tobacco Products and Accessories (Less Than 80% Gross Revenue of Business) | Retail Sales of Electronic Cigarettes and Liquid Nicotine Products and Accessories (Under 20% of Gross Revenue of Business)",
-   "issued": "2026-11-25",
-   "history": "added",
    "segment": "retail"
   },
   {
-   "business": "Pazza Pizza",
-   "address": "2037 W Roscoe St 1",
-   "communityArea": "North Center",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Sale of Food Prepared Onsite With Dining Area | Preparation and Sale of Coffee and/or Drinks",
-   "issued": "2026-11-25",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "McLovin Mini Mart",
-   "address": "4805 W Madison St",
-   "communityArea": "Austin",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-   "issued": "2026-11-25",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "Magpie Ink Studio",
-   "address": "1721 W North Ave",
-   "communityArea": "West Town",
+   "business": "Oscarink Chicago",
+   "address": "3925 N Pulaski Rd",
+   "communityArea": "Irving Park",
    "licenseType": "Regulated Business License",
    "activity": "Tattoo / Permanent Body Art and Make-Up / Micro Blading",
-   "issued": "2026-11-25",
-   "history": "site",
+   "issued": "2026-12-11",
+   "history": "first",
    "segment": "beauty"
   },
   {
-   "business": "De La Torre Muffler and Brake",
-   "address": "2621-2625 W 47th St",
-   "communityArea": "Brighton Park",
-   "licenseType": "Motor Vehicle Services License",
-   "activity": "Motor Vehicle Repair - Engine and Transmission Work",
-   "issued": "2026-11-25",
-   "history": "first",
-   "segment": "auto"
-  },
-  {
-   "business": "Amoco Fuel and Food",
-   "address": "7201 N Clark St",
-   "communityArea": "Rogers Park",
-   "licenseType": "Motor Vehicle Services License",
-   "activity": "Storage or Use of Hazardous Materials On Site (MVR)",
-   "issued": "2026-11-25",
-   "history": "first",
-   "segment": "auto"
-  },
-  {
-   "business": "The Barn Hockey Bar",
-   "address": "1659 W Ogden Ave 1st Floor",
-   "communityArea": "Near West Side",
-   "licenseType": "Video Gaming Location",
-   "activity": "Provide Video Gaming Terminals for Customer Use",
-   "issued": "2026-11-24",
-   "history": "added",
-   "segment": "retail"
-  },
-  {
-   "business": "Sky Mart & Tobacco",
-   "address": "4605 S Ashland Ave",
-   "communityArea": "New City",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "Sbarro",
-   "address": "5554 W Fullerton Ave",
-   "communityArea": "Belmont Cragin",
-   "licenseType": "Video Gaming Location",
-   "activity": "Provide Video Gaming Terminals for Customer Use",
-   "issued": "2026-11-24",
-   "history": "added",
-   "segment": "retail"
-  },
-  {
-   "business": "Pawspital",
-   "address": "1538 N Clybourn Ave A121",
-   "communityArea": "Near North Side",
-   "licenseType": "Animal Care License",
-   "activity": "Operate a Veterinary Hospital",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "retail"
-  },
-  {
-   "business": "Michael's Sports Lounge",
-   "address": "4501 S Archer Ave 1",
-   "communityArea": "Brighton Park",
-   "licenseType": "Video Gaming Location",
-   "activity": "Provide Video Gaming Terminals for Customer Use",
-   "issued": "2026-11-24",
-   "history": "added",
-   "segment": "retail"
-  },
-  {
-   "business": "Miami Kitchen Cafe",
-   "address": "4612 W Fullerton Ave 1st Floor",
-   "communityArea": "Belmont Cragin",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Preparation of Food and Dining on Premises With Seating | Sale of Food Prepared Onsite With Dining Area",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "Lotus Lash & Facial",
-   "address": "2301 N Clark St 1st 6",
-   "communityArea": "Lincoln Park",
+   "business": "Inteliquent",
+   "address": "1 N Wacker Dr 25 2500",
+   "communityArea": "Loop",
    "licenseType": "Limited Business License",
-   "activity": "Skincare Services | Retail Sales of General Merchandise",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "beauty"
+   "activity": "Operation of an Administrative Commercial Office",
+   "issued": "2026-12-11",
+   "history": "relicensed",
+   "segment": "retail"
   },
   {
-   "business": "Iostudio",
-   "address": "460 W Chicago Ave 1 123",
-   "communityArea": "Near North Side",
+   "business": "Helix Hearing + Tinnitus",
+   "address": "2828 N Clark St 319",
+   "communityArea": "Lake View",
+   "licenseType": "Limited Business License",
+   "activity": "Retail Sales of General Merchandise and Non-Perishable Food",
+   "issued": "2026-12-11",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Envy Me Salon",
+   "address": "3447 W Madison St 1st",
+   "communityArea": "East Garfield Park",
    "licenseType": "Limited Business License",
    "activity": "Hair Services",
-   "issued": "2026-11-24",
-   "history": "first",
+   "issued": "2026-12-11",
+   "history": "relicensed",
    "segment": "beauty"
   },
   {
-   "business": "Indie City Games",
-   "address": "4551 N Kedzie Ave 1st",
-   "communityArea": "Albany Park",
+   "business": "Care Assist Inc.",
+   "address": "6444 N Central Ave 1 1c,1e",
+   "communityArea": "Forest Glen",
    "licenseType": "Limited Business License",
-   "activity": "Retail Sales of General Merchandise | Retail Sales of Clothing / Accessories / Shoes",
-   "issued": "2026-11-24",
+   "activity": "Provide Home Health Care Services",
+   "issued": "2026-12-11",
    "history": "first",
    "segment": "retail"
   },
   {
-   "business": "Ground Shaker Audio & Installation LLC",
-   "address": "4929 W Grand Ave 1",
-   "communityArea": "Belmont Cragin",
-   "licenseType": "Motor Vehicle Services License",
-   "activity": "Sale of Vehicle Parts and Accessories | Installation of Car Alarms | Installation of Car Radio/Audio Systems",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "auto"
-  },
-  {
-   "business": "Good Moves Yoga",
-   "address": "921 S Loomis St 1",
-   "communityArea": "Near West Side",
-   "licenseType": "Regulated Business License",
-   "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Guide Clients in Yoga Instruction",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "beauty"
-  },
-  {
-   "business": "Chakra Studios",
-   "address": "1556 N La Salle Dr",
-   "communityArea": "Near North Side",
+   "business": "Zar Diamond Jewelers",
+   "address": "2646 W Devon Ave 1",
+   "communityArea": "West Ridge",
    "licenseType": "Limited Business License",
-   "activity": "Miscellaneous Personal Services",
-   "issued": "2026-11-24",
+   "activity": "Retail Sales of Jewelry and Jewelry Repair",
+   "issued": "2026-12-10",
    "history": "first",
    "segment": "retail"
   },
   {
-   "business": "Bloom Cafe",
-   "address": "3757 W Lawrence Ave 1",
-   "communityArea": "Albany Park",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Preparation of Food and Dining on Premises With Seating",
-   "issued": "2026-11-24",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "Tuff Ai Learning Academy Foundation",
-   "address": "1431 W 111th St 1st",
-   "communityArea": "Morgan Park",
+   "business": "University Kids Early Learning Center, Inc.",
+   "address": "6504 S Cottage Grove Ave 1st",
+   "communityArea": "Woodlawn",
    "licenseType": "Children's Services Facility License",
-   "activity": "After School Program / Tutoring Children Under 18 Years of Age",
-   "issued": "2026-11-23",
-   "history": "first",
+   "activity": "Supervision of, and Care for, Children 0-6 Years of Age, During the Day between 6am-9pm With Before and After School Programs",
+   "issued": "2026-12-10",
+   "history": "site",
    "segment": "care"
   },
   {
-   "business": "Taco & Burrito Palace",
-   "address": "3265 N Milwaukee Ave",
-   "communityArea": "Avondale",
+   "business": "The Art of Pizza Inc",
+   "address": "3033 -3039 N Ashland Ave 1st",
+   "communityArea": "Lake View",
    "licenseType": "Retail Food Establishment",
-   "activity": "Sale of Food Prepared Onsite With Dining Area",
-   "issued": "2026-11-23",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "Six Brothers Food Mart",
-   "address": "9001-9003 S Ashland Ave 1st",
-   "communityArea": "Washington Heights",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Preparation of Food, Coffee or Drinks | Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-   "issued": "2026-11-23",
-   "history": "first",
-   "segment": "food"
-  },
-  {
-   "business": "Selam Auto Repair Inc.",
-   "address": "5712-5714 N Western Ave 1st",
-   "communityArea": "West Ridge",
-   "licenseType": "Motor Vehicle Services License",
-   "activity": "Motor Vehicle Repair - Engine and Transmission Work",
-   "issued": "2026-11-23",
-   "history": "first",
-   "segment": "auto"
-  },
-  {
-   "business": "Paris312 Distribution Inc",
-   "address": "2048 W Hubbard St 1 North",
-   "communityArea": "West Town",
-   "licenseType": "Limited Business License",
-   "activity": "Engage in Wholesale Sales",
-   "issued": "2026-11-23",
-   "history": "relicensed",
-   "segment": "retail"
-  },
-  {
-   "business": "Nail Lounge",
-   "address": "5700 N Clark St 1",
-   "communityArea": "Edgewater",
-   "licenseType": "Limited Business License",
-   "activity": "Nail Services",
-   "issued": "2026-11-23",
-   "history": "first",
-   "segment": "beauty"
-  },
-  {
-   "business": "Huron Wellness and Bodywork",
-   "address": "415 W Huron St 4th 4d",
-   "communityArea": "Near North Side",
-   "licenseType": "Regulated Business License",
-   "activity": "Provide Full Body Massage Services | Skincare Services",
-   "issued": "2026-11-23",
-   "history": "first",
-   "segment": "beauty"
-  },
-  {
-   "business": "Ep Fresh Market",
-   "address": "6783-6785 N Northwest Hwy 1",
-   "communityArea": "Edison Park",
-   "licenseType": "Package Goods",
-   "activity": "Retail Sales of Packaged Liquor | Retail Sales of Packaged Liquor on Sundays from 8AM - 11AM",
-   "issued": "2026-11-23",
-   "history": "added",
-   "segment": "food"
-  },
-  {
-   "business": "Djinn Coffee Company",
-   "address": "4613 N Lincoln Ave Floor 1 Suite B",
-   "communityArea": "Lincoln Square",
-   "licenseType": "Retail Food Establishment",
-   "activity": "Sale of Food Prepared Onsite With Dining Area | Retail Sales of General Merchandise | Preparation and Sale of Coffee and/or Drinks",
-   "issued": "2026-11-23",
+   "activity": "Preparation of Food and Dining on Premises With Seating",
+   "issued": "2026-12-10",
    "history": "site",
    "segment": "food"
   },
   {
-   "business": "Dapper Den Barber Shop",
-   "address": "830 N Milwaukee Ave",
+   "business": "Orgullo Latino Income Tax Corp",
+   "address": "2703 W 47th St C",
+   "communityArea": "Brighton Park",
+   "licenseType": "Limited Business License",
+   "activity": "Provide Tax Preparation Services",
+   "issued": "2026-12-10",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Laz Parking",
+   "address": "601 S Paulina St",
+   "communityArea": "Near West Side",
+   "licenseType": "Commercial Garage",
+   "activity": "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Public",
+   "issued": "2026-12-10",
+   "history": "site",
+   "segment": "retail"
+  },
+  {
+   "business": "La Fiesta Restaurant",
+   "address": "3323 W 111th St 1st A",
+   "communityArea": "Mount Greenwood",
+   "licenseType": "Video Gaming Location",
+   "activity": "Provide Video Gaming Terminals for Customer Use",
+   "issued": "2026-12-10",
+   "history": "added",
+   "segment": "retail"
+  },
+  {
+   "business": "Intuit Inc.",
+   "address": "1 S Dearborn St",
+   "communityArea": "Loop",
+   "licenseType": "Limited Business License",
+   "activity": "Provide Tax Preparation Services",
+   "issued": "2026-12-10",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "In Sight Sign Company",
+   "address": "3910 W Grand Ave",
+   "communityArea": "Humboldt Park",
+   "licenseType": "Manufacturing Establishments",
+   "activity": "Enagage in Printing Services and Related Production Activities",
+   "issued": "2026-12-10",
+   "history": "added",
+   "segment": "retail"
+  },
+  {
+   "business": "Illinois Bar & Grill Inc",
+   "address": "4135 W 47th St",
+   "communityArea": "Archer Heights",
+   "licenseType": "Video Gaming Location",
+   "activity": "Provide Video Gaming Terminals for Customer Use",
+   "issued": "2026-12-10",
+   "history": "added",
+   "segment": "retail"
+  },
+  {
+   "business": "Granado",
+   "address": "1644 N Damen Ave 1st Floor",
    "communityArea": "West Town",
    "licenseType": "Limited Business License",
-   "activity": "Hair Services",
-   "issued": "2026-11-23",
+   "activity": "Retail Sales of General Merchandise",
+   "issued": "2026-12-10",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Black Dragon Tattoo",
+   "address": "821 S Western Ave 1",
+   "communityArea": "Near West Side",
+   "licenseType": "Regulated Business License",
+   "activity": "Tattoo / Permanent Body Art and Make-Up / Micro Blading",
+   "issued": "2026-12-10",
    "history": "first",
    "segment": "beauty"
   },
   {
-   "business": "Daddy Food",
-   "address": "4755 W North Ave",
-   "communityArea": "Austin",
+   "business": "Arsova Salon",
+   "address": "375 W Erie St 1 101c",
+   "communityArea": "Near North Side",
+   "licenseType": "Limited Business License",
+   "activity": "Hair Services | Retail Sales of General Merchandise",
+   "issued": "2026-12-10",
+   "history": "site",
+   "segment": "beauty"
+  },
+  {
+   "business": "Allure Beauty Spa",
+   "address": "2341 W Roosevelt Rd",
+   "communityArea": "Near West Side",
+   "licenseType": "Limited Business License",
+   "activity": "Hair Services | Nail Services | Sales / Rental / Lease of Motorized Vehicles - Outdoor Sales",
+   "issued": "2026-12-10",
+   "history": "relicensed",
+   "segment": "beauty"
+  },
+  {
+   "business": "ATK Andys Thai Kitchen",
+   "address": "950 W Diversey Pkwy",
+   "communityArea": "Lake View",
    "licenseType": "Retail Food Establishment",
-   "activity": "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods",
-   "issued": "2026-11-23",
+   "activity": "Preparation of Food and Dining on Premises With Seating",
+   "issued": "2026-12-10",
    "history": "first",
    "segment": "food"
   },
   {
-   "business": "Chicago Fade Salon",
-   "address": "5118 N Lincoln Ave 1",
-   "communityArea": "Lincoln Square",
+   "business": "AAABNA (Austin African American Business Network Association)",
+   "address": "5820 W Chicago Ave",
+   "communityArea": "Austin",
    "licenseType": "Limited Business License",
-   "activity": "Hair Services",
-   "issued": "2026-11-23",
+   "activity": "Provide Business and Management Consulting",
+   "issued": "2026-12-10",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Zoomies",
+   "address": "3459 N Elston Ave",
+   "communityArea": "Avondale",
+   "licenseType": "Retail Food Establishment",
+   "activity": "Retail Sales of General Merchandise | Preparation and Sale of Coffee and/or Drinks",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "food"
+  },
+  {
+   "business": "Zoomies",
+   "address": "3449-3455 N Elston Ave First",
+   "communityArea": "Avondale",
+   "licenseType": "Animal Care License",
+   "activity": "Provide Animal Boarding Services | Provide Animal Grooming Services | Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of General Merchandise | Provide Animal Day Care Services | Retail Sales of Animal Treats and Animal Food",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Woofer Electronics Distributors",
+   "address": "4952-4954 N Elston Ave",
+   "communityArea": "Albany Park",
+   "licenseType": "Limited Business License",
+   "activity": "Engage in Wholesale Sales",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Varold's",
+   "address": "7167 S Exchange Ave 1st",
+   "communityArea": "South Shore",
+   "licenseType": "Retail Food Establishment",
+   "activity": "Sale of Food Prepared Onsite Without Dining Area",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "food"
+  },
+  {
+   "business": "Patco Management Services LLC",
+   "address": "530 W Chicago Ave 1-5",
+   "communityArea": "Near North Side",
+   "licenseType": "Commercial Garage",
+   "activity": "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Public",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Ollie's Market",
+   "address": "1064-1070 W Berwyn Ave",
+   "communityArea": "Edgewater",
+   "licenseType": "Retail Food Establishment",
+   "activity": "Retail Sales of Fresh Fruits and Vegetables (Leafy and Non Leafy Vegetables) | Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Perishable Foods | Retail Sales of General Merchandise",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "food"
+  },
+  {
+   "business": "LC Spa & Boutique, LLC",
+   "address": "8 E Chestnut St 3",
+   "communityArea": "Near North Side",
+   "licenseType": "Limited Business License",
+   "activity": "Skincare Services",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "beauty"
+  },
+  {
+   "business": "Jewel Nail Spa",
+   "address": "838 W Adams St Ste 1",
+   "communityArea": "Near West Side",
+   "licenseType": "Limited Business License",
+   "activity": "Nail Services",
+   "issued": "2026-12-09",
    "history": "relicensed",
    "segment": "beauty"
+  },
+  {
+   "business": "Endzone 365",
+   "address": "2044 W Devon Ave",
+   "communityArea": "West Ridge",
+   "licenseType": "Limited Business License",
+   "activity": "Retail Sales of General Merchandise and Non-Perishable Food",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Ally Smith Hair",
+   "address": "1640 W Division St 2 201",
+   "communityArea": "West Town",
+   "licenseType": "Limited Business License",
+   "activity": "Hair Services",
+   "issued": "2026-12-09",
+   "history": "first",
+   "segment": "beauty"
+  },
+  {
+   "business": "Torrence Auto Wreckers and Used Parts",
+   "address": "9601 S Torrence Ave",
+   "communityArea": "South Deering",
+   "licenseType": "Limited Business License",
+   "activity": "Sale of Vehicle Parts and Accessories",
+   "issued": "2026-12-08",
+   "history": "relicensed",
+   "segment": "auto"
+  },
+  {
+   "business": "Simplefit",
+   "address": "1817 W Lawrence Ave",
+   "communityArea": "Lincoln Square",
+   "licenseType": "Regulated Business License",
+   "activity": "Fitness Training On and Off Premises | Operation of a Health Club",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "beauty"
+  },
+  {
+   "business": "Minimart-Snack Shop",
+   "address": "209 W 23rd St Floor 1",
+   "communityArea": "Armour Square",
+   "licenseType": "Limited Business License",
+   "activity": "Retail Sales of General Merchandise and Non-Perishable Food",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Laz Parking",
+   "address": "1520 W Harrison St",
+   "communityArea": "Near West Side",
+   "licenseType": "Commercial Garage",
+   "activity": "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Public",
+   "issued": "2026-12-08",
+   "history": "site",
+   "segment": "retail"
+  },
+  {
+   "business": "K & S Lock Works",
+   "address": "7110 N Sheridan Rd Ground",
+   "communityArea": "Rogers Park",
+   "licenseType": "Limited Business License",
+   "activity": "Retail Sales of General Merchandise and Non-Perishable Food",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Hippo's",
+   "address": "3011 W 111th St",
+   "communityArea": "Mount Greenwood",
+   "licenseType": "Video Gaming Location",
+   "activity": "Provide Video Gaming Terminals for Customer Use",
+   "issued": "2026-12-08",
+   "history": "added",
+   "segment": "retail"
+  },
+  {
+   "business": "Greenlight Nature Lab for People and Places",
+   "address": "205 N Michigan Ave 8 810",
+   "communityArea": "Loop",
+   "licenseType": "Limited Business License",
+   "activity": "Operation of an Administrative Commercial Office",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Clawsthatcatch Games LLC",
+   "address": "1100 W Cermak Rd 1 B9",
+   "communityArea": "Lower West Side",
+   "licenseType": "Regulated Business License",
+   "activity": "Placement of Non-Gambling Automatic Amusement Devices",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "venue"
+  },
+  {
+   "business": "Chroma Beauty Studio, LLC",
+   "address": "4739 W Fullerton Ave 1st",
+   "communityArea": "Belmont Cragin",
+   "licenseType": "Limited Business License",
+   "activity": "Hair Services | Nail Services",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "beauty"
+  },
+  {
+   "business": "Avero Museum Services, LLC",
+   "address": "3140 W Chicago Ave 1 1",
+   "communityArea": "Humboldt Park",
+   "licenseType": "Manufacturing Establishments",
+   "activity": "Manufacturing of Furniture or Household Goods",
+   "issued": "2026-12-08",
+   "history": "first",
+   "segment": "retail"
+  },
+  {
+   "business": "Americanos",
+   "address": "11060 S Western Ave 1",
+   "communityArea": "Morgan Park",
+   "licenseType": "Video Gaming Location",
+   "activity": "Provide Video Gaming Terminals for Customer Use",
+   "issued": "2026-12-08",
+   "history": "added",
+   "segment": "retail"
   }
  ]
 }

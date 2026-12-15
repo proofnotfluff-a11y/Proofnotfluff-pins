@@ -2,48 +2,48 @@
  "source": {
   "name": "City of Chicago Data Portal, Building Permits",
   "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu",
-  "rowsUpdatedAt": "2026-12-07T13:40:37+00:00",
-  "fetchedAt": "2026-12-08T00:33:08+00:00",
+  "rowsUpdatedAt": "2026-12-14T13:49:58+00:00",
+  "fetchedAt": "2026-12-15T08:42:47+00:00",
   "modified": "Filtered by ProofNotFluff: permits issued in the last 24 months, new construction or renovation, reported cost $500,000 or more, still open (City status Active or Phased Permitting; complete, suspended, cancelled, revoked and expired permits left out), apartment buildings of 4+ units or commercial work, with a business listed as general contractor; work that never needs a construction clean under its permit (foundation, superstructure, caisson, demolition, roof, facade, mechanical, equipment or site work only) left out; cleaning companies listed as contractor left out; a revision of a permit already on the list counted once; only project-level and business fields kept.",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
  },
  "window": {
-  "from": "2024-12-07",
-  "to": "2026-12-08"
+  "from": "2024-12-15",
+  "to": "2026-12-15"
  },
  "counts": {
-  "fetched": 3101,
-  "kept": 1135,
+  "fetched": 3104,
+  "kept": 1127,
   "excluded": {
-   "house or 2 to 3 flat": 612,
-   "one home inside a larger building": 42,
-   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 262,
-   "no commercial or apartment wording": 76,
+   "house or 2 to 3 flat": 614,
+   "one home inside a larger building": 43,
    "no interior finish work or new building named": 38,
+   "no commercial or apartment wording": 75,
+   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 259,
    "common areas only, no homes worked on": 9,
    "apartment building with no unit count (could be a 2 or 3 flat)": 8,
    "no business listed as general contractor": 5,
-   "closed, complete or suspended": 899,
+   "closed, complete or suspended": 911,
    "revision or second listing of a permit already listed": 15
   },
   "keptByType": {
    "New construction": 328,
-   "Renovation": 807
+   "Renovation": 799
   },
-  "keptCost": 8582445529,
-  "keptUnits": 6072,
+  "keptCost": 8583691872,
+  "keptUnits": 6074,
   "topAreas": [
    [
     "Loop",
-    170
+    163
    ],
    [
     "Near North Side",
-    140
+    142
    ],
    [
     "Near West Side",
-    104
+    103
    ],
    [
     "West Town",
@@ -51,7 +51,7 @@
    ],
    [
     "Lincoln Park",
-    50
+    48
    ],
    [
     "Lake View",
@@ -59,11 +59,11 @@
    ],
    [
     "Logan Square",
-    34
+    33
    ],
    [
-    "North Center",
-    25
+    "O'Hare",
+    26
    ]
   ],
   "topGCs": [
@@ -73,14 +73,14 @@
     "cost": 646485076
    },
    {
-    "name": "Power Construction Company, LLC",
-    "projects": 23,
-    "cost": 347789294
+    "name": "Executive Construction, Inc.",
+    "projects": 24,
+    "cost": 105563180
    },
    {
-    "name": "Executive Construction, Inc.",
-    "projects": 23,
-    "cost": 105008300
+    "name": "Power Construction Company, LLC",
+    "projects": 22,
+    "cost": 341489294
    },
    {
     "name": "JC Anderson Inc",
@@ -88,19 +88,19 @@
     "cost": 46797594
    },
    {
-    "name": "Bulley & Andrews, L.L.C.",
+    "name": "Leopardo Construction Inc",
     "projects": 20,
-    "cost": 166295924
+    "cost": 142593621
    },
    {
-    "name": "Leopardo Construction Inc",
+    "name": "Bulley & Andrews, L.L.C.",
     "projects": 19,
-    "cost": 134593621
+    "cost": 164915424
    },
    {
     "name": "Clune Construction Company, L.P.",
-    "projects": 16,
-    "cost": 53216760
+    "projects": 18,
+    "cost": 60276760
    },
    {
     "name": "Bear Construction Company",
@@ -109,8 +109,8 @@
    },
    {
     "name": "Development Solutions, Inc",
-    "projects": 15,
-    "cost": 45736520
+    "projects": 14,
+    "cost": 45551520
    },
    {
     "name": "Pintauro Construction Company LLC",
@@ -128,7 +128,7 @@
     "cost": 14516746
    }
   ],
-  "nearFinish": 18
+  "nearFinish": 19
  },
  "projects": [
   {
@@ -502,7 +502,7 @@
    "address": "500 N Michigan Ave",
    "communityArea": "Near North Side",
    "status": "Phased Permitting",
-   "milestone": "Inspections",
+   "milestone": "Inspections (Certificate Of Occupancy Required)",
    "gc": [
     "Skender Construction LLC"
    ],
@@ -602,24 +602,6 @@
    "lon": -87.68449
   },
   {
-   "permit": "101073642",
-   "issued": "2025-10-03",
-   "type": "Renovation",
-   "scope": "Interior renovation (build-out) of the 30th floor for cook county office area...",
-   "units": null,
-   "sleeping": null,
-   "cost": 6300000,
-   "address": "69 W Washington St",
-   "communityArea": "Loop",
-   "status": "Active",
-   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
-   "gc": [
-    "Power Construction Company, LLC"
-   ],
-   "lat": 41.8831,
-   "lon": -87.630147
-  },
-  {
    "permit": "101070402",
    "issued": "2025-10-02",
    "type": "Renovation",
@@ -656,22 +638,58 @@
    "lon": -87.841638
   },
   {
-   "permit": "101061496",
-   "issued": "2024-12-11",
+   "permit": "101064058",
+   "issued": "2025-04-23",
    "type": "New construction",
-   "scope": "Full building permit for 4 story 9 d.u. Building, 1st floor retail, rooftop deck, rooftop stair enclosures, 9 car garage at 1st floor & rooftop deck...",
-   "units": 9,
+   "scope": "Full building permit for 5 story 12 d.u. Building, 5 car & 4 car garages at 1st floor, deck at 2nd/3rd/4th/5th story, rooftop deck, rooftop stair...",
+   "units": 12,
    "sleeping": null,
-   "cost": 4750800,
-   "address": "2481 N Milwaukee Ave",
-   "communityArea": "Logan Square",
+   "cost": 4026000,
+   "address": "515 W Elm St",
+   "communityArea": "Near North Side",
    "status": "Active",
    "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
    "gc": [
-    "BM UK Enterprise Company"
+    "Cabrini Development Inc"
    ],
-   "lat": 41.926468,
-   "lon": -87.702928
+   "lat": 41.90256,
+   "lon": -87.641848
+  },
+  {
+   "permit": "101077153",
+   "issued": "2026-01-30",
+   "type": "Renovation",
+   "scope": "Interior and exterior alterations to existing high rise building...",
+   "units": null,
+   "sleeping": null,
+   "cost": 3500000,
+   "address": "200 S Wacker Dr",
+   "communityArea": "Loop",
+   "status": "Active",
+   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
+   "gc": [
+    "JC Anderson Inc"
+   ],
+   "lat": 41.879284,
+   "lon": -87.637101
+  },
+  {
+   "permit": "101076166",
+   "issued": "2025-11-20",
+   "type": "Renovation",
+   "scope": "Interior alterations to existing 24th, 34th, and 40th floor office space...",
+   "units": null,
+   "sleeping": null,
+   "cost": 3100000,
+   "address": "35 E Wacker Dr",
+   "communityArea": "Loop",
+   "status": "Active",
+   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
+   "gc": [
+    "Clune Construction Company, L.P."
+   ],
+   "lat": 41.886832,
+   "lon": -87.626556
   },
   {
    "permit": "101078819",
@@ -744,24 +762,6 @@
    ],
    "lat": 41.910432,
    "lon": -87.637457
-  },
-  {
-   "permit": "101077418",
-   "issued": "2026-01-14",
-   "type": "Renovation",
-   "scope": "Interior alterations and renovations of existing restaurant tenant space at the street level and river level within existing 8-story building...",
-   "units": null,
-   "sleeping": null,
-   "cost": 1851000,
-   "address": "315 N La Salle Dr",
-   "communityArea": "Near North Side",
-   "status": "Active",
-   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
-   "gc": [
-    "Development Solutions, Inc"
-   ],
-   "lat": 41.887921,
-   "lon": -87.63236
   }
  ]
 }

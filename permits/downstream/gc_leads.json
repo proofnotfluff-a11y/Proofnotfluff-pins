@@ -1,9 +1,9 @@
 {
  "schema": "pnf.gc_lead.v1",
- "generatedAt": "2026-12-08T01:35:41Z",
+ "generatedAt": "2026-12-15T09:46:57Z",
  "window": {
-  "issuedSince": "2024-12-07",
-  "signalLookbackSince": "2026-08-09",
+  "issuedSince": "2024-12-15",
+  "signalLookbackSince": "2026-08-17",
   "minValuation": 500000
  },
  "sources": {
@@ -19,42 +19,42 @@
  "report": {
   "cities": {
    "chicago": {
-    "permitRows": 2318,
-    "foodRows": 909,
-    "healthJoins": 52,
-    "candidates": 1073,
-    "kept": 595,
+    "permitRows": 2333,
+    "foodRows": 916,
+    "healthJoins": 41,
+    "candidates": 1070,
+    "kept": 587,
     "filtered": {
-     "permit not open in the City record": 236,
-     "candidate": 1087,
-     "no construction clean (foundation, demolition, roof, mechanical or site work only)": 254,
-     "no commercial or apartment wording": 72,
-     "house or 2 to 3 flat": 571,
+     "permit not open in the City record": 244,
+     "candidate": 1084,
+     "no construction clean (foundation, demolition, roof, mechanical or site work only)": 252,
+     "no commercial or apartment wording": 71,
+     "house or 2 to 3 flat": 582,
      "no interior finish work or new building named": 37,
-     "one home inside a larger building": 42,
-     "common areas only, no homes worked on": 7,
+     "one home inside a larger building": 43,
+     "common areas only, no homes worked on": 8,
      "no business listed as general contractor": 5,
      "apartment building with no unit count (could be a 2 or 3 flat)": 7,
      "revision or repeat of a listed job": 14
     },
     "rejectedByMoat": {
-     "no adjacent CO or health signal": 476,
+     "no adjacent CO or health signal": 481,
      "scope carries an email or phone number": 2
     }
    },
    "austin": {
-    "permitRows": 8795,
-    "foodRows": 1188,
+    "permitRows": 8817,
+    "foodRows": 1107,
     "healthJoins": 4,
     "coFlagValues": {
-     "Yes": 647,
-     "No": 32
+     "Yes": 644,
+     "No": 31
     },
-    "candidates": 128,
-    "kept": 124,
+    "candidates": 129,
+    "kept": 125,
     "filtered": {
-     "candidate": 128,
-     "upstream stage Permit issued": 29
+     "candidate": 129,
+     "upstream stage Permit issued": 27
     },
     "rejectedByMoat": {
      "no adjacent CO or health signal": 4
@@ -110,7 +110,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-154201 BP",
+     "record_id": "2025-154219 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -164,7 +164,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2026-094821 BP",
+     "record_id": "2026-094822 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -191,7 +191,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-160597 BP",
+     "record_id": "2025-160602 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -353,12 +353,39 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-130846 BP",
+     "record_id": "2025-130844 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13538837"
+  },
+  {
+   "lead_id": "aus-13539107",
+   "city": "austin",
+   "permit_id": "2026-006051 BP",
+   "master_permit_id": "13539107",
+   "stage": "Inspections Under Way",
+   "stage_source": "Work under way (0 of 9 building permits finaled)",
+   "issue_date": "2026-07-01",
+   "address": "512 Sabine St",
+   "address_key": "512 SABINE ST",
+   "zip": "78701",
+   "valuation": 79500000,
+   "work_type": "New construction",
+   "scope": "New Construction of a Mixed Use 7-Story Multi-Family Complex...",
+   "gc_company": "Ryan Companies US Inc",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_flag",
+     "dataset": "3syk-w9eu",
+     "record_id": "2026-006050 BP",
+     "date": null,
+     "detail": "certificate_of_occupancy=Yes"
+    }
+   ],
+   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13539107"
   },
   {
    "lead_id": "aus-13114310",
@@ -380,7 +407,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-156351 BP",
+     "record_id": "2025-156354 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -407,39 +434,12 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-047565 BP",
+     "record_id": "2025-047567 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13189690"
-  },
-  {
-   "lead_id": "aus-13256514",
-   "city": "austin",
-   "permit_id": "2024-084742 BP",
-   "master_permit_id": "13256514",
-   "stage": "Inspections Under Way",
-   "stage_source": "Work under way (0 of 5 building permits finaled)",
-   "issue_date": "2024-12-10",
-   "address": "1310 LBJ Way",
-   "address_key": "1310 LBJ WAY",
-   "zip": "78702",
-   "valuation": 72000000,
-   "work_type": "New construction",
-   "scope": "New Construction of a 5-Story Multi-Family Bldg Fire Area 3 also includes Sky Lounge - Phase 4 -107 Units and Phase 5 - 71 Units",
-   "gc_company": "Embrey Builders, LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_flag",
-     "dataset": "3syk-w9eu",
-     "record_id": "2024-084744 BP",
-     "date": null,
-     "detail": "certificate_of_occupancy=Yes"
-    }
-   ],
-   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13256514"
   },
   {
    "lead_id": "aus-13439037",
@@ -495,7 +495,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-130383 BP",
+     "record_id": "2025-130384 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -522,7 +522,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-054669 BP",
+     "record_id": "2025-054668 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -549,7 +549,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-064353 BP",
+     "record_id": "2025-064356 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -711,7 +711,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-141341 BP",
+     "record_id": "2025-141350 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -880,7 +880,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-055204 BP",
+     "record_id": "2025-055207 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -907,7 +907,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-143778 BP",
+     "record_id": "2025-143776 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -1042,7 +1042,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2026-099071 BP",
+     "record_id": "2026-099072 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -1177,7 +1177,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2026-037893 BP",
+     "record_id": "2026-037896 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -1705,33 +1705,6 @@
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13619574"
   },
   {
-   "lead_id": "aus-13433680",
-   "city": "austin",
-   "permit_id": "2025-018582 BP",
-   "master_permit_id": "13433680",
-   "stage": "Inspections Under Way",
-   "stage_source": "Work under way (0 of 1 building permits finaled)",
-   "issue_date": "2025-02-14",
-   "address": "840 Interchange Blvd",
-   "address_key": "840 INTERCHANGE BLVD",
-   "zip": "78721",
-   "valuation": 8000000,
-   "work_type": "Remodel or addition",
-   "scope": "Interior Remodel to Existing Food Warehouse Facility. Phase 1 includes all Remodel Scope Outside of the Autostore Racking Systems. (86 735 SF)",
-   "gc_company": "Ryan Companies US Inc",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_flag",
-     "dataset": "3syk-w9eu",
-     "record_id": "2025-018582 BP",
-     "date": null,
-     "detail": "certificate_of_occupancy=Yes"
-    }
-   ],
-   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13433680"
-  },
-  {
    "lead_id": "aus-13482644",
    "city": "austin",
    "permit_id": "2025-085024 BP",
@@ -1757,33 +1730,6 @@
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13482644"
-  },
-  {
-   "lead_id": "aus-13317553",
-   "city": "austin",
-   "permit_id": "2025-010777 BP",
-   "master_permit_id": "13317553",
-   "stage": "Inspections Under Way",
-   "stage_source": "Work under way (0 of 1 building permits finaled)",
-   "issue_date": "2025-02-20",
-   "address": "1200 Montopolis Dr Bldg Pool",
-   "address_key": "1200 MONTOPOLIS DR",
-   "zip": "78741",
-   "valuation": 7560759,
-   "work_type": "Remodel or addition",
-   "scope": "Remodel existing neighborhood outdoor pool facility with added toilet room support building",
-   "gc_company": "Flintco LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_flag",
-     "dataset": "3syk-w9eu",
-     "record_id": "2025-010777 BP",
-     "date": null,
-     "detail": "certificate_of_occupancy=Yes"
-    }
-   ],
-   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13317553"
   },
   {
    "lead_id": "aus-13431393",
@@ -2002,6 +1948,33 @@
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13544631"
   },
   {
+   "lead_id": "aus-13577669",
+   "city": "austin",
+   "permit_id": "2025-134206 BP",
+   "master_permit_id": "13577669",
+   "stage": "Inspections Under Way",
+   "stage_source": "Work under way (0 of 1 building permits finaled)",
+   "issue_date": "2026-09-02",
+   "address": "2801 San Jacinto Blvd",
+   "address_key": "2801 SAN JACINTO BLVD",
+   "zip": "78705",
+   "valuation": 5000000,
+   "work_type": "Remodel or addition",
+   "scope": "Partial Interior Remodel of Fraternity House",
+   "gc_company": "CHX2 LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_flag",
+     "dataset": "3syk-w9eu",
+     "record_id": "2025-134206 BP",
+     "date": null,
+     "detail": "certificate_of_occupancy=Yes"
+    }
+   ],
+   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13577669"
+  },
+  {
    "lead_id": "aus-13637624",
    "city": "austin",
    "permit_id": "2026-059493 BP",
@@ -2109,12 +2082,39 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2026-050100 BP",
+     "record_id": "2026-050095 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13626427"
+  },
+  {
+   "lead_id": "aus-13708980",
+   "city": "austin",
+   "permit_id": "2026-139668 BP",
+   "master_permit_id": "13708980",
+   "stage": "Inspections Under Way",
+   "stage_source": "Work under way (0 of 1 building permits finaled)",
+   "issue_date": "2026-10-26",
+   "address": "2627 Manor Rd",
+   "address_key": "2627 MANOR RD",
+   "zip": "78722",
+   "valuation": 4000000,
+   "work_type": "Remodel or addition",
+   "scope": "Interior Remodel and Change of Use From Motel to Restaurant (4449SF)",
+   "gc_company": "A R Lucas Construction LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_flag",
+     "dataset": "3syk-w9eu",
+     "record_id": "2026-139668 BP",
+     "date": null,
+     "detail": "certificate_of_occupancy=Yes"
+    }
+   ],
+   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13708980"
   },
   {
    "lead_id": "aus-13679039",
@@ -2360,6 +2360,33 @@
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13562281"
   },
   {
+   "lead_id": "aus-13611669",
+   "city": "austin",
+   "permit_id": "2026-155076 BP",
+   "master_permit_id": "13611669",
+   "stage": "Inspections Under Way",
+   "stage_source": "Work under way (0 of 1 building permits finaled)",
+   "issue_date": "2026-11-30",
+   "address": "9830 Great Hills Trl",
+   "address_key": "9830 GREAT HILLS TRL",
+   "zip": "78759",
+   "valuation": 2500000,
+   "work_type": "New construction",
+   "scope": "Ground up construction of a quick serve restaurant with attached corral outdoor patio seating area and drive thru lanes",
+   "gc_company": "Embree Construction Group",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_flag",
+     "dataset": "3syk-w9eu",
+     "record_id": "2026-155076 BP",
+     "date": null,
+     "detail": "certificate_of_occupancy=Yes"
+    }
+   ],
+   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13611669"
+  },
+  {
    "lead_id": "aus-13514216",
    "city": "austin",
    "permit_id": "2025-158291 BP",
@@ -2385,6 +2412,33 @@
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13514216"
+  },
+  {
+   "lead_id": "aus-13777161",
+   "city": "austin",
+   "permit_id": "2026-147575 BP",
+   "master_permit_id": "13777161",
+   "stage": "Inspections Under Way",
+   "stage_source": "Work under way (0 of 1 building permits finaled)",
+   "issue_date": "2026-11-20",
+   "address": "504 Industrial Blvd",
+   "address_key": "504 INDUSTRIAL BLVD",
+   "zip": "78745",
+   "valuation": 2300000,
+   "work_type": "Remodel or addition",
+   "scope": "Change of use of existing metal warehouse building to indoor sports and recreation including new mezzanine associated MEP and fire protection",
+   "gc_company": "Miars Construction",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_flag",
+     "dataset": "3syk-w9eu",
+     "record_id": "2026-147575 BP",
+     "date": null,
+     "detail": "certificate_of_occupancy=Yes"
+    }
+   ],
+   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13777161"
   },
   {
    "lead_id": "aus-13563126",
@@ -2460,7 +2514,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-050278 BP",
+     "record_id": "2025-050279 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -2549,6 +2603,33 @@
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13462520"
   },
   {
+   "lead_id": "aus-12853765",
+   "city": "austin",
+   "permit_id": "2022-034654 BP",
+   "master_permit_id": "12853765",
+   "stage": "Inspections Under Way",
+   "stage_source": "Work under way (0 of 2 building permits finaled)",
+   "issue_date": "2026-12-07",
+   "address": "1806 W Braker Ln Bldg 1",
+   "address_key": "1806 W BRAKER LN",
+   "zip": "78758",
+   "valuation": 1500000,
+   "work_type": "New construction",
+   "scope": "New Construction of a Restaurant (4706 SF) with Covered Patio (2040 SF.) total 6746 SF",
+   "gc_company": "Siegert Design and Construction",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_flag",
+     "dataset": "3syk-w9eu",
+     "record_id": "2022-034654 BP",
+     "date": null,
+     "detail": "certificate_of_occupancy=Yes"
+    }
+   ],
+   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=12853765"
+  },
+  {
    "lead_id": "aus-13431352",
    "city": "austin",
    "permit_id": "2025-016687 BP",
@@ -2574,33 +2655,6 @@
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13431352"
-  },
-  {
-   "lead_id": "aus-13446046",
-   "city": "austin",
-   "permit_id": "2025-013063 BP",
-   "master_permit_id": "13446046",
-   "stage": "Inspections Under Way",
-   "stage_source": "Work under way (0 of 1 building permits finaled)",
-   "issue_date": "2025-03-12",
-   "address": "9801 W Parmer Ln",
-   "address_key": "9801 W PARMER LN",
-   "zip": "78717",
-   "valuation": 1500000,
-   "work_type": "Remodel or addition",
-   "scope": "Interior and Exterior Remodel of Existing Multifamily Clubhouse (4367 SF)",
-   "gc_company": "Capitol Painting and Construction",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_flag",
-     "dataset": "3syk-w9eu",
-     "record_id": "2025-013063 BP",
-     "date": null,
-     "detail": "certificate_of_occupancy=Yes"
-    }
-   ],
-   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13446046"
   },
   {
    "lead_id": "aus-13470033",
@@ -2865,7 +2919,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-057823 BP",
+     "record_id": "2025-057813 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -2892,39 +2946,12 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-115157 BP",
+     "record_id": "2025-115158 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
    ],
    "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13383813"
-  },
-  {
-   "lead_id": "aus-13430446",
-   "city": "austin",
-   "permit_id": "2025-030296 BP",
-   "master_permit_id": "13430446",
-   "stage": "Inspections Under Way",
-   "stage_source": "Work under way (0 of 1 building permits finaled)",
-   "issue_date": "2025-05-08",
-   "address": "724 Eberhart Ln Unit 100",
-   "address_key": "724 EBERHART LN",
-   "zip": "78745",
-   "valuation": 1000000,
-   "work_type": "Remodel or addition",
-   "scope": "Change of Use from Office to Grocer Retail - Combing Unit 100 and 200 into 100 (26 350 SF)",
-   "gc_company": "Ally Runner LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_flag",
-     "dataset": "3syk-w9eu",
-     "record_id": "2025-030296 BP",
-     "date": null,
-     "detail": "certificate_of_occupancy=Yes"
-    }
-   ],
-   "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json?masterpermitnum=13430446"
   },
   {
    "lead_id": "aus-13494334",
@@ -3027,7 +3054,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2025-122129 BP",
+     "record_id": "2025-122127 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -3040,7 +3067,7 @@
    "permit_id": "2026-134966 BP",
    "master_permit_id": "13544002",
    "stage": "Inspections Under Way",
-   "stage_source": "Work under way (0 of 26 building permits finaled)",
+   "stage_source": "Work under way (0 of 27 building permits finaled)",
    "issue_date": "2026-10-28",
    "address": "8900 W SH 71 Bldg 9",
    "address_key": "8900 W SH 71",
@@ -3054,7 +3081,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2026-134981 BP",
+     "record_id": "2026-157384 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -3108,7 +3135,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2026-036757 BP",
+     "record_id": "2026-036752 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -3324,7 +3351,7 @@
     {
      "type": "co_flag",
      "dataset": "3syk-w9eu",
-     "record_id": "2020-118018 BP",
+     "record_id": "2020-118017 BP",
      "date": null,
      "detail": "certificate_of_occupancy=Yes"
     }
@@ -3467,33 +3494,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101070709"
   },
   {
-   "lead_id": "chi-101073642",
-   "city": "chicago",
-   "permit_id": "101073642",
-   "master_permit_id": null,
-   "stage": "Partial Occupancy Approved",
-   "stage_source": "CERTIFICATE OF OCCUPANCY PENDING (TEMPORARY OR PARTIAL OCCUPANCY APPROVED)",
-   "issue_date": "2025-10-03",
-   "address": "69 W Washington St",
-   "address_key": "69 W WASHINGTON ST",
-   "zip": null,
-   "valuation": 6300000,
-   "work_type": "Renovation",
-   "scope": "Interior renovation (build-out) of the 30th floor for cook county office area. Structural peer review for infill of existing slab",
-   "gc_company": "Power Construction Company, LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_pending",
-     "dataset": "ydr8-5enu",
-     "record_id": "3425397",
-     "date": null,
-     "detail": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101073642"
-  },
-  {
    "lead_id": "chi-101070402",
    "city": "chicago",
    "permit_id": "101070402",
@@ -3548,31 +3548,92 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101079860"
   },
   {
-   "lead_id": "chi-101061496",
+   "lead_id": "chi-101064058",
    "city": "chicago",
-   "permit_id": "101061496",
+   "permit_id": "101064058",
    "master_permit_id": null,
    "stage": "Partial Occupancy Approved",
    "stage_source": "CERTIFICATE OF OCCUPANCY PENDING (TEMPORARY OR PARTIAL OCCUPANCY APPROVED)",
-   "issue_date": "2024-12-11",
-   "address": "2481 N Milwaukee Ave",
-   "address_key": "2481 N MILWAUKEE AVE",
+   "issue_date": "2025-04-23",
+   "address": "515 W Elm St",
+   "address_key": "515 W ELM ST",
    "zip": null,
-   "valuation": 4750800,
+   "valuation": 4026000,
    "work_type": "New construction",
-   "scope": "Full building permit for 4 story 9 d.u. Building, 1st floor retail, rooftop deck, rooftop stair enclosures, 9 car garage at 1st floor & rooftop deck over portion of garage, deck at 2nd/3rd/4th...",
-   "gc_company": "BM UK Enterprise Company",
+   "scope": "Full building permit for 5 story 12 d.u. Building, 5 car & 4 car garages at 1st floor, deck at 2nd/3rd/4th/5th story, rooftop deck, rooftop stair enclosures, elevator over-run, entire building...",
+   "gc_company": "Cabrini Development Inc",
    "site_contact": null,
    "signals": [
     {
      "type": "co_pending",
      "dataset": "ydr8-5enu",
-     "record_id": "3396774",
+     "record_id": "3403032",
      "date": null,
      "detail": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)"
     }
    ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101061496"
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101064058"
+  },
+  {
+   "lead_id": "chi-101077153",
+   "city": "chicago",
+   "permit_id": "101077153",
+   "master_permit_id": null,
+   "stage": "Partial Occupancy Approved",
+   "stage_source": "CERTIFICATE OF OCCUPANCY PENDING (TEMPORARY OR PARTIAL OCCUPANCY APPROVED)",
+   "issue_date": "2026-01-30",
+   "address": "200 S Wacker Dr",
+   "address_key": "200 S WACKER DR",
+   "zip": null,
+   "valuation": 3500000,
+   "work_type": "Renovation",
+   "scope": "Interior and exterior alterations to existing high rise building. Scope to include interior renovation to existing lower level to convert to acccessory amenties fitness center and locker rooms...",
+   "gc_company": "JC Anderson Inc",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_pending",
+     "dataset": "ydr8-5enu",
+     "record_id": "3433640",
+     "date": null,
+     "detail": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)"
+    },
+    {
+     "type": "health_license_inspection",
+     "dataset": "4ijn-s7e5",
+     "record_id": "2646177",
+     "date": "2026-11-02",
+     "detail": "License inspection, Pass"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077153"
+  },
+  {
+   "lead_id": "chi-101076166",
+   "city": "chicago",
+   "permit_id": "101076166",
+   "master_permit_id": null,
+   "stage": "Partial Occupancy Approved",
+   "stage_source": "CERTIFICATE OF OCCUPANCY PENDING (TEMPORARY OR PARTIAL OCCUPANCY APPROVED)",
+   "issue_date": "2025-11-20",
+   "address": "35 E Wacker Dr",
+   "address_key": "35 E WACKER DR",
+   "zip": null,
+   "valuation": 3100000,
+   "work_type": "Renovation",
+   "scope": "Interior alterations to existing 24th, 34th, and 40th floor office space. Work to include demo, new partitions, mechanical, electrical and plumbing. 1a construction. B-business",
+   "gc_company": "Clune Construction Company, L.P.",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_pending",
+     "dataset": "ydr8-5enu",
+     "record_id": "3431347",
+     "date": null,
+     "detail": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101076166"
   },
   {
    "lead_id": "chi-101078819",
@@ -3715,6 +3776,33 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077418"
+  },
+  {
+   "lead_id": "chi-101081753",
+   "city": "chicago",
+   "permit_id": "101081753",
+   "master_permit_id": null,
+   "stage": "Partial Occupancy Approved",
+   "stage_source": "CERTIFICATE OF OCCUPANCY PENDING (TEMPORARY OR PARTIAL OCCUPANCY APPROVED)",
+   "issue_date": "2026-06-02",
+   "address": "111 S Wacker Dr",
+   "address_key": "111 S WACKER DR",
+   "zip": null,
+   "valuation": 1630519,
+   "work_type": "Renovation",
+   "scope": "Interior alterations to existing 51st floor office space - suite 5100. Structural peer review included for new operable partition. No change to existing use. (business / 1a)",
+   "gc_company": "Clune Construction Company, L.P.",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_pending",
+     "dataset": "ydr8-5enu",
+     "record_id": "3445405",
+     "date": null,
+     "detail": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101081753"
   },
   {
    "lead_id": "chi-101066773",
@@ -3866,33 +3954,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101074734"
   },
   {
-   "lead_id": "chi-101062312",
-   "city": "chicago",
-   "permit_id": "101062312",
-   "master_permit_id": null,
-   "stage": "Partial Occupancy Approved",
-   "stage_source": "CERTIFICATE OF OCCUPANCY PENDING (TEMPORARY OR PARTIAL OCCUPANCY APPROVED)",
-   "issue_date": "2025-06-24",
-   "address": "2113 N Kenmore Ave",
-   "address_key": "2113 N KENMORE AVE",
-   "zip": null,
-   "valuation": 580000,
-   "work_type": "Renovation",
-   "scope": "Front building: proposed rear 3 story addition w/basement, rear 3 story deck/stairs, internal alterations to convert existing 3 story/3 unit building to 4 units. Zoning amendment #22551t1 approved...",
-   "gc_company": "Ronan Construction LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_pending",
-     "dataset": "ydr8-5enu",
-     "record_id": "3398650",
-     "date": null,
-     "detail": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101062312"
-  },
-  {
    "lead_id": "chi-101072108",
    "city": "chicago",
    "permit_id": "101072108",
@@ -3969,13 +4030,6 @@
      "record_id": "3420591",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101071590"
@@ -4354,13 +4408,6 @@
      "record_id": "3405654",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101065085"
@@ -4452,6 +4499,33 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101082660"
+  },
+  {
+   "lead_id": "chi-101082340",
+   "city": "chicago",
+   "permit_id": "101082340",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-10-16",
+   "address": "500 N Michigan Ave",
+   "address_key": "500 N MICHIGAN AVE",
+   "zip": null,
+   "valuation": 71650000,
+   "work_type": "Renovation",
+   "scope": "Interior buildout to existing 24-story mixed-use, office building to convert into multi-family residential building with 320 residential units. Buildout to include new rooftop amenity space. Demo...",
+   "gc_company": "Skender Construction LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3446849",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101082340"
   },
   {
    "lead_id": "chi-101069018",
@@ -4785,6 +4859,33 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101079030"
   },
   {
+   "lead_id": "chi-101088941",
+   "city": "chicago",
+   "permit_id": "101088941",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS",
+   "issue_date": "2026-11-19",
+   "address": "233 S Wacker Dr",
+   "address_key": "233 S WACKER DR",
+   "zip": null,
+   "valuation": 40000000,
+   "work_type": "Renovation",
+   "scope": "Interior alterations to existing 39th, 40th and partial 41st floor office space. Structural peer review included for new interconnecting stair. Acar included. No change to existing use. (business...",
+   "gc_company": "Executive Construction, Inc.",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "health_license_inspection",
+     "dataset": "4ijn-s7e5",
+     "record_id": "2647564",
+     "date": "2026-12-03",
+     "detail": "License Re-Inspection inspection, Pass"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101088941"
+  },
+  {
    "lead_id": "chi-101053191",
    "city": "chicago",
    "permit_id": "101053191",
@@ -4839,6 +4940,33 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=100994035"
   },
   {
+   "lead_id": "chi-101036007",
+   "city": "chicago",
+   "permit_id": "101036007",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-03-18",
+   "address": "955 N Larrabee St",
+   "address_key": "955 N LARRABEE ST",
+   "zip": null,
+   "valuation": 36887188,
+   "work_type": "New construction",
+   "scope": "New construction 7 story, 79ft, 78 unit multi-family residential building. 39 parking spaces (5 accessible spaces) provided in first floor parking garage. Nfpa-13 sprinkler protection, concrete...",
+   "gc_company": "AT Mechanical LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3350862",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101036007"
+  },
+  {
    "lead_id": "chi-101075727",
    "city": "chicago",
    "permit_id": "101075727",
@@ -4891,6 +5019,33 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101057281"
+  },
+  {
+   "lead_id": "chi-101086005",
+   "city": "chicago",
+   "permit_id": "101086005",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-12-09",
+   "address": "220 W Chestnut St",
+   "address_key": "220 W CHESTNUT ST",
+   "zip": null,
+   "valuation": 35000000,
+   "work_type": "New construction",
+   "scope": "Erect 7-story high-rise residential building with 80 units on floors 1-7. The foundations, lower level one core and shell, and first floor slab are existing and connected to permit #100970099. The...",
+   "gc_company": "Encore Construction LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3454923",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101086005"
   },
   {
    "lead_id": "chi-101069993",
@@ -5000,9 +5155,9 @@
     {
      "type": "health_license_inspection",
      "dataset": "4ijn-s7e5",
-     "record_id": "2647428",
-     "date": "2026-12-01",
-     "detail": "License inspection, Fail"
+     "record_id": "2647956",
+     "date": "2026-12-10",
+     "detail": "License Re-Inspection inspection, Pass"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101089193"
@@ -5462,13 +5617,6 @@
      "record_id": "3435066",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077694"
@@ -6534,40 +6682,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101072150"
   },
   {
-   "lead_id": "chi-101076398",
-   "city": "chicago",
-   "permit_id": "101076398",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2025-11-18",
-   "address": "10 S Dearborn St",
-   "address_key": "10 S DEARBORN ST",
-   "zip": null,
-   "valuation": 10000000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to floors 8, 11, 13, 14, 34. Work to include demo, new partitions, electrical, mechanical, and plumbing. 1a construction. B-business",
-   "gc_company": "Turner Construction Company",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3431871",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2645665",
-     "date": "2026-10-22",
-     "detail": "License inspection, Fail"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101076398"
-  },
-  {
    "lead_id": "chi-101079134",
    "city": "chicago",
    "permit_id": "101079134",
@@ -6676,33 +6790,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101080522"
   },
   {
-   "lead_id": "chi-101081048",
-   "city": "chicago",
-   "permit_id": "101081048",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2026-04-16",
-   "address": "333 W Wacker Dr",
-   "address_key": "333 W WACKER DR",
-   "zip": null,
-   "valuation": 9700000,
-   "work_type": "Renovation",
-   "scope": "Alterations/tenant improvement to levels 27 and 28 of existing office building including new partitions, millwork, finishes, mechanical, electrical, lighting, plumbing, and fireprotection. No...",
-   "gc_company": "Powers & Sons Construction",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3443723",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101081048"
-  },
-  {
    "lead_id": "chi-101062884",
    "city": "chicago",
    "permit_id": "101062884",
@@ -6728,33 +6815,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101062884"
-  },
-  {
-   "lead_id": "chi-101003855",
-   "city": "chicago",
-   "permit_id": "101003855",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2024-12-09",
-   "address": "629 W Lake St",
-   "address_key": "629 W LAKE ST",
-   "zip": null,
-   "valuation": 9500000,
-   "work_type": "New construction",
-   "scope": "Construct new 8 story residential mixed use building, 1 retail space on ground floor, private garage with 2 parking spaces and 1 loading dock on ground floor. 49 residential units above with...",
-   "gc_company": "Chicago Common Partners LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3304143",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101003855"
   },
   {
    "lead_id": "chi-101044816",
@@ -7027,40 +7087,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101057140"
   },
   {
-   "lead_id": "chi-101079419",
-   "city": "chicago",
-   "permit_id": "101079419",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2026-02-11",
-   "address": "10 S Dearborn St",
-   "address_key": "10 S DEARBORN ST",
-   "zip": null,
-   "valuation": 8500000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to floors 15 & 25. Work to include demo, new partitions, electrical, mechanical, and plumbing. 1a construction. B-business",
-   "gc_company": "Turner Construction Company",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3439921",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2645665",
-     "date": "2026-10-22",
-     "detail": "License inspection, Fail"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101079419"
-  },
-  {
    "lead_id": "chi-101080068",
    "city": "chicago",
    "permit_id": "101080068",
@@ -7201,33 +7227,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101085024"
-  },
-  {
-   "lead_id": "chi-101046464",
-   "city": "chicago",
-   "permit_id": "101046464",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2024-12-10",
-   "address": "1604 S Laflin St",
-   "address_key": "1604 S LAFLIN ST",
-   "zip": null,
-   "valuation": 8000000,
-   "work_type": "Renovation",
-   "scope": "Interior & exterior alteration and conversion of 1902 historic iron foundry to 84 apartment units on four floors with 42 parking spaces",
-   "gc_company": "FGAC Construction LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3369405",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101046464"
   },
   {
    "lead_id": "chi-101053169",
@@ -7525,6 +7524,60 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101065273"
+  },
+  {
+   "lead_id": "chi-101084220",
+   "city": "chicago",
+   "permit_id": "101084220",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-11-24",
+   "address": "1221 W Sherwin Ave",
+   "address_key": "1221 W SHERWIN AVE",
+   "zip": null,
+   "valuation": 7800000,
+   "work_type": "Renovation",
+   "scope": "Level 2 alteration of 8-story, 57-unit senior apartment building including new windows, roofing, HVAC/plumbing equipment & fixtures, light fixtures, interior finishes, masonry tuck-pointing,...",
+   "gc_company": "Skender Construction LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3451158",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101084220"
+  },
+  {
+   "lead_id": "chi-101090685",
+   "city": "chicago",
+   "permit_id": "101090685",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-11-24",
+   "address": "3241 S Michigan Ave",
+   "address_key": "3241 S MICHIGAN AVE",
+   "zip": null,
+   "valuation": 7727011,
+   "work_type": "Renovation",
+   "scope": "Interior alterations to the 1st floor eye clinic within an existing medical office building. Work includes new partitions, doors, ceilings, lighting, millwork, and finishes throughout. Associated...",
+   "gc_company": "Berglund Construction Company",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3465461",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101090685"
   },
   {
    "lead_id": "chi-101081716",
@@ -7958,9 +8011,9 @@
     {
      "type": "health_license_inspection",
      "dataset": "4ijn-s7e5",
-     "record_id": "2647428",
-     "date": "2026-12-01",
-     "detail": "License inspection, Fail"
+     "record_id": "2647956",
+     "date": "2026-12-10",
+     "detail": "License Re-Inspection inspection, Pass"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101063573"
@@ -8018,33 +8071,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101071576"
-  },
-  {
-   "lead_id": "chi-100984893",
-   "city": "chicago",
-   "permit_id": "100984893",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2025-03-27",
-   "address": "3310 N Lincoln Ave",
-   "address_key": "3310 N LINCOLN AVE",
-   "zip": null,
-   "valuation": 6000000,
-   "work_type": "New construction",
-   "scope": "Full building permit for 6 story 24 dwelling unit mixed use building with 7 indoor parking spaces, rooftop amenity deck, ground floor retail space, 7 indoor parking spaces, and 1 outdoor loading...",
-   "gc_company": "Mangan Builders, Inc.",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3276011",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=100984893"
   },
   {
    "lead_id": "chi-101073750",
@@ -8398,6 +8424,33 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077690"
   },
   {
+   "lead_id": "chi-101085070",
+   "city": "chicago",
+   "permit_id": "101085070",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-11-23",
+   "address": "6661 N Ridge Blvd",
+   "address_key": "6661 N RIDGE BLVD",
+   "zip": null,
+   "valuation": 5120000,
+   "work_type": "New construction",
+   "scope": "Full building for addition to existing f-1 (limited manufacturing) occupancy building for new f-1 (limited manufacturing) use. Foundation permit under 101083681",
+   "gc_company": "Bulley & Andrews, L.L.C.",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3452954",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101085070"
+  },
+  {
    "lead_id": "chi-101053223",
    "city": "chicago",
    "permit_id": "101053223",
@@ -8693,33 +8746,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101079368"
-  },
-  {
-   "lead_id": "chi-101080355",
-   "city": "chicago",
-   "permit_id": "101080355",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS",
-   "issue_date": "2026-04-06",
-   "address": "10000 W Ohare St",
-   "address_key": "10000 W OHARE ST",
-   "zip": null,
-   "valuation": 5000000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to holdrooms and new shallow foundations for a passenger boarding bridge (pbb) relocation at gate b2 in concourse b of existing terminal 1 at o'hare international airport....",
-   "gc_company": "Turner Construction Company",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101080355"
   },
   {
    "lead_id": "chi-101072206",
@@ -9152,33 +9178,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101076474"
-  },
-  {
-   "lead_id": "chi-101064058",
-   "city": "chicago",
-   "permit_id": "101064058",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2025-04-23",
-   "address": "515 W Elm St",
-   "address_key": "515 W ELM ST",
-   "zip": null,
-   "valuation": 4026000,
-   "work_type": "New construction",
-   "scope": "Full building permit for 5 story 12 d.u. Building, 5 car & 4 car garages at 1st floor, deck at 2nd/3rd/4th/5th story, rooftop deck, rooftop stair enclosures, elevator over-run, entire building...",
-   "gc_company": "Cabrini Development Inc",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3403032",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101064058"
   },
   {
    "lead_id": "chi-101073305",
@@ -9694,33 +9693,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101067534"
   },
   {
-   "lead_id": "chi-101074294",
-   "city": "chicago",
-   "permit_id": "101074294",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2026-03-06",
-   "address": "218 E Grand Ave",
-   "address_key": "218 E GRAND AVE",
-   "zip": null,
-   "valuation": 3500000,
-   "work_type": "Renovation",
-   "scope": "Interior buildout of floor levels 1, 4 and 5 for a proposed health club",
-   "gc_company": "Valenti Builders, Inc.",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3426872",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101074294"
-  },
-  {
    "lead_id": "chi-101074973",
    "city": "chicago",
    "permit_id": "101074973",
@@ -9746,40 +9718,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101074973"
-  },
-  {
-   "lead_id": "chi-101077153",
-   "city": "chicago",
-   "permit_id": "101077153",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2026-01-30",
-   "address": "200 S Wacker Dr",
-   "address_key": "200 S WACKER DR",
-   "zip": null,
-   "valuation": 3500000,
-   "work_type": "Renovation",
-   "scope": "Interior and exterior alterations to existing high rise building. Scope to include interior renovation to existing lower level to convert to acccessory amenties fitness center and locker rooms...",
-   "gc_company": "JC Anderson Inc",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3433640",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2646177",
-     "date": "2026-11-02",
-     "detail": "License inspection, Pass"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077153"
   },
   {
    "lead_id": "chi-101088152",
@@ -9971,33 +9909,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101067182"
   },
   {
-   "lead_id": "chi-101076166",
-   "city": "chicago",
-   "permit_id": "101076166",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2025-11-20",
-   "address": "35 E Wacker Dr",
-   "address_key": "35 E WACKER DR",
-   "zip": null,
-   "valuation": 3100000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to existing 24th, 34th, and 40th floor office space. Work to include demo, new partitions, mechanical, electrical and plumbing. 1a construction. B-business",
-   "gc_company": "Clune Construction Company, L.P.",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3431347",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101076166"
-  },
-  {
    "lead_id": "chi-101076277",
    "city": "chicago",
    "permit_id": "101076277",
@@ -10135,13 +10046,6 @@
      "record_id": "3404625",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101064700"
@@ -10172,33 +10076,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101065134"
-  },
-  {
-   "lead_id": "chi-101067372",
-   "city": "chicago",
-   "permit_id": "101067372",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS",
-   "issue_date": "2025-04-16",
-   "address": "10000 W Ohare St",
-   "address_key": "10000 W OHARE ST",
-   "zip": null,
-   "valuation": 3000000,
-   "work_type": "Renovation",
-   "scope": "Alterations to existing office space, break room, locker room and washrooms in g apron terminal 3",
-   "gc_company": "Northwest Contractors, Inc",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101067372"
   },
   {
    "lead_id": "chi-101067594",
@@ -11369,33 +11246,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101085778"
   },
   {
-   "lead_id": "chi-101059819",
-   "city": "chicago",
-   "permit_id": "101059819",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2024-12-10",
-   "address": "42 W Madison St",
-   "address_key": "42 W MADISON ST",
-   "zip": null,
-   "valuation": 2345251,
-   "work_type": "Renovation",
-   "scope": "Interior renovation of the lower level of chicago public school's central office. Work includes selective demolition of existing offices, storage rooms and construction of an expanded boardroom...",
-   "gc_company": "Agae Contractors, Inc.",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3392664",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101059819"
-  },
-  {
    "lead_id": "chi-101074128",
    "city": "chicago",
    "permit_id": "101074128",
@@ -12125,6 +11975,33 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101084199"
   },
   {
+   "lead_id": "chi-101090131",
+   "city": "chicago",
+   "permit_id": "101090131",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-12-11",
+   "address": "219 N Elizabeth St",
+   "address_key": "219 N ELIZABETH ST",
+   "zip": null,
+   "valuation": 2000000,
+   "work_type": "Renovation",
+   "scope": "Rehabilitation of existing 2 story building to a new restaurant (A-2) type III-A construction, fully sprinklered (structural peer review)",
+   "gc_company": "ZAR Construction and Development, Inc",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3464237",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101090131"
+  },
+  {
    "lead_id": "chi-101090601",
    "city": "chicago",
    "permit_id": "101090601",
@@ -12341,6 +12218,33 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101081418"
   },
   {
+   "lead_id": "chi-101088139",
+   "city": "chicago",
+   "permit_id": "101088139",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-10-05",
+   "address": "400 N Michigan Ave",
+   "address_key": "400 N MICHIGAN AVE",
+   "zip": null,
+   "valuation": 1900000,
+   "work_type": "Renovation",
+   "scope": "Tenant buildout of 17,810 SQFT for business office on the 8th floor, including alterations to electrical circuits, mechanical and plumbing. No change in use or occcupancy",
+   "gc_company": "Development Solutions, Inc",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3459770",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101088139"
+  },
+  {
    "lead_id": "chi-101076014",
    "city": "chicago",
    "permit_id": "101076014",
@@ -12420,33 +12324,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101080585"
-  },
-  {
-   "lead_id": "chi-101082004",
-   "city": "chicago",
-   "permit_id": "101082004",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS",
-   "issue_date": "2026-07-23",
-   "address": "151 N Franklin St",
-   "address_key": "151 N FRANKLIN ST",
-   "zip": null,
-   "valuation": 1800000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to 27th floor citrin cooperman office space. Work to include selective demolition, new partitions, mechanical, electrical and plumbing. No change in use. B-business. 1a...",
-   "gc_company": "Reed Construction LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2640998",
-     "date": "2026-08-11",
-     "detail": "License inspection, Pass"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101082004"
   },
   {
    "lead_id": "chi-101070855",
@@ -12672,31 +12549,31 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101087375"
   },
   {
-   "lead_id": "chi-101081753",
+   "lead_id": "chi-101090664",
    "city": "chicago",
-   "permit_id": "101081753",
+   "permit_id": "101090664",
    "master_permit_id": null,
    "stage": "Inspections Under Way",
    "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2026-06-02",
-   "address": "111 S Wacker Dr",
-   "address_key": "111 S WACKER DR",
+   "issue_date": "2026-11-20",
+   "address": "161 N Clark St",
+   "address_key": "161 N CLARK ST",
    "zip": null,
-   "valuation": 1630519,
+   "valuation": 1670000,
    "work_type": "Renovation",
-   "scope": "Interior alterations to existing 51st floor office space - suite 5100. Structural peer review included for new operable partition. No change to existing use. (business / 1a)",
-   "gc_company": "Clune Construction Company, L.P.",
+   "scope": "Interior tenant build-out for a tenant, morgan & morgan located on level 17 and 18. The current occupancy is a business use and the proposed occupancy is a business use. The project is located in...",
+   "gc_company": "Onni Contracting (Chicago) Inc",
    "site_contact": null,
    "signals": [
     {
      "type": "co_required",
      "dataset": "ydr8-5enu",
-     "record_id": "3445405",
+     "record_id": "3465424",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
     }
    ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101081753"
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101090664"
   },
   {
    "lead_id": "chi-101070817",
@@ -12886,6 +12763,33 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101072209"
+  },
+  {
+   "lead_id": "chi-101090535",
+   "city": "chicago",
+   "permit_id": "101090535",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-12-03",
+   "address": "3908 N Lincoln Ave",
+   "address_key": "3908 N LINCOLN AVE",
+   "zip": null,
+   "valuation": 1600000,
+   "work_type": "Renovation",
+   "scope": "Alteration and change of occupancy of existing 1-story restaurant space to expand area for existing food pantry and serving kitchen in adjacent space. Structural peer review. Follows previous...",
+   "gc_company": "Oslo Builders LLC",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3465154",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101090535"
   },
   {
    "lead_id": "chi-101070812",
@@ -13420,39 +13324,12 @@
     {
      "type": "health_license_inspection",
      "dataset": "4ijn-s7e5",
-     "record_id": "2646641",
-     "date": "2026-11-12",
+     "record_id": "2647786",
+     "date": "2026-12-08",
      "detail": "License inspection, Pass"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101079014"
-  },
-  {
-   "lead_id": "chi-101080289",
-   "city": "chicago",
-   "permit_id": "101080289",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2026-06-04",
-   "address": "325 N Ashland Ave",
-   "address_key": "325 N ASHLAND AVE",
-   "zip": null,
-   "valuation": 1500000,
-   "work_type": "Renovation",
-   "scope": "Renovation of an existing warehouse to develop a new building core and demise two future tenant spaces",
-   "gc_company": "Arco/Murray National Construction Company LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3441916",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101080289"
   },
   {
    "lead_id": "chi-101081172",
@@ -14365,9 +14242,9 @@
     {
      "type": "health_license_inspection",
      "dataset": "4ijn-s7e5",
-     "record_id": "2647222",
-     "date": "2026-11-24",
-     "detail": "License inspection, Fail"
+     "record_id": "2647564",
+     "date": "2026-12-03",
+     "detail": "License Re-Inspection inspection, Pass"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077882"
@@ -15188,33 +15065,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101086447"
-  },
-  {
-   "lead_id": "chi-101053141",
-   "city": "chicago",
-   "permit_id": "101053141",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2025-08-14",
-   "address": "401 W 111th St",
-   "address_key": "401 W 111TH ST",
-   "zip": null,
-   "valuation": 1045000,
-   "work_type": "Renovation",
-   "scope": "Alteration to existing building with change of occupancy classification from S-1 to b. Existing auto repair shop is being renovated to office to support CTA red line extension project. Renovation...",
-   "gc_company": "Gale Construction Company of Illinois",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3381058",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101053141"
   },
   {
    "lead_id": "chi-101080567",
@@ -16547,33 +16397,6 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101082339"
   },
   {
-   "lead_id": "chi-101085759",
-   "city": "chicago",
-   "permit_id": "101085759",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS",
-   "issue_date": "2026-07-14",
-   "address": "151 N Franklin St",
-   "address_key": "151 N FRANKLIN ST",
-   "zip": null,
-   "valuation": 850000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to existing 21st floor office space spec suite 2125. Work to include new non load bearing partitions, electrical, plumbing and mechanical work. B-business use)",
-   "gc_company": "Redmond Construction Corp.",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2640998",
-     "date": "2026-08-11",
-     "detail": "License inspection, Pass"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101085759"
-  },
-  {
    "lead_id": "chi-101087277",
    "city": "chicago",
    "permit_id": "101087277",
@@ -17220,33 +17043,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101065983"
-  },
-  {
-   "lead_id": "chi-101066745",
-   "city": "chicago",
-   "permit_id": "101066745",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
-   "issue_date": "2025-03-31",
-   "address": "2435 W Fargo Ave",
-   "address_key": "2435 W FARGO AVE",
-   "zip": null,
-   "valuation": 750000,
-   "work_type": "New construction",
-   "scope": "New 4-story, four (4) dwelling unit (R-2) building of type III-B construction w/ detached 2-car garage and one (1) outdoor parking space",
-   "gc_company": "Chitown Construction, LLC.",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "co_required",
-     "dataset": "ydr8-5enu",
-     "record_id": "3409293",
-     "date": null,
-     "detail": "Inspections (Certificate Of Occupancy Required)"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101066745"
   },
   {
    "lead_id": "chi-101074219",
@@ -17958,6 +17754,40 @@
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101090105"
   },
   {
+   "lead_id": "chi-101085085",
+   "city": "chicago",
+   "permit_id": "101085085",
+   "master_permit_id": null,
+   "stage": "Inspections Under Way",
+   "stage_source": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+   "issue_date": "2026-09-28",
+   "address": "3345 N Lincoln Ave",
+   "address_key": "3345 N LINCOLN AVE",
+   "zip": null,
+   "valuation": 690000,
+   "work_type": "Renovation",
+   "scope": "Alterations to existing first floor tenant space within existing two story building. Alterations include new kitchen and exhaust hood, restroom fixtures, interior partition walls, electrical,...",
+   "gc_company": "Thorndale Construction Company",
+   "site_contact": null,
+   "signals": [
+    {
+     "type": "co_required",
+     "dataset": "ydr8-5enu",
+     "record_id": "3453007",
+     "date": null,
+     "detail": "Inspections (Certificate Of Occupancy Required)"
+    },
+    {
+     "type": "health_license_inspection",
+     "dataset": "4ijn-s7e5",
+     "record_id": "2647545",
+     "date": "2026-12-02",
+     "detail": "License inspection, Not Ready"
+    }
+   ],
+   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101085085"
+  },
+  {
    "lead_id": "chi-101072100",
    "city": "chicago",
    "permit_id": "101072100",
@@ -18118,33 +17948,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101080818"
-  },
-  {
-   "lead_id": "chi-101083912",
-   "city": "chicago",
-   "permit_id": "101083912",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS",
-   "issue_date": "2026-08-17",
-   "address": "151 N Franklin St",
-   "address_key": "151 N FRANKLIN ST",
-   "zip": null,
-   "valuation": 612000,
-   "work_type": "Renovation",
-   "scope": "Structrual peer review included. Interior alterations to first floor lobby to replace an existing reception desk and add a new open-ceiling glass conference room enclosure on the mezzanine level....",
-   "gc_company": "Big Construction LLC",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2640998",
-     "date": "2026-08-11",
-     "detail": "License inspection, Pass"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101083912"
   },
   {
    "lead_id": "chi-101051736",
@@ -18334,33 +18137,6 @@
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101078421"
-  },
-  {
-   "lead_id": "chi-101083482",
-   "city": "chicago",
-   "permit_id": "101083482",
-   "master_permit_id": null,
-   "stage": "Inspections Under Way",
-   "stage_source": "INSPECTIONS",
-   "issue_date": "2026-06-03",
-   "address": "70 W Madison St",
-   "address_key": "70 W MADISON ST",
-   "zip": null,
-   "valuation": 600000,
-   "work_type": "Renovation",
-   "scope": "Interior alterations to approximately 7,200 square feet of office space on the 22 floor of commercial office building in the central business district. Current use is \"business\". proposed use is...",
-   "gc_company": "Development Solutions, Inc",
-   "site_contact": null,
-   "signals": [
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641335",
-     "date": "2026-08-18",
-     "detail": "License Re-Inspection inspection, Pass"
-    }
-   ],
-   "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101083482"
   },
   {
    "lead_id": "chi-101083605",
@@ -18983,8 +18759,8 @@
     {
      "type": "health_license_inspection",
      "dataset": "4ijn-s7e5",
-     "record_id": "2646641",
-     "date": "2026-11-12",
+     "record_id": "2647786",
+     "date": "2026-12-08",
      "detail": "License inspection, Pass"
     }
    ],
@@ -19283,13 +19059,6 @@
      "record_id": "3429076",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641233",
-     "date": "2026-08-13",
-     "detail": "License inspection, Not Ready"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101075208"
@@ -19344,13 +19113,6 @@
      "record_id": "3434833",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
-    },
-    {
-     "type": "health_license_inspection",
-     "dataset": "4ijn-s7e5",
-     "record_id": "2641129",
-     "date": "2026-08-13",
-     "detail": "License inspection, Pass"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101077601"
@@ -19567,6 +19329,13 @@
      "record_id": "3449216",
      "date": null,
      "detail": "Inspections (Certificate Of Occupancy Required)"
+    },
+    {
+     "type": "health_license_inspection",
+     "dataset": "4ijn-s7e5",
+     "record_id": "2647951",
+     "date": "2026-12-10",
+     "detail": "License inspection, Not Ready"
     }
    ],
    "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101083350"

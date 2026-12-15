@@ -2,73 +2,72 @@
  "source": {
   "name": "City of Austin, Issued Construction Permits",
   "url": "https://data.austintexas.gov/d/3syk-w9eu",
-  "rowsUpdatedAt": "2026-12-07T13:19:11+00:00",
-  "fetchedAt": "2026-12-08T00:43:28+00:00",
+  "rowsUpdatedAt": "2026-12-14T13:51:43+00:00",
+  "fetchedAt": "2026-12-15T08:53:09+00:00",
   "license": "Public Domain U.S. Government",
   "attribution": "City of Austin, Texas - data.austintexas.gov",
   "modified": "Filtered by ProofNotFluff: commercial building permits issued in the last 24 months, still Active, grouped into projects by the City's master permit, project valuation $500,000 or more (the largest valuation on its open building permits on the list, counted once; finaled, shell and garage permits do not count), with a business listed as general contractor; structures that are not buildings (carports, pergolas, canopies, enclosures, pools, EV chargers), parking garages, houses, duplexes and three-unit buildings, shell-only buildings, interior demolition, repairs, and roof, equipment, sign, elevator, site and exterior-only work left out; cleaning companies listed as contractor left out; only project-level and business fields kept.",
   "terms": "https://data.austintexas.gov/stories/s/ranj-cccq"
  },
  "window": {
-  "from": "2024-12-07",
-  "to": "2026-12-07"
+  "from": "2024-12-15",
+  "to": "2026-12-15"
  },
  "counts": {
-  "fetched": 8795,
-  "kept": 157,
+  "fetched": 8817,
+  "kept": 156,
   "excluded": {
-   "project valuation under $500,000": 1068,
-   "shell only, no finish work": 64,
-   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 164,
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 271,
-   "work class Interior Demo Non-Structural (interior demolition or repair)": 57,
-   "work class Demolition (interior demolition or repair)": 60,
-   "kept": 157,
-   "no open building permit in the window": 4166,
+   "project valuation under $500,000": 1060,
+   "kept": 156,
+   "work class Interior Demo Non-Structural (interior demolition or repair)": 54,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 284,
+   "shell only, no finish work": 69,
+   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 154,
+   "no open building permit in the window": 4189,
+   "work class Demolition (interior demolition or repair)": 55,
    "no business listed as general contractor": 4,
    "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 3,
    "parking garage": 4,
    "work class Repair (interior demolition or repair)": 2,
-   "house, duplex or three-unit building": 1,
    "second master permit of a development already listed": 1
   },
   "permitReasons": {
-   "kept": 1936,
-   "issued before the 24-month window": 520,
-   "shell only, no finish work": 144,
-   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 522,
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 358,
-   "work class Interior Demo Non-Structural (interior demolition or repair)": 57,
-   "work class Demolition (interior demolition or repair)": 61,
-   "permit closed (final, expired, withdrawn, void or cancelled)": 5103,
-   "parking garage": 57,
+   "kept": 1919,
+   "work class Interior Demo Non-Structural (interior demolition or repair)": 54,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 364,
+   "shell only, no finish work": 150,
+   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 495,
+   "issued before the 24-month window": 527,
+   "permit closed (final, expired, withdrawn, void or cancelled)": 5163,
+   "work class Demolition (interior demolition or repair)": 55,
+   "parking garage": 56,
    "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 24,
    "work class Repair (interior demolition or repair)": 2,
-   "house, duplex or three-unit building": 11
+   "house, duplex or three-unit building": 8
   },
   "keptByType": {
-   "Remodel or addition": 43,
-   "New construction": 106,
-   "Finish-out": 8
+   "Remodel or addition": 40,
+   "New construction": 107,
+   "Finish-out": 9
   },
   "byStage": {
-   "Work under way": 127,
-   "Permit issued": 29,
+   "Work under way": 128,
+   "Permit issued": 27,
    "Near finish": 1
   },
-  "keptCost": 7724538652,
-  "keptUnits": 8521,
+  "keptCost": 7692726481,
+  "keptUnits": 8177,
   "oddCosts": [
    18000001
   ],
-  "keptBuildings": 356,
+  "keptBuildings": 354,
   "topAreas": [
    [
     "78744",
-    20
+    21
    ],
    [
-    "78702",
+    "78701",
     11
    ],
    [
@@ -76,7 +75,7 @@
     11
    ],
    [
-    "78701",
+    "78702",
     10
    ],
    [
@@ -92,7 +91,7 @@
     7
    ],
    [
-    "78735",
+    "78758",
     7
    ]
   ],
@@ -118,9 +117,9 @@
     "cost": 255750000
    },
    {
-    "name": "Flintco LLC",
-    "projects": 4,
-    "cost": 190960759
+    "name": "JE Dunn Construction",
+    "projects": 3,
+    "cost": 1040735433
    },
    {
     "name": "Cadence McShane Construction Company",
@@ -131,6 +130,11 @@
     "name": "Joeris General Contractors",
     "projects": 3,
     "cost": 196687420
+   },
+   {
+    "name": "Flintco LLC",
+    "projects": 3,
+    "cost": 183400000
    },
    {
     "name": "Hensel Phelps Construction Co.",
@@ -151,17 +155,12 @@
     "name": "G Creek Inc.",
     "projects": 3,
     "cost": 14558020
-   },
-   {
-    "name": "Skybeck Construction, LLC",
-    "projects": 3,
-    "cost": 13965993
    }
   ],
   "nearFinish": 1,
   "builders": 105,
   "mapped": 137,
-  "geocoded": 55
+  "geocoded": 53
  },
  "projects": [
   {
@@ -440,7 +439,7 @@
    "communityArea": "78701",
    "district": "9",
    "status": "Active",
-   "milestone": "Permit issued",
+   "milestone": "Work under way",
    "buildings": 4,
    "buildingsFinal": 0,
    "gc": [
@@ -485,26 +484,6 @@
    "buildingsFinal": 0,
    "gc": [
     "Morgan PRL Construction LLC"
-   ],
-   "newThisWeek": false
-  },
-  {
-   "permit": "13256514",
-   "issued": "2024-12-10",
-   "type": "New construction",
-   "scope": "New Construction of a 5-Story Multi-Family Bldg Fire Area 3 also includes Sky Lounge - Phase 4 -107 Units and Phase 5 - 71 Units",
-   "units": 344,
-   "newUnits": 344,
-   "cost": 72000000,
-   "address": "1310 LBJ Way",
-   "communityArea": "78702",
-   "district": "3",
-   "status": "Active",
-   "milestone": "Work under way",
-   "buildings": 3,
-   "buildingsFinal": 0,
-   "gc": [
-    "Embrey Builders, LLC"
    ],
    "newThisWeek": false
   },
@@ -665,6 +644,26 @@
    "buildingsFinal": 0,
    "gc": [
     "Hoar Construction LLC"
+   ],
+   "newThisWeek": false
+  },
+  {
+   "permit": "13500054",
+   "issued": "2025-12-02",
+   "type": "New construction",
+   "scope": "Construction of a new 67619 SF two story elementary school (Building A)",
+   "units": null,
+   "newUnits": 0,
+   "cost": 47183562,
+   "address": "2206 Blue Meadow Dr",
+   "communityArea": "78744",
+   "district": "2",
+   "status": "Active",
+   "milestone": "Work under way",
+   "buildings": 4,
+   "buildingsFinal": 0,
+   "gc": [
+    "Hill & Wilkinson GC"
    ],
    "newThisWeek": false
   }

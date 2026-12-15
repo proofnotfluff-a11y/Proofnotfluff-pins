@@ -1,71 +1,94 @@
 {
  "product": "Chicago Restaurant Inspection Leads",
- "asOf": "2026-12-07",
- "asOfText": "Dec 7, 2026",
- "through": "2026-12-04",
- "throughText": "Dec 4, 2026",
+ "asOf": "2026-12-15",
+ "asOfText": "Dec 15, 2026",
+ "through": "2026-12-11",
+ "throughText": "Dec 11, 2026",
  "window": {
-  "from": "2026-11-05",
-  "to": "2026-12-04",
-  "newFrom": "2026-11-28",
-  "repeatFrom": "2026-09-06"
+  "from": "2026-11-12",
+  "to": "2026-12-11",
+  "newFrom": "2026-12-05",
+  "repeatFrom": "2026-09-13"
  },
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-08T00:44:09+00:00",
-  "rowsUpdatedAt": "2026-12-07T10:18:03+00:00",
+  "fetchedAt": "2026-12-15T08:53:35+00:00",
+  "rowsUpdatedAt": "2026-12-14T10:14:13+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
  "counts": {
-  "places": 194,
-  "flagged": 88,
-  "opening": 108,
+  "places": 235,
+  "flagged": 120,
+  "opening": 121,
   "repeat": 13,
-  "new": 38,
+  "new": 64,
   "byCat": {
-   "pests": 64,
-   "hood": 19,
-   "drain": 17,
-   "clean": 71
+   "pests": 81,
+   "hood": 27,
+   "drain": 18,
+   "clean": 90
   },
-  "flaggedFail": 67,
-  "openingPassed": 82,
+  "flaggedFail": 90,
+  "openingPassed": 86,
   "excluded": {
    "business name is a person's name": 1,
-   "school, day care, hospital, senior or mobile vendor": 32,
-   "the City's latest result is out of business or not located": 3
+   "school, day care, hospital, senior or mobile vendor": 28
   },
-  "rowsRead": 961,
-  "historyRead": 484,
+  "rowsRead": 998,
+  "historyRead": 519,
   "areas": [
+   [
+    "West Town",
+    16
+   ],
+   [
+    "Near West Side",
+    16
+   ],
+   [
+    "Logan Square",
+    11
+   ],
    [
     "Gage Park",
     10
    ],
    [
-    "Near West Side",
-    10
+    "Loop",
+    9
+   ],
+   [
+    "Humboldt Park",
+    8
+   ],
+   [
+    "Near North Side",
+    8
+   ],
+   [
+    "South Lawndale",
+    8
+   ],
+   [
+    "Irving Park",
+    8
    ],
    [
     "Lincoln Square",
-    8
-   ],
-   [
-    "Loop",
-    8
-   ],
-   [
-    "West Town",
     7
    ],
    [
-    "Brighton Park",
-    6
+    "Austin",
+    7
    ],
    [
-    "South Shore",
+    "Lower West Side",
+    7
+   ],
+   [
+    "Albany Park",
     6
    ],
    [
@@ -73,35 +96,7 @@
     6
    ],
    [
-    "Humboldt Park",
-    6
-   ],
-   [
-    "Austin",
-    6
-   ],
-   [
-    "West Ridge",
-    6
-   ],
-   [
-    "Lower West Side",
-    6
-   ],
-   [
-    "Logan Square",
-    6
-   ],
-   [
-    "Near North Side",
-    5
-   ],
-   [
-    "Albany Park",
-    5
-   ],
-   [
-    "Irving Park",
+    "Brighton Park",
     5
    ],
    [
@@ -109,11 +104,15 @@
     5
    ],
    [
-    "South Lawndale",
-    4
+    "South Shore",
+    5
    ],
    [
-    "Lincoln Park",
+    "West Ridge",
+    5
+   ],
+   [
+    "Rogers Park",
     4
    ],
    [
@@ -121,11 +120,27 @@
     4
    ],
    [
+    "Avondale",
+    4
+   ],
+   [
+    "North Park",
+    4
+   ],
+   [
     "North Lawndale",
     4
    ],
    [
-    "Edgewater",
+    "Clearing",
+    3
+   ],
+   [
+    "Auburn Gresham",
+    3
+   ],
+   [
+    "Belmont Cragin",
     3
    ],
    [
@@ -137,23 +152,7 @@
     3
    ],
    [
-    "Chicago Lawn",
-    3
-   ],
-   [
-    "Rogers Park",
-    3
-   ],
-   [
     "Norwood Park",
-    3
-   ],
-   [
-    "Hyde Park",
-    3
-   ],
-   [
-    "O'Hare",
     3
    ],
    [
@@ -161,39 +160,15 @@
     3
    ],
    [
-    "Avondale",
-    3
-   ],
-   [
-    "South Chicago",
+    "West Lawn",
     2
    ],
    [
-    "North Park",
+    "East Garfield Park",
     2
    ],
    [
-    "North Center",
-    2
-   ],
-   [
-    "East Side",
-    2
-   ],
-   [
-    "Beverly",
-    2
-   ],
-   [
-    "Garfield Ridge",
-    2
-   ],
-   [
-    "South Deering",
-    2
-   ],
-   [
-    "Clearing",
+    "Lincoln Park",
     2
    ],
    [
@@ -201,23 +176,79 @@
     2
    ],
    [
-    "Auburn Gresham",
+    "North Center",
     2
    ],
    [
-    "Ashburn",
-    2
-   ],
-   [
-    "Portage Park",
+    "McKinley Park",
     2
    ],
    [
     "Montclare",
-    1
+    2
+   ],
+   [
+    "Chicago Lawn",
+    2
+   ],
+   [
+    "Forest Glen",
+    2
+   ],
+   [
+    "Grand Boulevard",
+    2
+   ],
+   [
+    "Edgewater",
+    2
+   ],
+   [
+    "South Chicago",
+    2
    ],
    [
     "West Elsdon",
+    2
+   ],
+   [
+    "Beverly",
+    2
+   ],
+   [
+    "South Deering",
+    2
+   ],
+   [
+    "Garfield Ridge",
+    2
+   ],
+   [
+    "Morgan Park",
+    1
+   ],
+   [
+    "Fuller Park",
+    1
+   ],
+   [
+    "Roseland",
+    1
+   ],
+   [
+    "Dunning",
+    1
+   ],
+   [
+    "Greater Grand Crossing",
+    1
+   ],
+   [
+    "West Garfield Park",
+    1
+   ],
+   [
+    "East Side",
     1
    ],
    [
@@ -229,11 +260,11 @@
     1
    ],
    [
-    "Grand Boulevard",
+    "Hyde Park",
     1
    ],
    [
-    "Belmont Cragin",
+    "O'Hare",
     1
    ],
    [
@@ -241,27 +272,15 @@
     1
    ],
    [
-    "Forest Glen",
+    "Bridgeport",
     1
    ],
    [
-    "Roseland",
+    "Ashburn",
     1
    ],
    [
-    "Washington Park",
-    1
-   ],
-   [
-    "East Garfield Park",
-    1
-   ],
-   [
-    "West Garfield Park",
-    1
-   ],
-   [
-    "Woodlawn",
+    "Portage Park",
     1
    ]
   ]
@@ -296,34 +315,32 @@
   "flagged": [
    {
     "type": "Restaurant",
-    "area": "Brighton Park",
-    "date": "2026-12-03",
+    "area": "West Lawn",
+    "date": "2026-12-11",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Complaint",
+    "categories": [
+     "Grease trap and drains"
+    ]
+   },
+   {
+    "type": "Restaurant",
+    "area": "West Town",
+    "date": "2026-12-10",
+    "result": "Fail",
+    "inspectionType": "Complaint",
+    "categories": [
+     "Pests"
+    ]
+   },
+   {
+    "type": "Restaurant",
+    "area": "Morgan Park",
+    "date": "2026-12-10",
     "result": "Fail",
     "inspectionType": "Canvass",
     "categories": [
      "Pests",
-     "Cleaning"
-    ]
-   },
-   {
-    "type": "Restaurant",
-    "area": "South Chicago",
-    "date": "2026-12-02",
-    "result": "Pass w/ Conditions",
-    "inspectionType": "Complaint",
-    "categories": [
-     "Pests",
-     "Hood and exhaust"
-    ]
-   },
-   {
-    "type": "Restaurant",
-    "area": "Montclare",
-    "date": "2026-12-02",
-    "result": "Pass w/ Conditions",
-    "inspectionType": "Complaint Re-Inspection",
-    "categories": [
-     "Grease trap and drains",
      "Cleaning"
     ]
    }
@@ -331,22 +348,23 @@
   "repeat": [
    {
     "type": "Restaurant",
-    "area": "Lincoln Square",
-    "date": "2026-12-01",
+    "area": "Albany Park",
+    "date": "2026-12-08",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
     "categories": [
      "Pests",
      "Hood and exhaust",
+     "Grease trap and drains",
      "Cleaning"
     ]
    },
    {
     "type": "Restaurant",
-    "area": "Lincoln Square",
-    "date": "2026-12-01",
+    "area": "Chicago Lawn",
+    "date": "2026-12-08",
     "result": "Fail",
-    "inspectionType": "Short Form Complaint",
+    "inspectionType": "Complaint Re-Inspection",
     "categories": [
      "Pests",
      "Cleaning"
@@ -355,7 +373,7 @@
    {
     "type": "Restaurant",
     "area": "North Park",
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
     "categories": [
@@ -368,29 +386,29 @@
   ],
   "opening": [
    {
-    "name": "Hahn Liquors 2",
-    "address": "1355 W Devon Ave",
-    "area": "Edgewater",
+    "name": "S G Fuel",
+    "address": "7902-7908 S Ashland Ave",
+    "area": "Auburn Gresham",
+    "type": "Gas/Grocery Store",
+    "date": "2026-12-11",
+    "result": "Pass",
+    "inspectionType": "License"
+   },
+   {
+    "name": "Ducap",
+    "address": "333 W Wolf Point Plz",
+    "area": "Near North Side",
+    "type": "Restaurant",
+    "date": "2026-12-10",
+    "result": "Pass",
+    "inspectionType": "License Re-Inspection"
+   },
+   {
+    "name": "Golden Lotus",
+    "address": "5022 W Lawrence Ave",
+    "area": "Jefferson Park",
     "type": "Grocery Store",
-    "date": "2026-12-03",
-    "result": "Pass",
-    "inspectionType": "License"
-   },
-   {
-    "name": "Tropical Smoothie Cafe",
-    "address": "2508 W Cermak Rd",
-    "area": "South Lawndale",
-    "type": "Restaurant",
-    "date": "2026-12-03",
-    "result": "Pass",
-    "inspectionType": "License"
-   },
-   {
-    "name": "Masala Bowl",
-    "address": "3166-3168 N Clark St",
-    "area": "Lake View",
-    "type": "Restaurant",
-    "date": "2026-12-02",
+    "date": "2026-12-10",
     "result": "Pass",
     "inspectionType": "License"
    }

@@ -1,7 +1,7 @@
 {
  "started_at": "2026-10-17T18:19:43Z",
- "cash": 0.8384,
- "realized_pnl": -93.314,
+ "cash": 31.4994,
+ "realized_pnl": -72.653,
  "cohort": {
   "picked_at": "2026-12-13T13:12:08Z",
   "wallets": [
@@ -218,9 +218,9 @@
   }
  },
  "last_seen": {
-  "0xf0318c32136c2db7fec88b84869aee6a1106c80c": 1797313643,
+  "0xf0318c32136c2db7fec88b84869aee6a1106c80c": 1797393882,
   "0xcdcccd0f2d86e450d973da415ad2430e5cc7935a": 1794133384,
-  "0x4f1d5ae26fc31472966e951af3183308736d8de2": 1797324782,
+  "0x4f1d5ae26fc31472966e951af3183308736d8de2": 1797400304,
   "0x7c37b52eb226bcb9411375ec48b0169663fb6aeb": 1792261183,
   "0x924379a79c64b77ad5816ad362122a5f6228658e": 1793448003,
   "0x63cf8544631c31e9fcea0b02141dd24d01d6e4d0": 1792261183,
@@ -251,19 +251,19 @@
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1796238199,
   "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f": 1794662732,
   "0x684baa57c338c2549aec0aa3f034f695d72a8409": 1795895690,
-  "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563": 1797327795,
+  "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563": 1797399663,
   "0xa2cd4ccda9a1f95949df7a3355c4c2daa0642ba0": 1796121657,
   "0x7c75be8139d0e333e7c8c2e17b53575ef0804d1d": 1794742390,
   "0x4e72c22cd76f9973a48aedfd79feeaacc8b7ffb9": 1794662812,
   "0xa38a455bbdd4b68486548b7e19da99903f4f821d": 1794662321,
   "0x2e7bf3e7b8ba0351b737897197fd5cc34fbfbd8c": 1794087810,
-  "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797328695,
+  "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797400316,
   "0x62d56a93516db0181f7cdea919191ec07fa43d4f": 1794694576,
   "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826": 1796502112,
-  "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98": 1797328722,
+  "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98": 1797400271,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796493692,
   "0x2ecb3055976168e95676dc12c10e2000e2d9ecb8": 1795827583,
-  "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08": 1797328680,
+  "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08": 1797400156,
   "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c": 1797103048,
   "0x9703676286b93c2eca71ca96e8757104519a69c2": 1797112639,
   "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748": 1797088129,
@@ -272,8 +272,8 @@
   "0x87a71804212f1ebbecaa486f269e961c4d408cea": 1796483219,
   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30": 1797106723,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1797111532,
-  "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": 1797328442,
-  "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": 1797307494,
+  "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": 1797393990,
+  "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": 1797394136,
   "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1796541384,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1797084766,
   "0xdc41c39b95453c943174f369926018f6963bdd7e": 1797112766,
@@ -306,8 +306,8 @@
    "shares": 17.8182,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.395,
-   "value": 7.0382
+   "last_price": 0.375,
+   "value": 6.6818
   },
   "66525581428615379722785141552215127605605884303864880542181853788943488083291": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -321,8 +321,8 @@
    "shares": 5.1042,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.9185,
-   "value": 4.6882
+   "last_price": 0.9135,
+   "value": 4.6627
   },
   "86244383967682722276671267649138716350905219852788359298490648253439988317095": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -396,8 +396,8 @@
    "shares": 5.4204,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.915,
-   "value": 4.9597
+   "last_price": 0.9185,
+   "value": 4.9786
   },
   "75380520575699614146969771004200063966336258265950378178665003767694841394115": {
    "leader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -426,8 +426,8 @@
    "shares": 9.703,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.0545,
-   "value": 0.5288
+   "last_price": 0.0525,
+   "value": 0.5094
   },
   "14751936626058551916885010650555189965585566527102309901960110741008241893896": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -456,8 +456,8 @@
    "shares": 1.6023,
    "cost": 1.3636,
    "fee_in": 0.0273,
-   "last_price": 0.896,
-   "value": 1.4357
+   "last_price": 0.949,
+   "value": 1.5206
   },
   "14129207197856251304282387420047895552816939607518553843760339455740847052837": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -471,8 +471,8 @@
    "shares": 7.2059,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.74,
-   "value": 5.3324
+   "last_price": 0.745,
+   "value": 5.3684
   },
   "106315214733524668532958147533018185276513692312241040969430995133679793870998": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -501,8 +501,8 @@
    "shares": 5.2045,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.7445,
-   "value": 3.8748
+   "last_price": 0.7785,
+   "value": 4.0517
   },
   "68091399488696827885455394610729982636267181280880038194003261528839863543534": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -516,8 +516,8 @@
    "shares": 7.2165,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.8355,
-   "value": 6.0294
+   "last_price": 0.8285,
+   "value": 5.9789
   },
   "36482444891053126047532756210642726582101813282564872776001779846993676486682": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -531,8 +531,8 @@
    "shares": 8.2353,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.565,
-   "value": 4.6529
+   "last_price": 0.505,
+   "value": 4.1588
   },
   "108940382439115011847429549202497903609327017930484498906365156082965866053858": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -546,8 +546,8 @@
    "shares": 6.5772,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.665,
-   "value": 4.3738
+   "last_price": 0.66,
+   "value": 4.341
   },
   "77847456790744611248581890376156097528831058460185687791233927335960029343200": {
    "leader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
@@ -609,36 +609,6 @@
    "last_price": 0.355,
    "value": 1.3388
   },
-  "112608343808647571854098179058753196976154232417479588463603075231518357267148": {
-   "leader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-   "condition_id": "0xc1ae1e4d8498729edce1d75a84f462f79407f3530f902ddc9490b0b775b6d2b5",
-   "title": "Will Adelaide United FC vs. Brisbane Roar FC end in a draw?",
-   "outcome": "No",
-   "outcome_index": 1,
-   "opened_at": "2026-12-15T09:59:26Z",
-   "leader_price": 0.73,
-   "entry_price": 0.725,
-   "shares": 6.7586,
-   "cost": 5.0,
-   "fee_in": 0.1,
-   "last_price": 0.725,
-   "value": 4.9
-  },
-  "693489220141974355453654509872386482423741323870819234294273242559523323905": {
-   "leader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-   "condition_id": "0x01888040cecfef805ac369e07f47996842000000000000000000000000000000",
-   "title": "Nonthaburi 4: Mitsuki Wei Kang Leong vs Pawit Sornlaksup",
-   "outcome": "Pawit Sornlaksup",
-   "outcome_index": 1,
-   "opened_at": "2026-12-15T09:59:27Z",
-   "leader_price": 0.4350154807,
-   "entry_price": 0.205,
-   "shares": 23.9024,
-   "cost": 5.0,
-   "fee_in": 0.1,
-   "last_price": 0.195,
-   "value": 4.661
-  },
   "569404649230226209840169903281720100920419665892779734054990645781074018304": {
    "leader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
    "condition_id": "0x014245884584263564cfab15753f08b705000000000000000000000000000000",
@@ -651,8 +621,8 @@
    "shares": 6.125,
    "cost": 5.0,
    "fee_in": 0.1,
-   "last_price": 0.79,
-   "value": 4.8388
+   "last_price": 0.785,
+   "value": 4.8081
   }
  },
  "closed": [
@@ -3675,12 +3645,52 @@
    "fee_out": 0.0,
    "pnl": -5.0,
    "reason": "resolved"
+  },
+  {
+   "leader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+   "condition_id": "0xc1ae1e4d8498729edce1d75a84f462f79407f3530f902ddc9490b0b775b6d2b5",
+   "title": "Will Adelaide United FC vs. Brisbane Roar FC end in a draw?",
+   "outcome": "No",
+   "outcome_index": 1,
+   "opened_at": "2026-12-15T09:59:26Z",
+   "leader_price": 0.73,
+   "entry_price": 0.725,
+   "shares": 6.7586,
+   "cost": 5.0,
+   "fee_in": 0.1,
+   "last_price": 0.725,
+   "value": 4.9,
+   "closed_at": "2026-12-16T05:52:35Z",
+   "exit_price": 1.0,
+   "fee_out": 0.0,
+   "pnl": 1.7586,
+   "reason": "resolved"
+  },
+  {
+   "leader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+   "condition_id": "0x01888040cecfef805ac369e07f47996842000000000000000000000000000000",
+   "title": "Nonthaburi 4: Mitsuki Wei Kang Leong vs Pawit Sornlaksup",
+   "outcome": "Pawit Sornlaksup",
+   "outcome_index": 1,
+   "opened_at": "2026-12-15T09:59:27Z",
+   "leader_price": 0.4350154807,
+   "entry_price": 0.205,
+   "shares": 23.9024,
+   "cost": 5.0,
+   "fee_in": 0.1,
+   "last_price": 0.195,
+   "value": 4.661,
+   "closed_at": "2026-12-16T05:52:35Z",
+   "exit_price": 1.0,
+   "fee_out": 0.0,
+   "pnl": 18.9024,
+   "reason": "resolved"
   }
  ],
  "signals": {
   "buy": 175,
   "sell": 13,
-  "skipped": 116347,
+  "skipped": 116577,
   "fallback_price": 142
  },
  "errors": 0

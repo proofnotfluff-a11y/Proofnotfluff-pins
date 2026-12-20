@@ -1,6 +1,6 @@
 {
  "schema": "pnf.studio.outliers.v1",
- "read": "2026-12-14",
+ "read": "2026-12-20",
  "rules": {
   "ratio": 5.0,
   "min_views": 100000,
@@ -13,44 +13,44 @@
   {
    "id": "UCYMQLrbOUA94BWrlrSJn9yw",
    "label": "Jobber",
-   "shorts": 43,
-   "typical": 281
+   "shorts": 44,
+   "typical": 274.0
   },
   {
    "id": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
    "label": "Roofing Insights",
-   "shorts": 28,
-   "typical": 21245.0
+   "shorts": 30,
+   "typical": 9129.5
   },
   {
    "id": "UCVSuWJ-9UlN2DELnWClctxw",
    "label": "Phlash Consulting",
    "shorts": 49,
-   "typical": 64
+   "typical": 40
   },
   {
    "id": "UCoynaiW7H1L2uwIcgggowhw",
    "label": "Profitable Tradie",
-   "shorts": 45,
-   "typical": 327
+   "shorts": 46,
+   "typical": 481.0
   },
   {
    "id": "UCB3jUEyCLRbCw7QED0vnXYg",
    "label": "Electrician U",
    "shorts": 22,
-   "typical": 57435.0
+   "typical": 57681.5
   },
   {
    "id": "UCeO2QdRNK3y6Srm8SpFaeTw",
    "label": "Hook Agency",
-   "shorts": 48,
-   "typical": 926.5
+   "shorts": 47,
+   "typical": 918
   },
   {
    "id": "UChFahjDeMBV67DSXiF5pwBA",
    "label": "UpFlip",
    "shorts": 39,
-   "typical": 11476
+   "typical": 11993
   },
   {
    "id": "UChxfA97D5XdOD4WWwHYrMAQ",
@@ -62,25 +62,25 @@
    "id": "UCgwFAX01m1tT0XyqU19WGtw",
    "label": "ServiceTitan",
    "shorts": 35,
-   "typical": 67
+   "typical": 57
   },
   {
    "id": "UCmA0PaDYqW2J2tJR56Mk91A",
    "label": "Housecall Pro",
-   "shorts": 37,
-   "typical": 142
+   "shorts": 38,
+   "typical": 113.5
   },
   {
    "id": "UCSeHRgbV1EjTORq19mucyPA",
    "label": "FieldPulse",
    "shorts": 36,
-   "typical": 123.0
+   "typical": 123.5
   },
   {
    "id": "UCKvoXMUzddggvUgmyfYPaIw",
    "label": "Thryv",
    "shorts": 30,
-   "typical": 204.5
+   "typical": 206.0
   },
   {
    "id": "UC4KeHlORpKFJCk0Nhi_lnzg",
@@ -98,79 +98,79 @@
    "id": "UCUynOuMTPXvUrTpcFWQ_qDA",
    "label": "a plumbing shop owner's pricing channel",
    "shorts": 44,
-   "typical": 15108.5
+   "typical": 14034.5
   },
   {
    "id": "UCGIMKh92vaL0_Yc0u4GYhHA",
    "label": "a plumbing education channel",
-   "shorts": 43,
-   "typical": 1576
+   "shorts": 45,
+   "typical": 1290
   },
   {
    "id": "UCGXHeIVzjBLRTjyXfXN4p9Q",
    "label": "a remodeling contractor's channel",
    "shorts": 8,
-   "typical": 277.0
+   "typical": 279.0
   },
   {
    "id": "UCRIZT8d_FUUKfygm1ogbTsA",
    "label": "a one-person contractor marketing channel",
    "shorts": 44,
-   "typical": 22.0
+   "typical": 31.0
   },
   {
    "id": "UCrvchO1h6lWZAuGaa1LqX9Q",
    "label": "a business advice clips channel",
-   "shorts": 12,
-   "typical": 634.5
+   "shorts": 29,
+   "typical": 118
   },
   {
    "id": "UCYwm9DYcHEG0X5DEzzv5Qjw",
    "label": "a home service growth coach's channel",
    "shorts": 35,
-   "typical": 478
+   "typical": 507
   },
   {
    "id": "UCvzwdmGkt6E4TaCfthyQMrw",
    "label": "an electrician business channel",
    "shorts": 46,
-   "typical": 244.0
+   "typical": 240.5
   },
   {
    "id": "UCHdJzcy6XBDlTv9nbh9s3Vw",
    "label": "a home service operator's channel",
-   "shorts": 37,
-   "typical": 339
+   "shorts": 36,
+   "typical": 369.5
   },
   {
    "id": "UCodFV43mCggDyZSWLrUD4Jg",
    "label": "a trades business channel",
    "shorts": 21,
-   "typical": 795
+   "typical": 798
   },
   {
    "id": "UCA3YRULpppE2JvtaBUJlVZw",
    "label": "a trades business buying channel",
    "shorts": 39,
-   "typical": 462
+   "typical": 849
   },
   {
    "id": "UC0Fh1HN4RvOw2hMk9n5PysA",
    "label": "a plumbing business podcast channel",
    "shorts": 49,
-   "typical": 209
+   "typical": 178
   },
   {
    "id": "UCLB2elyHgxdWZay0zYc9jNA",
    "label": "a lawn care business owner's channel",
    "shorts": 30,
-   "typical": 3628.0
+   "typical": 3155.0
   },
   {
    "id": "UCxAIrYmaxjGZScjWdllN3pQ",
    "label": "a contractor systems coach's channel",
    "shorts": 23,
-   "typical": 46
+   "typical": 47
   },
   {
    "id": "UCdsV5ErIXGyir4ffLGq0tCA",
@@ -181,7 +181,7 @@
   {
    "id": "UCiz21FXLOV65NTgiUfJsxTg",
    "label": "an HVAC channel",
-   "shorts": 3,
+   "shorts": 5,
    "typical": null
   },
   {
@@ -193,59 +193,59 @@
   {
    "id": "UCRyMCZtwf9sgBNOKcF-FNig",
    "label": "a pest control business channel",
-   "shorts": 21,
-   "typical": 218
+   "shorts": 23,
+   "typical": 238
   },
   {
    "id": "UCFagrk8cFSKz79daDQ_iXHg",
    "label": "a service industry coach's channel",
    "shorts": 50,
-   "typical": 256.5
+   "typical": 268.5
   },
   {
    "id": "UC86r4_wMGU5M1-dVovjxf1w",
    "label": "a construction business coach's channel",
-   "shorts": 30,
-   "typical": 698.5
+   "shorts": 37,
+   "typical": 181
   },
   {
    "id": "UChddEJbMlV6PO6lQKY_8rQw",
    "label": "a trades marketer's channel",
    "shorts": 16,
-   "typical": 168.0
+   "typical": 170.0
   },
   {
    "id": "UCLtaueIndi5-8Gr0o8fTpxg",
    "label": "a plumbing marketer's channel",
-   "shorts": 47,
-   "typical": 124
+   "shorts": 48,
+   "typical": 101.0
   }
  ],
  "outliers": [
   {
-   "video": "a3p3n8xnyfs",
-   "channel": "UCm9fXry7htKfeD-BKXpjyGg",
-   "title": "Still can't believe they're allowed to sell this \ud83d\ude33",
-   "published": "2026-12-01",
-   "seconds": 35,
-   "views": 1071279,
-   "typical": 2330,
-   "ratio": 459.8,
+   "video": "RMXJdolZRYQ",
+   "channel": "UCXqHM2fKAIJ23FaLalj8VtA",
+   "title": "How to make leaf torpedo 3000",
+   "published": "2026-12-14",
+   "seconds": 152,
+   "views": 355271,
+   "typical": 2549,
+   "ratio": 139.4,
    "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/a3p3n8xnyfs",
+   "url": "https://www.youtube.com/shorts/RMXJdolZRYQ",
    "new_channel": true
   },
   {
-   "video": "GWuaeIx49jI",
-   "channel": "UCAL7oQEN2f2w8DSJTQisCMQ",
-   "title": "Lets hire my first employee #shorts",
-   "published": "2026-09-28",
-   "seconds": 91,
-   "views": 8100433,
-   "typical": 68629,
-   "ratio": 118.0,
+   "video": "ZJ9-XgS4gnA",
+   "channel": "UCXqHM2fKAIJ23FaLalj8VtA",
+   "title": "Ever notice winter mode on your blower",
+   "published": "2026-12-13",
+   "seconds": 40,
+   "views": 348626,
+   "typical": 2549,
+   "ratio": 136.8,
    "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/GWuaeIx49jI",
+   "url": "https://www.youtube.com/shorts/ZJ9-XgS4gnA",
    "new_channel": true
   },
   {
@@ -254,49 +254,11 @@
    "title": "65-Year-Olds Walking 30 Floors Up: Bricklayers Never Quit",
    "published": "2026-10-14",
    "seconds": 29,
-   "views": 172429,
-   "typical": 3410.0,
-   "ratio": 50.6,
+   "views": 172446,
+   "typical": 2900.5,
+   "ratio": 59.5,
    "label": "not yet labeled",
    "url": "https://www.youtube.com/shorts/IEUzqnxBRDk",
-   "new_channel": true
-  },
-  {
-   "video": "zR9ftgz2HYE",
-   "channel": "UCAL7oQEN2f2w8DSJTQisCMQ",
-   "title": "My client HIT my truck #fyp #viral #shorts #pressure washing",
-   "published": "2026-08-07",
-   "seconds": 62,
-   "views": 2239759,
-   "typical": 68629,
-   "ratio": 32.6,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/zR9ftgz2HYE",
-   "new_channel": true
-  },
-  {
-   "video": "czyzEEuP4b8",
-   "channel": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
-   "title": "Stairs DESTROYED After Contractor Says He Wasn't Paid",
-   "published": "2026-11-12",
-   "seconds": 103,
-   "views": 645644,
-   "typical": 21245.0,
-   "ratio": 30.4,
-   "label": "Roofing Insights",
-   "url": "https://www.youtube.com/shorts/czyzEEuP4b8"
-  },
-  {
-   "video": "QSQZYl4DtS0",
-   "channel": "UCKe3cwdfTQ0l0HO7olAFv9A",
-   "title": "How You Started a Business Cleaning Oil Stains Off Driveways",
-   "published": "2026-12-12",
-   "seconds": 53,
-   "views": 374311,
-   "typical": 17311.5,
-   "ratio": 21.6,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/QSQZYl4DtS0",
    "new_channel": true
   },
   {
@@ -305,11 +267,61 @@
    "title": "He Says They Never Paid\u2026 So the Dumpster Came Back FULL \ud83d\ude33 #shorts",
    "published": "2026-11-27",
    "seconds": 81,
-   "views": 396389,
-   "typical": 21245.0,
-   "ratio": 18.7,
+   "views": 406299,
+   "typical": 9129.5,
+   "ratio": 44.5,
    "label": "Roofing Insights",
    "url": "https://www.youtube.com/shorts/7ZPigOjwspA"
+  },
+  {
+   "video": "WAjllc67yho",
+   "channel": "UCKe3cwdfTQ0l0HO7olAFv9A",
+   "title": "How You Started a Pool Business With One Green Pool",
+   "published": "2026-12-18",
+   "seconds": 75,
+   "views": 647366,
+   "typical": 26510.0,
+   "ratio": 24.4,
+   "label": "not yet labeled",
+   "url": "https://www.youtube.com/shorts/WAjllc67yho",
+   "new_channel": true
+  },
+  {
+   "video": "QSQZYl4DtS0",
+   "channel": "UCKe3cwdfTQ0l0HO7olAFv9A",
+   "title": "How You Started a Business Cleaning Oil Stains Off Driveways",
+   "published": "2026-12-12",
+   "seconds": 53,
+   "views": 557257,
+   "typical": 26510.0,
+   "ratio": 21.0,
+   "label": "not yet labeled",
+   "url": "https://www.youtube.com/shorts/QSQZYl4DtS0",
+   "new_channel": true
+  },
+  {
+   "video": "bdjWpOKbIo4",
+   "channel": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
+   "title": "They Say He Blocked the Only Road\u2026 Then Said Get a HELICOPTER \ud83d\ude33 #shorts",
+   "published": "2026-12-13",
+   "seconds": 104,
+   "views": 145853,
+   "typical": 9129.5,
+   "ratio": 16.0,
+   "label": "Roofing Insights",
+   "url": "https://www.youtube.com/shorts/bdjWpOKbIo4"
+  },
+  {
+   "video": "TcYD85pohZw",
+   "channel": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
+   "title": "They Left a Car on His Lot\u2026 So He FENCED It In \ud83d\ude33 #shorts",
+   "published": "2026-12-05",
+   "seconds": 85,
+   "views": 141852,
+   "typical": 9129.5,
+   "ratio": 15.5,
+   "label": "Roofing Insights",
+   "url": "https://www.youtube.com/shorts/TcYD85pohZw"
   },
   {
    "video": "SRr5hGqA2rA",
@@ -317,24 +329,47 @@
    "title": "Charge for the outcome of your work, not the labor.",
    "published": "2026-12-09",
    "seconds": 40,
-   "views": 185542,
-   "typical": 15108.5,
-   "ratio": 12.3,
+   "views": 197097,
+   "typical": 14034.5,
+   "ratio": 14.0,
    "label": "a plumbing shop owner's pricing channel",
    "url": "https://www.youtube.com/shorts/SRr5hGqA2rA"
   },
   {
-   "video": "6etcJV-NJn4",
-   "channel": "UCAL7oQEN2f2w8DSJTQisCMQ",
-   "title": "I Make More Money Than My Teachers Hanging Christmas Lights \ud83c\udf84 Here\u2019s How",
-   "published": "2026-12-10",
-   "seconds": 76,
-   "views": 703032,
-   "typical": 68629,
-   "ratio": 10.2,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/6etcJV-NJn4",
-   "new_channel": true
+   "video": "kC02x7WWFgs",
+   "channel": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
+   "title": "She Came Home From Work\u2026 And Her Entire Driveway Was GONE \ud83d\ude33 #shorts",
+   "published": "2026-12-04",
+   "seconds": 74,
+   "views": 111916,
+   "typical": 9129.5,
+   "ratio": 12.3,
+   "label": "Roofing Insights",
+   "url": "https://www.youtube.com/shorts/kC02x7WWFgs"
+  },
+  {
+   "video": "8WkS3fgCDho",
+   "channel": "UCUynOuMTPXvUrTpcFWQ_qDA",
+   "title": "I buy all my guys the nicest tools, for these three reasons.",
+   "published": "2026-12-05",
+   "seconds": 29,
+   "views": 106092,
+   "typical": 14034.5,
+   "ratio": 7.6,
+   "label": "a plumbing shop owner's pricing channel",
+   "url": "https://www.youtube.com/shorts/8WkS3fgCDho"
+  },
+  {
+   "video": "RRRujPs1vFQ",
+   "channel": "UCB3jUEyCLRbCw7QED0vnXYg",
+   "title": "You're Using Tic Tracers Wrong!",
+   "published": "2026-03-20",
+   "seconds": 60,
+   "views": 389656,
+   "typical": 57681.5,
+   "ratio": 6.8,
+   "label": "Electrician U",
+   "url": "https://www.youtube.com/shorts/RRRujPs1vFQ"
   },
   {
    "video": "emsW-SALLp4",
@@ -342,63 +377,36 @@
    "title": "How You Started a Car Rental Business With Your Own Car",
    "published": "2026-12-03",
    "seconds": 52,
-   "views": 156410,
-   "typical": 17311.5,
-   "ratio": 9.0,
+   "views": 171927,
+   "typical": 26510.0,
+   "ratio": 6.5,
    "label": "not yet labeled",
    "url": "https://www.youtube.com/shorts/emsW-SALLp4",
    "new_channel": true
   },
   {
-   "video": "LN-oo8mjynM",
-   "channel": "UCpB02lGa35VodFweVAEQN9g",
-   "title": "Waste Glass bottles \u0938\u0947 \u092c\u0928\u093e\u090f\u0902 \u0915\u092e\u093e\u0908 \u0915\u093e \u0928\u092f\u093e \u091c\u0930\u093f\u092f\u093e!",
-   "published": "2026-11-24",
-   "seconds": 68,
-   "views": 315725,
-   "typical": 36196,
-   "ratio": 8.7,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/LN-oo8mjynM",
-   "new_channel": true
+   "video": "OyJgZZBaLSY",
+   "channel": "UCB3jUEyCLRbCw7QED0vnXYg",
+   "title": "Why We Dont Use Red Heads On MC",
+   "published": "2026-03-25",
+   "seconds": 153,
+   "views": 347363,
+   "typical": 57681.5,
+   "ratio": 6.0,
+   "label": "Electrician U",
+   "url": "https://www.youtube.com/shorts/OyJgZZBaLSY"
   },
   {
-   "video": "FlNUan_tndQ",
-   "channel": "UCpB02lGa35VodFweVAEQN9g",
-   "title": "How to Start Spice Business with \u20b950,000 | Low Investment High Profit Business Ideas 2026",
-   "published": "2026-11-01",
-   "seconds": 72,
-   "views": 309912,
-   "typical": 36196,
-   "ratio": 8.6,
+   "video": "-1yFk3AfZgU",
+   "channel": "UCKe3cwdfTQ0l0HO7olAFv9A",
+   "title": "How You Started a Car Detailing Business With One Spilled Milkshake",
+   "published": "2026-12-18",
+   "seconds": 79,
+   "views": 154108,
+   "typical": 26510.0,
+   "ratio": 5.8,
    "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/FlNUan_tndQ",
-   "new_channel": true
-  },
-  {
-   "video": "jjpl24RraDg",
-   "channel": "UCpB02lGa35VodFweVAEQN9g",
-   "title": "Business \u0936\u0941\u0930\u0942 \u0915\u0930\u0928\u093e \u0939\u0948? \u092f\u0947 4 Markets \u0926\u0947\u0916\u094b!",
-   "published": "2026-11-04",
-   "seconds": 69,
-   "views": 292899,
-   "typical": 36196,
-   "ratio": 8.1,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/jjpl24RraDg",
-   "new_channel": true
-  },
-  {
-   "video": "eeIxRtSo-bU",
-   "channel": "UCpB02lGa35VodFweVAEQN9g",
-   "title": "Can You Earn \u20b94 Lakh/Month Selling Pani Puri? | Untold Business Model",
-   "published": "2026-12-03",
-   "seconds": 106,
-   "views": 279721,
-   "typical": 36196,
-   "ratio": 7.7,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/eeIxRtSo-bU",
+   "url": "https://www.youtube.com/shorts/-1yFk3AfZgU",
    "new_channel": true
   },
   {
@@ -407,85 +415,11 @@
    "title": "How You Started a Mowing Business With One Overgrown Yard",
    "published": "2026-12-12",
    "seconds": 52,
-   "views": 123292,
-   "typical": 17311.5,
-   "ratio": 7.1,
+   "views": 134580,
+   "typical": 26510.0,
+   "ratio": 5.1,
    "label": "not yet labeled",
    "url": "https://www.youtube.com/shorts/WdO2GwiOB7M",
-   "new_channel": true
-  },
-  {
-   "video": "RRRujPs1vFQ",
-   "channel": "UCB3jUEyCLRbCw7QED0vnXYg",
-   "title": "You're Using Tic Tracers Wrong!",
-   "published": "2026-03-20",
-   "seconds": 60,
-   "views": 389368,
-   "typical": 57435.0,
-   "ratio": 6.8,
-   "label": "Electrician U",
-   "url": "https://www.youtube.com/shorts/RRRujPs1vFQ"
-  },
-  {
-   "video": "OyJgZZBaLSY",
-   "channel": "UCB3jUEyCLRbCw7QED0vnXYg",
-   "title": "Why We Dont Use Red Heads On MC",
-   "published": "2026-03-25",
-   "seconds": 153,
-   "views": 345106,
-   "typical": 57435.0,
-   "ratio": 6.0,
-   "label": "Electrician U",
-   "url": "https://www.youtube.com/shorts/OyJgZZBaLSY"
-  },
-  {
-   "video": "Y72Y8r62u1A",
-   "channel": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
-   "title": "When A Customer Claims The Job Was Too Fast To Be Good #contractor #homeowner #construction",
-   "published": "2026-11-13",
-   "seconds": 106,
-   "views": 124406,
-   "typical": 21245.0,
-   "ratio": 5.9,
-   "label": "Roofing Insights",
-   "url": "https://www.youtube.com/shorts/Y72Y8r62u1A"
-  },
-  {
-   "video": "TLxbyvvAFlM",
-   "channel": "UCpB02lGa35VodFweVAEQN9g",
-   "title": "A Unique Business Idea Nobody Talks About! #business",
-   "published": "2026-12-01",
-   "seconds": 117,
-   "views": 204619,
-   "typical": 36196,
-   "ratio": 5.7,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/TLxbyvvAFlM",
-   "new_channel": true
-  },
-  {
-   "video": "TcYD85pohZw",
-   "channel": "UCnmkHtZ2BKVutgi2Ogk9RIQ",
-   "title": "They Left a Car on His Lot\u2026 So He FENCED It In \ud83d\ude33 #shorts",
-   "published": "2026-12-05",
-   "seconds": 85,
-   "views": 116585,
-   "typical": 21245.0,
-   "ratio": 5.5,
-   "label": "Roofing Insights",
-   "url": "https://www.youtube.com/shorts/TcYD85pohZw"
-  },
-  {
-   "video": "mfE1FCtypSQ",
-   "channel": "UCpB02lGa35VodFweVAEQN9g",
-   "title": "\u0915\u0930\u094b\u0921\u093c\u094b\u0902 \u0915\u0940 Refinery \u0928\u0939\u0940\u0902, \u0905\u092a\u0928\u093e Engine Oil Brand \u0936\u0941\u0930\u0942 \u0915\u0930\u0947\u0902!",
-   "published": "2026-11-06",
-   "seconds": 77,
-   "views": 190437,
-   "typical": 36196,
-   "ratio": 5.3,
-   "label": "not yet labeled",
-   "url": "https://www.youtube.com/shorts/mfE1FCtypSQ",
    "new_channel": true
   }
  ],
@@ -494,7 +428,7 @@
    "id": "UC7Brbx3SMBG76YjafqvMwHA",
    "label": "not yet labeled",
    "shorts": 49,
-   "typical": 1170,
+   "typical": 1271,
    "queries": [
     "AI for contractors",
     "missed calls contractor",
@@ -503,16 +437,52 @@
    "outliers": 0
   },
   {
+   "id": "UCpcsn26O2UYQooaTXwZyvKw",
+   "label": "not yet labeled",
+   "shorts": 36,
+   "typical": 190.5,
+   "queries": [
+    "cleaning business owner tips",
+    "hvac business owner tips",
+    "pest control business owner"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UC-KsEJpT6vJTPOCcnNq68JQ",
+   "label": "not yet labeled",
+   "shorts": 49,
+   "typical": 1107,
+   "queries": [
+    "home service business owner",
+    "landscaping business owner",
+    "roofing business owner"
+   ],
+   "outliers": 0
+  },
+  {
    "id": "UC1tow2GrlUU3aPx6cUZHqjQ",
    "label": "not yet labeled",
    "shorts": 46,
-   "typical": 1280.0,
+   "typical": 1289.0,
    "queries": [
     "home service business owner",
     "pest control business owner",
     "roofing business owner"
    ],
    "outliers": 0
+  },
+  {
+   "id": "UCKe3cwdfTQ0l0HO7olAFv9A",
+   "label": "not yet labeled",
+   "shorts": 50,
+   "typical": 26510.0,
+   "queries": [
+    "garage door business",
+    "landscaping business owner",
+    "pressure washing business"
+   ],
+   "outliers": 5
   },
   {
    "id": "UCxSPVQhZhYoR1yKFRrWgIew",
@@ -529,7 +499,7 @@
    "id": "UCzcRZ738vAXs3p1PxkFT4pQ",
    "label": "not yet labeled",
    "shorts": 48,
-   "typical": 138.0,
+   "typical": 131.5,
    "queries": [
     "after hours calls plumbing business",
     "speed to lead home services"
@@ -540,7 +510,7 @@
    "id": "UCnkuBnrHf8W8NjmRduMgyWg",
    "label": "not yet labeled",
    "shorts": 50,
-   "typical": 2098.0,
+   "typical": 2110.0,
    "queries": [
     "electrician business owner",
     "hvac business owner tips"
@@ -548,32 +518,10 @@
    "outliers": 0
   },
   {
-   "id": "UCJjVMCWyGKLC24sYNo8sCaA",
-   "label": "not yet labeled",
-   "shorts": 49,
-   "typical": 61,
-   "queries": [
-    "hvac business owner tips",
-    "plumbing business pricing"
-   ],
-   "outliers": 0
-  },
-  {
-   "id": "UCpcsn26O2UYQooaTXwZyvKw",
-   "label": "not yet labeled",
-   "shorts": 36,
-   "typical": 301.5,
-   "queries": [
-    "hvac business owner tips",
-    "pest control business owner"
-   ],
-   "outliers": 0
-  },
-  {
    "id": "UCO6Ab8NlDEp3GE97giyyzrA",
    "label": "not yet labeled",
-   "shorts": 48,
-   "typical": 214.0,
+   "shorts": 47,
+   "typical": 176,
    "queries": [
     "home service business owner",
     "speed to lead home services"
@@ -581,21 +529,10 @@
    "outliers": 0
   },
   {
-   "id": "UChYAqtN4Hr9oLhDbJqk3kPQ",
-   "label": "not yet labeled",
-   "shorts": 14,
-   "typical": 1947.5,
-   "queries": [
-    "plumber business owner",
-    "plumbing business pricing"
-   ],
-   "outliers": 0
-  },
-  {
    "id": "UC0U50x_UsfUyMlizmywz6YA",
    "label": "not yet labeled",
    "shorts": 50,
-   "typical": 3410.0,
+   "typical": 2900.5,
    "queries": [
     "plumber business owner",
     "plumbing business pricing"
@@ -606,7 +543,7 @@
    "id": "UCqOIbfGIvDWhJWu38KcYQOQ",
    "label": "not yet labeled",
    "shorts": 43,
-   "typical": 1142,
+   "typical": 1172,
    "queries": [
     "plumber business owner",
     "plumbing business pricing"
@@ -617,21 +554,10 @@
    "id": "UCZNE99pUFbUjz2XsdT2r7Mw",
    "label": "not yet labeled",
    "shorts": 49,
-   "typical": 1083,
+   "typical": 350,
    "queries": [
     "contractor pricing mistakes",
     "plumbing business pricing"
-   ],
-   "outliers": 0
-  },
-  {
-   "id": "UCo7lH3xS8x9S-PIO-XiIOAA",
-   "label": "not yet labeled",
-   "shorts": 47,
-   "typical": 1228,
-   "queries": [
-    "pressure washing business",
-    "roofing business owner"
    ],
    "outliers": 0
   },
@@ -647,56 +573,34 @@
    "outliers": 0
   },
   {
-   "id": "UC-KsEJpT6vJTPOCcnNq68JQ",
+   "id": "UC6aOxG9sMEY13nVs40kWCTw",
    "label": "not yet labeled",
    "shorts": 49,
-   "typical": 1200,
-   "queries": [
-    "landscaping business owner",
-    "roofing business owner"
-   ],
-   "outliers": 0
-  },
-  {
-   "id": "UCm9fXry7htKfeD-BKXpjyGg",
-   "label": "not yet labeled",
-   "shorts": 45,
-   "typical": 2330,
+   "typical": 30,
    "queries": [
     "home service business owner",
-    "pressure washing business"
-   ],
-   "outliers": 1
-  },
-  {
-   "id": "UC0bxtUahjN8cY1_htz79Edw",
-   "label": "not yet labeled",
-   "shorts": 49,
-   "typical": 220,
-   "queries": [
-    "electrician business owner",
-    "home service business owner"
+    "trades business owner"
    ],
    "outliers": 0
   },
   {
-   "id": "UC-_TPGuf5b7Gw0LElcHEZWg",
-   "label": "not yet labeled",
-   "shorts": 25,
-   "typical": 1129,
-   "queries": [
-    "home service business owner",
-    "plumber business owner"
-   ],
-   "outliers": 0
-  },
-  {
-   "id": "UCZuYys_UBVDwEY1ChvEz_SA",
+   "id": "UChYAqtN4Hr9oLhDbJqk3kPQ",
    "label": "not yet labeled",
    "shorts": 20,
-   "typical": 101.0,
+   "typical": 2069.5,
    "queries": [
-    "pest control business owner",
+    "plumber business owner",
+    "trades business owner"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCVNcPXN8hEuoqup-qBudfMA",
+   "label": "not yet labeled",
+   "shorts": 48,
+   "typical": 1340.5,
+   "queries": [
+    "electrician business owner",
     "plumber business owner"
    ],
    "outliers": 0
@@ -705,7 +609,7 @@
    "id": "UCnNr6CN2Y2Y1B5eYAAxL1iQ",
    "label": "not yet labeled",
    "shorts": 50,
-   "typical": 465.0,
+   "typical": 383.5,
    "queries": [
     "pest control business owner",
     "plumber business owner"
@@ -716,51 +620,18 @@
    "id": "UCXqHM2fKAIJ23FaLalj8VtA",
    "label": "not yet labeled",
    "shorts": 49,
-   "typical": 2956,
+   "typical": 2549,
    "queries": [
     "electrician business owner",
     "landscaping business owner"
    ],
-   "outliers": 0
-  },
-  {
-   "id": "UCAL7oQEN2f2w8DSJTQisCMQ",
-   "label": "not yet labeled",
-   "shorts": 45,
-   "typical": 68629,
-   "queries": [
-    "garage door business",
-    "pressure washing business"
-   ],
-   "outliers": 3
-  },
-  {
-   "id": "UCKe3cwdfTQ0l0HO7olAFv9A",
-   "label": "not yet labeled",
-   "shorts": 50,
-   "typical": 17311.5,
-   "queries": [
-    "garage door business",
-    "pressure washing business"
-   ],
-   "outliers": 3
-  },
-  {
-   "id": "UCpB02lGa35VodFweVAEQN9g",
-   "label": "not yet labeled",
-   "shorts": 41,
-   "typical": 36196,
-   "queries": [
-    "pressure washing business",
-    "trades business owner"
-   ],
-   "outliers": 6
+   "outliers": 2
   },
   {
    "id": "UCsLraLZv6rlAe6sJDFFYWXQ",
    "label": "not yet labeled",
-   "shorts": 14,
-   "typical": 93.0,
+   "shorts": 15,
+   "typical": 73,
    "queries": [
     "missed calls contractor"
    ],
@@ -770,7 +641,7 @@
    "id": "UCGD20BYhAmnIrZ0tykqvSbQ",
    "label": "not yet labeled",
    "shorts": 29,
-   "typical": 1009,
+   "typical": 1011,
    "queries": [
     "missed calls contractor"
    ],
@@ -780,7 +651,7 @@
    "id": "UCwQTR0pLE0QKG8mCB1bLfDg",
    "label": "not yet labeled",
    "shorts": 49,
-   "typical": 19,
+   "typical": 25,
    "queries": [
     "missed calls contractor"
    ],
@@ -789,18 +660,8 @@
   {
    "id": "UC9rvAW_D6kD4KwsMWMoB39g",
    "label": "not yet labeled",
-   "shorts": 19,
-   "typical": 19,
-   "queries": [
-    "missed calls contractor"
-   ],
-   "outliers": 0
-  },
-  {
-   "id": "UCdFlexRLM-k0ob0XuWWDmIg",
-   "label": "not yet labeled",
-   "shorts": 1,
-   "typical": null,
+   "shorts": 20,
+   "typical": 18.5,
    "queries": [
     "missed calls contractor"
    ],
@@ -810,17 +671,17 @@
    "id": "UCqkRPbCnD7DHDHDs5ZftaZw",
    "label": "not yet labeled",
    "shorts": 10,
-   "typical": 474.5,
+   "typical": 475.0,
    "queries": [
     "missed calls contractor"
    ],
    "outliers": 0
   },
   {
-   "id": "UCKM4kpyAG1ZboTsx-tLSxpg",
+   "id": "UCkNZUex-NLCCpUGI5jeXYxQ",
    "label": "not yet labeled",
-   "shorts": 22,
-   "typical": 514.0,
+   "shorts": 34,
+   "typical": 1088.0,
    "queries": [
     "missed calls contractor"
    ],
@@ -830,7 +691,7 @@
    "id": "UCE2A--eJGIwo_ACWJFZzp6g",
    "label": "not yet labeled",
    "shorts": 50,
-   "typical": 375.0,
+   "typical": 1009.5,
    "queries": [
     "missed calls contractor"
    ],
@@ -857,10 +718,30 @@
    "outliers": 0
   },
   {
-   "id": "UC_VAHrJFAnuOOg9Wp1hnK1g",
+   "id": "UCoKGIGMJHDMRG4_WKWeTNjg",
    "label": "not yet labeled",
    "shorts": 25,
-   "typical": 32,
+   "typical": 1,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UC_VAHrJFAnuOOg9Wp1hnK1g",
+   "label": "not yet labeled",
+   "shorts": 27,
+   "typical": 30,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCKM4kpyAG1ZboTsx-tLSxpg",
+   "label": "not yet labeled",
+   "shorts": 27,
+   "typical": 55,
    "queries": [
     "missed calls contractor"
    ],
@@ -871,6 +752,16 @@
    "label": "not yet labeled",
    "shorts": 17,
    "typical": 10,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCs-DEEtHCivy_z1J0_IPTGg",
+   "label": "not yet labeled",
+   "shorts": 50,
+   "typical": 5.5,
    "queries": [
     "missed calls contractor"
    ],
@@ -889,18 +780,28 @@
   {
    "id": "UC20sww1UYvHuSj6uqmZCzXg",
    "label": "not yet labeled",
-   "shorts": 47,
-   "typical": 33,
+   "shorts": 50,
+   "typical": 36.5,
    "queries": [
     "missed calls contractor"
    ],
    "outliers": 0
   },
   {
-   "id": "UC1Sy2d1c0aVEDvnG36UH48w",
+   "id": "UCCNd4d6Kz9KDytkAE-QPYPg",
    "label": "not yet labeled",
-   "shorts": 7,
-   "typical": null,
+   "shorts": 43,
+   "typical": 0,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCZJxrOh0gbTaTZdKv8hke0A",
+   "label": "not yet labeled",
+   "shorts": 31,
+   "typical": 17,
    "queries": [
     "missed calls contractor"
    ],
@@ -910,7 +811,37 @@
    "id": "UCOZcEZIj1kFqMUwPgQEWMyA",
    "label": "not yet labeled",
    "shorts": 50,
-   "typical": 207.0,
+   "typical": 151.5,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCUuKuFvOaoRRkg-XBF1MZ7g",
+   "label": "not yet labeled",
+   "shorts": 49,
+   "typical": 2,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCEFcj-18atNTZDVAVjez09g",
+   "label": "not yet labeled",
+   "shorts": 19,
+   "typical": 10,
+   "queries": [
+    "missed calls contractor"
+   ],
+   "outliers": 0
+  },
+  {
+   "id": "UCZlkfeLTu6ieV8cIuDiG5-A",
+   "label": "not yet labeled",
+   "shorts": 9,
+   "typical": 36,
    "queries": [
     "missed calls contractor"
    ],

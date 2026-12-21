@@ -2,72 +2,76 @@
  "source": {
   "name": "City of Austin, Issued Construction Permits",
   "url": "https://data.austintexas.gov/d/3syk-w9eu",
-  "rowsUpdatedAt": "2026-12-14T13:51:43+00:00",
-  "fetchedAt": "2026-12-15T08:53:09+00:00",
+  "rowsUpdatedAt": "2026-12-21T13:19:47+00:00",
+  "fetchedAt": "2026-12-21T20:23:57+00:00",
   "license": "Public Domain U.S. Government",
   "attribution": "City of Austin, Texas - data.austintexas.gov",
   "modified": "Filtered by ProofNotFluff: commercial building permits issued in the last 24 months, still Active, grouped into projects by the City's master permit, project valuation $500,000 or more (the largest valuation on its open building permits on the list, counted once; finaled, shell and garage permits do not count), with a business listed as general contractor; structures that are not buildings (carports, pergolas, canopies, enclosures, pools, EV chargers), parking garages, houses, duplexes and three-unit buildings, shell-only buildings, interior demolition, repairs, and roof, equipment, sign, elevator, site and exterior-only work left out; cleaning companies listed as contractor left out; only project-level and business fields kept.",
   "terms": "https://data.austintexas.gov/stories/s/ranj-cccq"
  },
  "window": {
-  "from": "2024-12-15",
-  "to": "2026-12-15"
+  "from": "2024-12-21",
+  "to": "2026-12-21"
  },
  "counts": {
-  "fetched": 8817,
-  "kept": 156,
+  "fetched": 8806,
+  "kept": 159,
   "excluded": {
-   "project valuation under $500,000": 1060,
-   "kept": 156,
+   "project valuation under $500,000": 1051,
+   "kept": 159,
    "work class Interior Demo Non-Structural (interior demolition or repair)": 54,
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 284,
-   "shell only, no finish work": 69,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 277,
+   "no open building permit in the window": 4179,
    "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 154,
-   "no open building permit in the window": 4189,
+   "shell only, no finish work": 64,
    "work class Demolition (interior demolition or repair)": 55,
    "no business listed as general contractor": 4,
-   "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 3,
+   "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 1,
    "parking garage": 4,
    "work class Repair (interior demolition or repair)": 2,
    "second master permit of a development already listed": 1
   },
   "permitReasons": {
-   "kept": 1919,
+   "kept": 1914,
+   "parking garage": 57,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 369,
    "work class Interior Demo Non-Structural (interior demolition or repair)": 54,
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 364,
-   "shell only, no finish work": 150,
-   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 495,
-   "issued before the 24-month window": 527,
-   "permit closed (final, expired, withdrawn, void or cancelled)": 5163,
+   "permit closed (final, expired, withdrawn, void or cancelled)": 5164,
+   "issued before the 24-month window": 531,
+   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 489,
+   "shell only, no finish work": 143,
    "work class Demolition (interior demolition or repair)": 55,
-   "parking garage": 56,
-   "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 24,
+   "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 20,
    "work class Repair (interior demolition or repair)": 2,
    "house, duplex or three-unit building": 8
   },
   "keptByType": {
    "Remodel or addition": 40,
-   "New construction": 107,
-   "Finish-out": 9
+   "New construction": 111,
+   "Finish-out": 8
   },
   "byStage": {
-   "Work under way": 128,
-   "Permit issued": 27,
+   "Work under way": 130,
+   "Permit issued": 28,
    "Near finish": 1
   },
-  "keptCost": 7692726481,
-  "keptUnits": 8177,
+  "keptCost": 7683382661,
+  "keptUnits": 8514,
   "oddCosts": [
    18000001
   ],
-  "keptBuildings": 354,
+  "keptBuildings": 360,
   "topAreas": [
    [
     "78744",
-    21
+    22
    ],
    [
     "78701",
+    11
+   ],
+   [
+    "78702",
     11
    ],
    [
@@ -75,12 +79,12 @@
     11
    ],
    [
-    "78702",
-    10
-   ],
-   [
     "78704",
     9
+   ],
+   [
+    "78758",
+    8
    ],
    [
     "78753",
@@ -89,32 +93,33 @@
    [
     "78724",
     7
-   ],
-   [
-    "78758",
-    7
    ]
   ],
   "topGCs": [
+   {
+    "name": "OHT Construction LLC",
+    "projects": 6,
+    "cost": 207428623
+   },
    {
     "name": "Turner Construction",
     "projects": 5,
     "cost": 1567000001
    },
    {
-    "name": "Rogers-O'Brien Construction Co. Ltd",
-    "projects": 5,
-    "cost": 197965058
-   },
-   {
-    "name": "OHT Construction LLC",
-    "projects": 5,
-    "cost": 154428623
-   },
-   {
     "name": "Swinerton Builders Inc.",
     "projects": 4,
     "cost": 255750000
+   },
+   {
+    "name": "Rogers-O'Brien Construction Co. Ltd",
+    "projects": 4,
+    "cost": 127001238
+   },
+   {
+    "name": "Journeyman Construction",
+    "projects": 4,
+    "cost": 59518000
    },
    {
     "name": "JE Dunn Construction",
@@ -147,20 +152,15 @@
     "cost": 89628562
    },
    {
-    "name": "Journeyman Construction",
-    "projects": 3,
-    "cost": 58518000
-   },
-   {
     "name": "G Creek Inc.",
     "projects": 3,
     "cost": 14558020
    }
   ],
   "nearFinish": 1,
-  "builders": 105,
-  "mapped": 137,
-  "geocoded": 53
+  "builders": 107,
+  "mapped": 140,
+  "geocoded": 55
  },
  "projects": [
   {
@@ -488,26 +488,6 @@
    "newThisWeek": false
   },
   {
-   "permit": "13439037",
-   "issued": "2025-04-01",
-   "type": "Finish-out",
-   "scope": "First Time Finish Out for Central Health - 2nd Floor - Phase B...",
-   "units": null,
-   "newUnits": 0,
-   "cost": 70963820,
-   "address": "1000 E 41st St Bldg B",
-   "communityArea": "78751",
-   "district": "9",
-   "status": "Active",
-   "milestone": "Work under way",
-   "buildings": 4,
-   "buildingsFinal": 0,
-   "gc": [
-    "Rogers-O'Brien Construction Co. Ltd"
-   ],
-   "newThisWeek": false
-  },
-  {
    "permit": "13458105",
    "issued": "2025-10-08",
    "type": "New construction",
@@ -588,6 +568,26 @@
    "newThisWeek": false
   },
   {
+   "permit": "12945137",
+   "issued": "2026-12-16",
+   "type": "New construction",
+   "scope": "New Construction of a 7-Story Multi-Family Bldg (30722 SF)",
+   "units": 33,
+   "newUnits": 33,
+   "cost": 53000000,
+   "address": "2701 Gault Ln",
+   "communityArea": "78758",
+   "district": "7",
+   "status": "Active",
+   "milestone": "Work under way",
+   "buildings": 1,
+   "buildingsFinal": 0,
+   "gc": [
+    "OHT Construction LLC"
+   ],
+   "newThisWeek": true
+  },
+  {
    "permit": "13617546",
    "issued": "2026-08-19",
    "type": "New construction",
@@ -599,7 +599,7 @@
    "communityArea": "78758",
    "district": "4",
    "status": "Active",
-   "milestone": "Permit issued",
+   "milestone": "Work under way",
    "buildings": 1,
    "buildingsFinal": 0,
    "gc": [

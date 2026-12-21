@@ -2,40 +2,44 @@
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "rowsUpdatedAt": "2026-12-14T10:14:13+00:00",
-  "fetchedAt": "2026-12-15T08:53:35+00:00",
+  "rowsUpdatedAt": "2026-12-20T10:05:43+00:00",
+  "fetchedAt": "2026-12-21T20:24:17+00:00",
   "modified": "Filtered by ProofNotFluff: food inspections of the last 7 days at licensed food businesses (schools, day care, hospitals, senior meal sites and mobile vendors left out) that failed with pest violations, failed or passed with conditions with hood, grease or grease trap violations, had a license (pre-opening) inspection, or failed twice in 30 days. Violation notes are read only to set category labels; inspector notes are not republished. Business-level fields only.",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
  },
  "window": {
-  "from": "2026-12-08",
-  "to": "2026-12-15"
+  "from": "2026-12-14",
+  "to": "2026-12-21"
  },
  "counts": {
-  "fetched": 998,
-  "kept": 53,
+  "fetched": 1091,
+  "kept": 47,
   "segments": {
-   "pests": 10,
-   "hoodGrease": 7,
-   "newOpening": 40,
-   "repeatFail": 2
+   "pests": 6,
+   "hoodGrease": 2,
+   "newOpening": 44,
+   "repeatFail": 1
   },
   "excluded": {
-   "no lead segment (passed, or no buyer-relevant violation)": 44,
-   "institution or mobile vendor": 11
+   "no lead segment (passed, or no buyer-relevant violation)": 53,
+   "institution or mobile vendor": 68
   },
-  "licensePlaces": 29,
+  "licensePlaces": 34,
   "areas": [
    [
-    "Near North Side",
-    8
+    "Loop",
+    7
    ],
    [
     "Near West Side",
-    8
+    5
    ],
    [
-    "Avondale",
+    "Near North Side",
+    4
+   ],
+   [
+    "Rogers Park",
     3
    ],
    [
@@ -43,27 +47,23 @@
     3
    ],
    [
-    "Clearing",
+    "Uptown",
     2
    ],
    [
-    "West Lawn",
+    "Austin",
     2
    ],
    [
-    "Gage Park",
+    "Logan Square",
     2
    ],
    [
-    "West Town",
+    "Garfield Ridge",
     2
    ],
    [
-    "South Lawndale",
-    2
-   ],
-   [
-    "Loop",
+    "North Lawndale",
     2
    ]
   ]
@@ -71,137 +71,75 @@
  "segments": {
   "pests": [
    {
-    "business": "Home of the Hoagy,Inc",
-    "address": "1316 W 111th St",
-    "communityArea": "Morgan Park",
-    "facilityType": "Restaurant",
+    "business": "Steep Theatre Company",
+    "address": "1044 W Berwyn Ave",
+    "communityArea": "Edgewater",
+    "facilityType": "Liquor",
     "result": "Fail",
-    "inspectionType": "Canvass",
-    "date": "2026-12-10",
+    "inspectionType": "License",
+    "date": "2026-12-17",
     "categories": [
      "Pests"
     ]
    },
    {
-    "business": "Gilda",
-    "address": "1421 W Chicago Ave",
-    "communityArea": "West Town",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Complaint",
-    "date": "2026-12-10",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Walgreens #259",
-    "address": "3358 N Western Ave",
-    "communityArea": "North Center",
-    "facilityType": "Grocery Store",
-    "result": "Fail",
-    "inspectionType": "Complaint",
-    "date": "2026-12-09",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "Izalco, Inc.",
-    "address": "4377 W 26th St",
-    "communityArea": "South Lawndale",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Canvass",
-    "date": "2026-12-09",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "Giant",
-    "address": "3209 W Armitage Ave",
-    "communityArea": "Logan Square",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Canvass",
-    "date": "2026-12-09",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "El Pollo Bravo Inc.",
-    "address": "4105 W 26th St",
-    "communityArea": "South Lawndale",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Complaint",
-    "date": "2026-12-09",
-    "categories": [
-     "Cleaning and sanitation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Pho 891 Vietnamese Kitchen",
-    "address": "2916 W Irving Park Rd",
-    "communityArea": "Irving Park",
+    "business": "Sheridan Social",
+    "address": "6606 N Sheridan Rd",
+    "communityArea": "Rogers Park",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "License",
-    "date": "2026-12-08",
+    "date": "2026-12-17",
     "categories": [
-     "Cleaning and sanitation",
-     "Pests",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "New Banpojung, Inc.",
-    "address": "3450 W Foster Ave",
-    "communityArea": "North Park",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-12-08",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease buildup",
-     "Hood and ventilation",
      "Pests"
     ]
    },
    {
-    "business": "LA Coco Restaurant",
-    "address": "3808 W Lawrence Ave",
-    "communityArea": "Albany Park",
-    "facilityType": "Restaurant",
+    "business": "Lincoln Park Food & Liquors",
+    "address": "2427 N Clark St",
+    "communityArea": "Lincoln Park",
+    "facilityType": "Grocery Store",
     "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-12-08",
+    "inspectionType": "License",
+    "date": "2026-12-15",
     "categories": [
      "Cleaning and sanitation",
-     "Grease buildup",
-     "Grease trap",
-     "Pests",
-     "Plumbing"
+     "Pests"
     ]
    },
    {
-    "business": "Huck Finn Donuts",
-    "address": "3414 S Archer Ave",
-    "communityArea": "McKinley Park",
+    "business": "Lincoln Park Food & Liquors",
+    "address": "2427 N Clark St",
+    "communityArea": "Lincoln Park",
+    "facilityType": "Grocery Store",
+    "result": "Fail",
+    "inspectionType": "License",
+    "date": "2026-12-15",
+    "categories": [
+     "Cleaning and sanitation",
+     "Pests"
+    ]
+   },
+   {
+    "business": "Mac Arthur's",
+    "address": "5412 W Madison St",
+    "communityArea": "Austin",
     "facilityType": "Restaurant",
     "result": "Fail",
-    "inspectionType": "Canvass",
-    "date": "2026-12-08",
+    "inspectionType": "Short Form Complaint",
+    "date": "2026-12-14",
+    "categories": [
+     "Pests"
+    ]
+   },
+   {
+    "business": "Americas Food Court",
+    "address": "1537 W Roosevelt Rd",
+    "communityArea": "Near West Side",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "License",
+    "date": "2026-12-14",
     "categories": [
      "Cleaning and sanitation",
      "Pests"
@@ -210,129 +148,108 @@
   ],
   "hoodGrease": [
    {
-    "business": "El Taco Encebollado",
-    "address": "6530-6532 S Pulaski Rd",
-    "communityArea": "West Lawn",
+    "business": "Moon Bowl",
+    "address": "2255 W Taylor St",
+    "communityArea": "Near West Side",
     "facilityType": "Restaurant",
     "result": "Pass w/ Conditions",
-    "inspectionType": "Suspected Food Poisoning",
-    "date": "2026-12-11",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease trap",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "Los Altos de Jalisco Taqueria",
-    "address": "2548 W 59th St",
-    "communityArea": "Gage Park",
-    "facilityType": "Restaurant",
-    "result": "Fail",
     "inspectionType": "License",
-    "date": "2026-12-10",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease trap",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "Valhalla",
-    "address": "2020 W Division St",
-    "communityArea": "West Town",
-    "facilityType": "Restaurant",
-    "result": "Pass w/ Conditions",
-    "inspectionType": "Canvass",
-    "date": "2026-12-08",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease buildup",
-     "Pests"
-    ]
-   },
-   {
-    "business": "New Banpojung, Inc.",
-    "address": "3450 W Foster Ave",
-    "communityArea": "North Park",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-12-08",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease buildup",
-     "Hood and ventilation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "MR Pollo - Lawrence",
-    "address": "4477 W Lawrence Ave",
-    "communityArea": "Irving Park",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-12-08",
-    "categories": [
-     "Grease trap",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "MR D's Shish-Kabobs",
-    "address": "6656 W Diversey Ave",
-    "communityArea": "Montclare",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Complaint",
-    "date": "2026-12-08",
+    "date": "2026-12-17",
     "categories": [
      "Cleaning and sanitation",
      "Hood and ventilation"
     ]
    },
    {
-    "business": "LA Coco Restaurant",
-    "address": "3808 W Lawrence Ave",
-    "communityArea": "Albany Park",
+    "business": "Chengdu Impression Sichuan Cuisine",
+    "address": "1300 N Milwaukee Ave",
+    "communityArea": "West Town",
     "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-12-08",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Canvass",
+    "date": "2026-12-14",
     "categories": [
      "Cleaning and sanitation",
      "Grease buildup",
-     "Grease trap",
-     "Pests",
      "Plumbing"
     ]
    }
   ],
   "newOpening": [
    {
-    "business": "Taqueria Los 3 Carnales",
-    "address": "6216 W 63rd St",
-    "communityArea": "Clearing",
+    "business": "Molino Los Hermanos",
+    "address": "4666-4668 N Broadway",
+    "communityArea": "Uptown",
     "facilityType": "Restaurant",
-    "result": "Fail",
+    "result": "Pass",
     "inspectionType": "License",
-    "date": "2026-12-11",
+    "date": "2026-12-18",
+    "categories": []
+   },
+   {
+    "business": "Molino Los Hermanos",
+    "address": "4666-4668 N Broadway",
+    "communityArea": "Uptown",
+    "facilityType": "Restaurant",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-18",
+    "categories": []
+   },
+   {
+    "business": "U.S Urban Market",
+    "address": "6016 W North Ave",
+    "communityArea": "Austin",
+    "facilityType": "Grocery Store",
+    "result": "Pass",
+    "inspectionType": "License",
+    "date": "2026-12-17",
     "categories": [
-     "Cleaning and sanitation"
+     "Plumbing"
     ]
    },
    {
-    "business": "S G Fuel",
-    "address": "7902-7908 S Ashland Ave",
-    "communityArea": "Auburn Gresham",
-    "facilityType": "Gas/Grocery Store",
-    "result": "Pass",
+    "business": "Steep Theatre Company",
+    "address": "1044 W Berwyn Ave",
+    "communityArea": "Edgewater",
+    "facilityType": "Liquor",
+    "result": "Fail",
     "inspectionType": "License",
-    "date": "2026-12-11",
+    "date": "2026-12-17",
     "categories": [
-     "Cleaning and sanitation",
-     "Plumbing"
+     "Pests"
+    ]
+   },
+   {
+    "business": "Sheridan Social",
+    "address": "6606 N Sheridan Rd",
+    "communityArea": "Rogers Park",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "License",
+    "date": "2026-12-17",
+    "categories": []
+   },
+   {
+    "business": "Sheridan Social",
+    "address": "6606 N Sheridan Rd",
+    "communityArea": "Rogers Park",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "License",
+    "date": "2026-12-17",
+    "categories": []
+   },
+   {
+    "business": "Sheridan Social",
+    "address": "6606 N Sheridan Rd",
+    "communityArea": "Rogers Park",
+    "facilityType": "Restaurant",
+    "result": "Fail",
+    "inspectionType": "License",
+    "date": "2026-12-17",
+    "categories": [
+     "Pests"
     ]
    },
    {
@@ -340,112 +257,41 @@
     "address": "1060 W Division St",
     "communityArea": "Near North Side",
     "facilityType": "Restaurant",
-    "result": "Not Ready",
-    "inspectionType": "License",
-    "date": "2026-12-10",
-    "categories": []
-   },
-   {
-    "business": "Los Altos de Jalisco Taqueria",
-    "address": "2548 W 59th St",
-    "communityArea": "Gage Park",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "License",
-    "date": "2026-12-10",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease trap",
-     "Plumbing"
-    ]
-   },
-   {
-    "business": "Kohinoor Bar and Grill",
-    "address": "1450 W Webster Ave",
-    "communityArea": "Lincoln Park",
-    "facilityType": "Restaurant",
-    "result": "Pass",
-    "inspectionType": "License Re-Inspection",
-    "date": "2026-12-10",
-    "categories": [
-     "Cleaning and sanitation"
-    ]
-   },
-   {
-    "business": "Golden Lotus",
-    "address": "5022 W Lawrence Ave",
-    "communityArea": "Jefferson Park",
-    "facilityType": "Grocery Store",
     "result": "Pass",
     "inspectionType": "License",
-    "date": "2026-12-10",
+    "date": "2026-12-17",
     "categories": []
    },
    {
-    "business": "Ducap",
-    "address": "333 W Wolf Point Plz",
+    "business": "Proximo Padel",
+    "address": "1060 W Division St",
     "communityArea": "Near North Side",
     "facilityType": "Restaurant",
     "result": "Pass",
-    "inspectionType": "License Re-Inspection",
-    "date": "2026-12-10",
+    "inspectionType": "License",
+    "date": "2026-12-17",
     "categories": []
    },
    {
-    "business": "Ducap",
-    "address": "333 W Wolf Point Plz",
-    "communityArea": "Near North Side",
+    "business": "Poke Poke",
+    "address": "1109 E 55th St",
+    "communityArea": "Hyde Park",
     "facilityType": "Restaurant",
     "result": "Pass",
-    "inspectionType": "License Re-Inspection",
-    "date": "2026-12-10",
-    "categories": []
-   },
-   {
-    "business": "Ducap",
-    "address": "333 W Wolf Point Plz",
-    "communityArea": "Near North Side",
-    "facilityType": "Restaurant",
-    "result": "Pass",
-    "inspectionType": "License Re-Inspection",
-    "date": "2026-12-10",
-    "categories": []
-   },
-   {
-    "business": "Ducap",
-    "address": "333 W Wolf Point Plz",
-    "communityArea": "Near North Side",
-    "facilityType": "Restaurant",
-    "result": "Pass",
-    "inspectionType": "License Re-Inspection",
-    "date": "2026-12-10",
+    "inspectionType": "License",
+    "date": "2026-12-17",
     "categories": []
    }
   ],
   "repeatFail": [
    {
-    "business": "New Banpojung, Inc.",
-    "address": "3450 W Foster Ave",
-    "communityArea": "North Park",
+    "business": "Acanto",
+    "address": "18 S Michigan Ave",
+    "communityArea": "Loop",
     "facilityType": "Restaurant",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
-    "date": "2026-12-08",
-    "categories": [
-     "Cleaning and sanitation",
-     "Grease buildup",
-     "Hood and ventilation",
-     "Pests"
-    ]
-   },
-   {
-    "business": "Little Caesar Enterprises, Inc.",
-    "address": "2906 W 63rd St",
-    "communityArea": "Chicago Lawn",
-    "facilityType": "Restaurant",
-    "result": "Fail",
-    "inspectionType": "Complaint Re-Inspection",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "categories": [
      "Cleaning and sanitation"
     ]

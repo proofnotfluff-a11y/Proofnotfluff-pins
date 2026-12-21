@@ -1,82 +1,75 @@
 {
  "product": "Chicago Restaurant Inspection Leads",
- "asOf": "2026-12-15",
- "asOfText": "Dec 15, 2026",
- "through": "2026-12-11",
- "throughText": "Dec 11, 2026",
+ "asOf": "2026-12-21",
+ "asOfText": "Dec 21, 2026",
+ "through": "2026-12-18",
+ "throughText": "Dec 18, 2026",
  "window": {
-  "from": "2026-11-12",
-  "to": "2026-12-11",
-  "newFrom": "2026-12-05",
-  "repeatFrom": "2026-09-13"
+  "from": "2026-11-19",
+  "to": "2026-12-18",
+  "newFrom": "2026-12-12",
+  "repeatFrom": "2026-09-20"
  },
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-15T08:53:35+00:00",
-  "rowsUpdatedAt": "2026-12-14T10:14:13+00:00",
+  "fetchedAt": "2026-12-21T20:24:17+00:00",
+  "rowsUpdatedAt": "2026-12-20T10:05:43+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
  "counts": {
-  "places": 235,
-  "flagged": 120,
-  "opening": 121,
-  "repeat": 13,
-  "new": 64,
+  "places": 222,
+  "flagged": 107,
+  "opening": 120,
+  "repeat": 11,
+  "new": 41,
   "byCat": {
-   "pests": 81,
-   "hood": 27,
-   "drain": 18,
-   "clean": 90
+   "pests": 72,
+   "hood": 20,
+   "drain": 14,
+   "clean": 79
   },
-  "flaggedFail": 90,
-  "openingPassed": 86,
+  "flaggedFail": 76,
+  "openingPassed": 87,
   "excluded": {
    "business name is a person's name": 1,
-   "school, day care, hospital, senior or mobile vendor": 28
+   "school, day care, hospital, senior or mobile vendor": 37,
+   "the City's latest result is out of business or not located": 1
   },
-  "rowsRead": 998,
-  "historyRead": 519,
+  "rowsRead": 1091,
+  "historyRead": 565,
   "areas": [
    [
-    "West Town",
-    16
-   ],
-   [
     "Near West Side",
-    16
+    15
    ],
    [
     "Logan Square",
-    11
+    12
    ],
    [
-    "Gage Park",
-    10
+    "West Town",
+    12
+   ],
+   [
+    "Irving Park",
+    9
    ],
    [
     "Loop",
     9
    ],
    [
-    "Humboldt Park",
-    8
-   ],
-   [
-    "Near North Side",
-    8
+    "Albany Park",
+    9
    ],
    [
     "South Lawndale",
     8
    ],
    [
-    "Irving Park",
-    8
-   ],
-   [
-    "Lincoln Square",
+    "Near North Side",
     7
    ],
    [
@@ -84,59 +77,83 @@
     7
    ],
    [
-    "Lower West Side",
+    "Humboldt Park",
     7
    ],
    [
-    "Albany Park",
+    "Lincoln Square",
     6
    ],
    [
-    "Lake View",
+    "Avondale",
     6
    ],
    [
-    "Brighton Park",
-    5
+    "Gage Park",
+    6
    ],
    [
     "Uptown",
     5
    ],
    [
-    "South Shore",
-    5
-   ],
-   [
-    "West Ridge",
-    5
-   ],
-   [
     "Rogers Park",
-    4
+    5
    ],
    [
-    "Archer Heights",
-    4
+    "Lower West Side",
+    5
    ],
    [
-    "Avondale",
-    4
-   ],
-   [
-    "North Park",
-    4
+    "Jefferson Park",
+    5
    ],
    [
     "North Lawndale",
+    5
+   ],
+   [
+    "Lake View",
+    5
+   ],
+   [
+    "Garfield Ridge",
     4
+   ],
+   [
+    "South Shore",
+    4
+   ],
+   [
+    "East Garfield Park",
+    3
+   ],
+   [
+    "South Chicago",
+    3
+   ],
+   [
+    "Edgewater",
+    3
+   ],
+   [
+    "Lincoln Park",
+    3
+   ],
+   [
+    "North Park",
+    3
+   ],
+   [
+    "Brighton Park",
+    3
    ],
    [
     "Clearing",
     3
    ],
    [
-    "Auburn Gresham",
+    "Archer Heights",
     3
    ],
    [
@@ -144,39 +161,11 @@
     3
    ],
    [
-    "Chatham",
-    3
-   ],
-   [
-    "Kenwood",
-    3
-   ],
-   [
     "Norwood Park",
     3
    ],
    [
-    "New City",
-    3
-   ],
-   [
-    "West Lawn",
-    2
-   ],
-   [
-    "East Garfield Park",
-    2
-   ],
-   [
-    "Lincoln Park",
-    2
-   ],
-   [
-    "Jefferson Park",
-    2
-   ],
-   [
-    "North Center",
+    "Hyde Park",
     2
    ],
    [
@@ -188,31 +177,31 @@
     2
    ],
    [
-    "Chicago Lawn",
+    "O'Hare",
     2
    ],
    [
-    "Forest Glen",
+    "West Pullman",
     2
    ],
    [
-    "Grand Boulevard",
+    "West Ridge",
     2
    ],
    [
-    "Edgewater",
+    "West Lawn",
     2
    ],
    [
-    "South Chicago",
+    "New City",
     2
    ],
    [
-    "West Elsdon",
+    "North Center",
     2
    ],
    [
-    "Beverly",
+    "Chatham",
     2
    ],
    [
@@ -220,8 +209,12 @@
     2
    ],
    [
-    "Garfield Ridge",
-    2
+    "Woodlawn",
+    1
+   ],
+   [
+    "Auburn Gresham",
+    1
    ],
    [
     "Morgan Park",
@@ -236,7 +229,19 @@
     1
    ],
    [
+    "Chicago Lawn",
+    1
+   ],
+   [
     "Dunning",
+    1
+   ],
+   [
+    "Forest Glen",
+    1
+   ],
+   [
+    "Grand Boulevard",
     1
    ],
    [
@@ -244,11 +249,23 @@
     1
    ],
    [
+    "Kenwood",
+    1
+   ],
+   [
     "West Garfield Park",
     1
    ],
    [
+    "West Elsdon",
+    1
+   ],
+   [
     "East Side",
+    1
+   ],
+   [
+    "Beverly",
     1
    ],
    [
@@ -257,26 +274,6 @@
    ],
    [
     "Englewood",
-    1
-   ],
-   [
-    "Hyde Park",
-    1
-   ],
-   [
-    "O'Hare",
-    1
-   ],
-   [
-    "West Pullman",
-    1
-   ],
-   [
-    "Bridgeport",
-    1
-   ],
-   [
-    "Ashburn",
     1
    ],
    [
@@ -315,30 +312,30 @@
   "flagged": [
    {
     "type": "Restaurant",
-    "area": "West Lawn",
-    "date": "2026-12-11",
-    "result": "Pass w/ Conditions",
-    "inspectionType": "Complaint",
+    "area": "Logan Square",
+    "date": "2026-12-15",
+    "result": "Fail",
+    "inspectionType": "Canvass",
     "categories": [
-     "Grease trap and drains"
+     "Cleaning"
     ]
    },
    {
     "type": "Restaurant",
     "area": "West Town",
-    "date": "2026-12-10",
-    "result": "Fail",
-    "inspectionType": "Complaint",
+    "date": "2026-12-14",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Canvass",
     "categories": [
-     "Pests"
+     "Cleaning"
     ]
    },
    {
     "type": "Restaurant",
-    "area": "Morgan Park",
-    "date": "2026-12-10",
-    "result": "Fail",
-    "inspectionType": "Canvass",
+    "area": "South Lawndale",
+    "date": "2026-12-14",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Canvass Re-Inspection",
     "categories": [
      "Pests",
      "Cleaning"
@@ -348,20 +345,18 @@
   "repeat": [
    {
     "type": "Restaurant",
-    "area": "Albany Park",
-    "date": "2026-12-08",
+    "area": "Loop",
+    "date": "2026-12-09",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
     "categories": [
      "Pests",
-     "Hood and exhaust",
-     "Grease trap and drains",
      "Cleaning"
     ]
    },
    {
     "type": "Restaurant",
-    "area": "Chicago Lawn",
+    "area": "Lincoln Square",
     "date": "2026-12-08",
     "result": "Fail",
     "inspectionType": "Complaint Re-Inspection",
@@ -372,7 +367,7 @@
    },
    {
     "type": "Restaurant",
-    "area": "North Park",
+    "area": "Albany Park",
     "date": "2026-12-08",
     "result": "Fail",
     "inspectionType": "Canvass Re-Inspection",
@@ -386,29 +381,29 @@
   ],
   "opening": [
    {
-    "name": "S G Fuel",
-    "address": "7902-7908 S Ashland Ave",
-    "area": "Auburn Gresham",
-    "type": "Gas/Grocery Store",
-    "date": "2026-12-11",
+    "name": "Molino Los Hermanos",
+    "address": "4666-4668 N Broadway",
+    "area": "Uptown",
+    "type": "Restaurant",
+    "date": "2026-12-18",
     "result": "Pass",
     "inspectionType": "License"
    },
    {
-    "name": "Ducap",
-    "address": "333 W Wolf Point Plz",
-    "area": "Near North Side",
+    "name": "La Escondida",
+    "address": "2416 W Schubert Ave",
+    "area": "Logan Square",
     "type": "Restaurant",
-    "date": "2026-12-10",
+    "date": "2026-12-17",
     "result": "Pass",
-    "inspectionType": "License Re-Inspection"
+    "inspectionType": "License"
    },
    {
-    "name": "Golden Lotus",
-    "address": "5022 W Lawrence Ave",
-    "area": "Jefferson Park",
-    "type": "Grocery Store",
-    "date": "2026-12-10",
+    "name": "Poke Poke",
+    "address": "1109 E 55th St",
+    "area": "Hyde Park",
+    "type": "Restaurant",
+    "date": "2026-12-17",
     "result": "Pass",
     "inspectionType": "License"
    }

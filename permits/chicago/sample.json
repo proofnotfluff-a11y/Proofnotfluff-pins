@@ -2,64 +2,64 @@
  "source": {
   "name": "City of Chicago Data Portal, Building Permits",
   "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu",
-  "rowsUpdatedAt": "2026-12-14T13:49:58+00:00",
-  "fetchedAt": "2026-12-15T08:42:47+00:00",
+  "rowsUpdatedAt": "2026-12-21T13:07:43+00:00",
+  "fetchedAt": "2026-12-21T20:16:37+00:00",
   "modified": "Filtered by ProofNotFluff: permits issued in the last 24 months, new construction or renovation, reported cost $500,000 or more, still open (City status Active or Phased Permitting; complete, suspended, cancelled, revoked and expired permits left out), apartment buildings of 4+ units or commercial work, with a business listed as general contractor; work that never needs a construction clean under its permit (foundation, superstructure, caisson, demolition, roof, facade, mechanical, equipment or site work only) left out; cleaning companies listed as contractor left out; a revision of a permit already on the list counted once; only project-level and business fields kept.",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
  },
  "window": {
-  "from": "2024-12-15",
-  "to": "2026-12-15"
+  "from": "2024-12-21",
+  "to": "2026-12-21"
  },
  "counts": {
-  "fetched": 3104,
-  "kept": 1127,
+  "fetched": 3111,
+  "kept": 1132,
   "excluded": {
-   "house or 2 to 3 flat": 614,
-   "one home inside a larger building": 43,
-   "no interior finish work or new building named": 38,
+   "house or 2 to 3 flat": 613,
+   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 261,
+   "no interior finish work or new building named": 40,
    "no commercial or apartment wording": 75,
-   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 259,
+   "one home inside a larger building": 43,
+   "closed, complete or suspended": 910,
    "common areas only, no homes worked on": 9,
    "apartment building with no unit count (could be a 2 or 3 flat)": 8,
    "no business listed as general contractor": 5,
-   "closed, complete or suspended": 911,
    "revision or second listing of a permit already listed": 15
   },
   "keptByType": {
-   "New construction": 328,
-   "Renovation": 799
+   "New construction": 331,
+   "Renovation": 801
   },
-  "keptCost": 8583691872,
-  "keptUnits": 6074,
+  "keptCost": 8639338138,
+  "keptUnits": 6133,
   "topAreas": [
    [
     "Loop",
-    163
+    162
    ],
    [
     "Near North Side",
-    142
+    148
    ],
    [
     "Near West Side",
-    103
+    104
    ],
    [
     "West Town",
-    71
+    72
    ],
    [
     "Lincoln Park",
-    48
+    49
    ],
    [
     "Lake View",
-    41
+    40
    ],
    [
     "Logan Square",
-    33
+    34
    ],
    [
     "O'Hare",
@@ -74,8 +74,8 @@
    },
    {
     "name": "Executive Construction, Inc.",
-    "projects": 24,
-    "cost": 105563180
+    "projects": 23,
+    "cost": 102063180
    },
    {
     "name": "Power Construction Company, LLC",
@@ -85,32 +85,32 @@
    {
     "name": "JC Anderson Inc",
     "projects": 22,
-    "cost": 46797594
+    "cost": 45742594
    },
    {
     "name": "Leopardo Construction Inc",
-    "projects": 20,
-    "cost": 142593621
+    "projects": 21,
+    "cost": 143496429
    },
    {
     "name": "Bulley & Andrews, L.L.C.",
-    "projects": 19,
-    "cost": 164915424
+    "projects": 20,
+    "cost": 168915424
    },
    {
     "name": "Clune Construction Company, L.P.",
-    "projects": 18,
-    "cost": 60276760
+    "projects": 19,
+    "cost": 67089981
    },
    {
     "name": "Bear Construction Company",
-    "projects": 16,
-    "cost": 27633838
+    "projects": 17,
+    "cost": 28565838
    },
    {
     "name": "Development Solutions, Inc",
     "projects": 14,
-    "cost": 45551520
+    "cost": 45961520
    },
    {
     "name": "Pintauro Construction Company LLC",
@@ -123,12 +123,12 @@
     "cost": 14720796
    },
    {
-    "name": "Reed Construction LLC",
-    "projects": 13,
-    "cost": 14516746
+    "name": "F.H. Paschen, S.N. Nielsen & Associates, LLC.",
+    "projects": 12,
+    "cost": 676237247
    }
   ],
-  "nearFinish": 19
+  "nearFinish": 17
  },
  "projects": [
   {
@@ -638,22 +638,22 @@
    "lon": -87.841638
   },
   {
-   "permit": "101064058",
-   "issued": "2025-04-23",
-   "type": "New construction",
-   "scope": "Full building permit for 5 story 12 d.u. Building, 5 car & 4 car garages at 1st floor, deck at 2nd/3rd/4th/5th story, rooftop deck, rooftop stair...",
-   "units": 12,
+   "permit": "101083530",
+   "issued": "2026-06-16",
+   "type": "Renovation",
+   "scope": "Tenant improvement on 14th floor of existing multi-tenant building. Scope includes demolition of existing tenant suites 1420, 1430 and 1450 to be...",
+   "units": null,
    "sleeping": null,
-   "cost": 4026000,
-   "address": "515 W Elm St",
-   "communityArea": "Near North Side",
+   "cost": 4500000,
+   "address": "10 S La Salle St",
+   "communityArea": "Loop",
    "status": "Active",
    "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
    "gc": [
-    "Cabrini Development Inc"
+    "Bulley & Andrews, L.L.C."
    ],
-   "lat": 41.90256,
-   "lon": -87.641848
+   "lat": 41.881675,
+   "lon": -87.632504
   },
   {
    "permit": "101077153",

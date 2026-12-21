@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-12-15T02:56:33-06:00",
- "rowsUpdatedAt": "2026-12-12T11:10:32+00:00",
+ "fetchedAt": "2026-12-21T14:27:25-06:00",
+ "rowsUpdatedAt": "2026-12-20T10:51:28+00:00",
  "columns": [
   "id",
   "license_id",
@@ -48,46 +48,50 @@
  "byLicense": [
   [
    "Limited Business License",
-   136
-  ],
-  [
-   "Regulated Business License",
-   101
+   150
   ],
   [
    "Retail Food Establishment",
-   95
+   103
+  ],
+  [
+   "Regulated Business License",
+   87
   ],
   [
    "Pop-Up Retail User",
-   56
-  ],
-  [
-   "Pharmaceutical Representative",
-   29
-  ],
-  [
-   "Shared Kitchen User (Long Term)",
-   21
+   48
   ],
   [
    "Peddler License",
-   21
+   26
+  ],
+  [
+   "Shared Kitchen User (Long Term)",
+   24
+  ],
+  [
+   "Pharmaceutical Representative",
+   24
   ],
   [
    "Consumption on Premises - Incidental Activity",
-   18
+   22
   ],
   [
    "Video Gaming Location",
    13
   ],
   [
-   "Commercial Garage",
-   11
+   "Towing - Tow Truck",
+   12
   ],
   [
    "Tobacco",
+   11
+  ],
+  [
+   "Commercial Garage",
    9
   ],
   [
@@ -95,23 +99,31 @@
    9
   ],
   [
-   "Special Event Liquor",
+   "Outdoor Patio",
    8
   ],
   [
    "Children's Services Facility License",
-   6
-  ],
-  [
-   "Outdoor Patio",
-   6
+   8
   ],
   [
    "Manufacturing Establishments",
+   6
+  ],
+  [
+   "Public Place of Amusement",
    5
   ],
   [
-   "Animal Care License",
+   "Filling Station",
+   5
+  ],
+  [
+   "Special Event Liquor",
+   5
+  ],
+  [
+   "Special Event Food",
    5
   ],
   [
@@ -119,23 +131,11 @@
    5
   ],
   [
-   "Public Place of Amusement",
-   5
-  ],
-  [
-   "Package Goods",
+   "Animal Care License",
    4
   ],
   [
-   "Special Event Food",
-   4
-  ],
-  [
-   "Filling Station",
-   4
-  ],
-  [
-   "Private Booting Registration",
+   "Raffles",
    4
   ],
   [
@@ -143,7 +143,11 @@
    3
   ],
   [
-   "Raffles",
+   "Package Goods",
+   3
+  ],
+  [
+   "Private Booting Registration",
    3
   ],
   [
@@ -159,7 +163,11 @@
    2
   ],
   [
-   "Towing - Tow Truck",
+   "Wholesale Food Establishment",
+   1
+  ],
+  [
+   "Towing - Storage Lot",
    1
   ],
   [
@@ -182,11 +190,11 @@
  "keptByLicense": [
   [
    "Limited Business License",
-   76
+   95
   ],
   [
    "Retail Food Establishment",
-   68
+   61
   ],
   [
    "Regulated Business License",
@@ -197,19 +205,23 @@
    9
   ],
   [
-   "Consumption on Premises - Incidental Activity",
+   "Motor Vehicle Services License",
    8
   ],
   [
-   "Commercial Garage",
+   "Consumption on Premises - Incidental Activity",
    7
   ],
   [
-   "Motor Vehicle Services License",
-   7
+   "Commercial Garage",
+   6
   ],
   [
    "Children's Services Facility License",
+   6
+  ],
+  [
+   "Tobacco",
    4
   ],
   [
@@ -229,8 +241,8 @@
    3
   ],
   [
-   "Tobacco",
-   2
+   "Tavern",
+   1
   ],
   [
    "Explosives",

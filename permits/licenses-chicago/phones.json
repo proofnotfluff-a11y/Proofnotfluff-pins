@@ -1,20 +1,20 @@
 {
- "asOf": "2026-12-15",
- "release": "2026-11-18.0",
- "rows": 207,
+ "asOf": "2026-12-21",
+ "release": "2026-12-16.0",
+ "rows": 223,
  "withPhone": 40,
- "coverage": 19.3,
+ "coverage": 17.9,
  "overture": 40,
  "website": 0,
  "noPhoneWhy": {
-  "a place at the address under another name": 95,
-  "no Overture place with this name or address": 44,
-  "a place at the address under another name (shares a word)": 17,
-  "the name nearby, at another or no street address": 6,
-  "name and address match, but over 300 m or the opposite direction": 1,
-  "two close matches": 1,
+  "a place at the address under another name": 118,
+  "no Overture place with this name or address": 37,
+  "a place at the address under another name (shares a word)": 15,
+  "the name nearby, at another or no street address": 5,
+  "a place at the address under another name (spelled close)": 2,
+  "two close matches": 2,
   "matched, chain or listing site only": 1,
-  "a place at the address under another name (spelled close)": 1
+  "website: robots.txt unreachable": 1
  },
  "routes": "Overture Maps places and the business's own site only (legal/reviews/2026-10-23-phone-sources.md)"
 }

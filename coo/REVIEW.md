@@ -4,6 +4,11 @@ Todd, Dec 4, 2026: implement "make the reviewer specific" and "log the repeat fa
 
 Scope: none of this binds the video line yet (video-studio, video-lab, story-desk, kimi-jobs, video/studio/), because Todd's call on video-line changes is open (coo/HANDOFF.md). That line keeps its own log, video/studio/LEARNINGS.md. Its past verdicts are still counted in coo/REVIEW-STATS.md, as a separate source.
 
+## 0. Drafts, small edits, reading (Todd, Dec 23, 2026: coo/DECISIONS-2026-12-23.md)
+- A draft only Todd will see for now: the code checks, one fresh reviewer where the SKILL asks for a review, one fix round, the code checks again, then it goes to him with the open notes listed and anything still wrong marked FAIL.
+- The run makes a small edit itself (three files or fewer, nothing to design). A review its SKILL names still runs. It reads only the lines a step needs, except where the constitution or a SKILL says in full.
+- Unchanged: a SKILL that names more reviewers (the radar's three), every gate a SKILL names for anything a buyer or reader sees, anything sent in Todd's name, any fact, the Legal desk and the video line.
+
 ## 1. Every finding is specific (the reviewer)
 - Every score under 4.5, every FAIL and every fix a reviewer asks for gives four things: the spot (exact file and line, page and element, or timestamp), what is wrong there, what a 5 looks like, and the exact rewrite.
 - The run puts this line in every reviewer's brief: "For anything under 4.5 or any FAIL give the exact spot, what is wrong there, what a 5 looks like, and the exact rewrite."

@@ -2,29 +2,29 @@
  "source": {
   "name": "City of Austin, Issued Construction Permits",
   "url": "https://data.austintexas.gov/d/3syk-w9eu",
-  "rowsUpdatedAt": "2026-12-21T13:19:47+00:00",
-  "fetchedAt": "2026-12-21T20:23:57+00:00",
+  "rowsUpdatedAt": "2026-12-28T13:52:09+00:00",
+  "fetchedAt": "2026-12-28T21:39:41+00:00",
   "license": "Public Domain U.S. Government",
   "attribution": "City of Austin, Texas - data.austintexas.gov",
   "modified": "Filtered by ProofNotFluff: commercial building permits issued in the last 24 months, still Active, grouped into projects by the City's master permit, project valuation $500,000 or more (the largest valuation on its open building permits on the list, counted once; finaled, shell and garage permits do not count), with a business listed as general contractor; structures that are not buildings (carports, pergolas, canopies, enclosures, pools, EV chargers), parking garages, houses, duplexes and three-unit buildings, shell-only buildings, interior demolition, repairs, and roof, equipment, sign, elevator, site and exterior-only work left out; cleaning companies listed as contractor left out; only project-level and business fields kept.",
   "terms": "https://data.austintexas.gov/stories/s/ranj-cccq"
  },
  "window": {
-  "from": "2024-12-21",
-  "to": "2026-12-21"
+  "from": "2024-12-28",
+  "to": "2026-12-28"
  },
  "counts": {
-  "fetched": 8806,
-  "kept": 159,
+  "fetched": 8798,
+  "kept": 160,
   "excluded": {
-   "project valuation under $500,000": 1051,
-   "kept": 159,
-   "work class Interior Demo Non-Structural (interior demolition or repair)": 54,
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 277,
-   "no open building permit in the window": 4179,
-   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 154,
-   "shell only, no finish work": 64,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 267,
    "work class Demolition (interior demolition or repair)": 55,
+   "project valuation under $500,000": 1048,
+   "kept": 160,
+   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 156,
+   "work class Interior Demo Non-Structural (interior demolition or repair)": 48,
+   "no open building permit in the window": 4184,
+   "shell only, no finish work": 64,
    "no business listed as general contractor": 4,
    "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 1,
    "parking garage": 4,
@@ -32,35 +32,35 @@
    "second master permit of a development already listed": 1
   },
   "permitReasons": {
-   "kept": 1914,
-   "parking garage": 57,
-   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 369,
-   "work class Interior Demo Non-Structural (interior demolition or repair)": 54,
-   "permit closed (final, expired, withdrawn, void or cancelled)": 5164,
-   "issued before the 24-month window": 531,
-   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 489,
-   "shell only, no finish work": 143,
+   "no construction clean (roof, equipment, site, sign, elevator or exterior work only)": 366,
    "work class Demolition (interior demolition or repair)": 55,
+   "kept": 1909,
+   "permit closed (final, expired, withdrawn, void or cancelled)": 5169,
+   "structure that is not a building (carport, pergola, canopy, enclosure, pool, EV charger)": 492,
+   "parking garage": 57,
+   "work class Interior Demo Non-Structural (interior demolition or repair)": 48,
+   "issued before the 24-month window": 530,
+   "shell only, no finish work": 142,
    "small accessory structure or garage (shed, booth, cabana, pavilion, trellis, garage)": 20,
    "work class Repair (interior demolition or repair)": 2,
    "house, duplex or three-unit building": 8
   },
   "keptByType": {
    "Remodel or addition": 40,
-   "New construction": 111,
+   "New construction": 112,
    "Finish-out": 8
   },
   "byStage": {
    "Work under way": 130,
-   "Permit issued": 28,
+   "Permit issued": 29,
    "Near finish": 1
   },
-  "keptCost": 7683382661,
+  "keptCost": 7683882661,
   "keptUnits": 8514,
   "oddCosts": [
    18000001
   ],
-  "keptBuildings": 360,
+  "keptBuildings": 361,
   "topAreas": [
    [
     "78744",
@@ -158,8 +158,8 @@
    }
   ],
   "nearFinish": 1,
-  "builders": 107,
-  "mapped": 140,
+  "builders": 108,
+  "mapped": 141,
   "geocoded": 55
  },
  "projects": [
@@ -585,7 +585,7 @@
    "gc": [
     "OHT Construction LLC"
    ],
-   "newThisWeek": true
+   "newThisWeek": false
   },
   {
    "permit": "13617546",

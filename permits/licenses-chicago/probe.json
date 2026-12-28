@@ -1,6 +1,6 @@
 {
- "ranAt": "2026-12-21T20:27:25+00:00",
- "since": "2026-11-09",
+ "ranAt": "2026-12-28T21:41:33+00:00",
+ "since": "2026-11-16",
  "columns": [
   "id",
   "license_id",
@@ -45,58 +45,58 @@
   ":@computed_region_bdys_3d7i",
   ":@computed_region_43wa_7qmu"
  ],
- "rows": 737,
+ "rows": 688,
  "byLicense": [
   [
    "Limited Business License",
-   179
+   166
   ],
   [
    "Retail Food Establishment",
-   114
+   116
   ],
   [
    "Regulated Business License",
-   114
+   102
   ],
   [
    "Pop-Up Retail User",
-   66
-  ],
-  [
-   "Pharmaceutical Representative",
-   33
-  ],
-  [
-   "Shared Kitchen User (Long Term)",
-   29
+   50
   ],
   [
    "Peddler License",
+   31
+  ],
+  [
+   "Pharmaceutical Representative",
+   28
+  ],
+  [
+   "Shared Kitchen User (Long Term)",
    26
   ],
   [
    "Consumption on Premises - Incidental Activity",
-   25
+   23
   ],
   [
-   "Commercial Garage",
-   13
+   "Tobacco",
+   16
   ],
   [
    "Video Gaming Location",
    13
   ],
   [
-   "Tobacco",
-   12
-  ],
-  [
    "Towing - Tow Truck",
    12
   ],
   [
-   "Motor Vehicle Services License",
+   "Children's Services Facility License",
+   11
+  ],
+  [
+   "Commercial Garage",
    10
   ],
   [
@@ -104,16 +104,20 @@
    9
   ],
   [
-   "Children's Services Facility License",
+   "Motor Vehicle Services License",
    9
   ],
   [
-   "Special Event Liquor",
-   9
+   "Raffles",
+   6
   ],
   [
    "Public Place of Amusement",
-   7
+   6
+  ],
+  [
+   "Filling Station",
+   6
   ],
   [
    "Manufacturing Establishments",
@@ -121,10 +125,10 @@
   ],
   [
    "Animal Care License",
-   6
+   5
   ],
   [
-   "Filling Station",
+   "Special Event Liquor",
    5
   ],
   [
@@ -136,28 +140,24 @@
    5
   ],
   [
-   "Raffles",
-   4
-  ],
-  [
    "Caterer's Liquor License",
-   4
+   3
   ],
   [
    "Package Goods",
-   4
+   3
   ],
   [
    "Private Booting Registration",
-   4
-  ],
-  [
-   "Tavern",
    3
   ],
   [
    "Shared Housing Unit Operator",
    3
+  ],
+  [
+   "Tavern",
+   2
   ],
   [
    "Mobile Food License",
@@ -191,50 +191,50 @@
  "byActivity": [
   [
    "Sale of General Merchandise at Flea Market 181-365 Consecutive Days",
-   48
-  ],
-  [
-   "Markets / Promotes Pharmaceuticals to Health Care Professionals and Conducts Bus",
-   33
-  ],
-  [
-   "Shared Kitchen User - Long Term",
-   29
+   40
   ],
   [
    "Preparation of Food and Dining on Premises With Seating",
+   31
+  ],
+  [
+   "Markets / Promotes Pharmaceuticals to Health Care Professionals and Conducts Bus",
    28
   ],
   [
-   "Consumption of Liquor on Premises",
-   25
-  ],
-  [
    "Sale of Food Prepared Onsite With Dining Area",
-   25
+   26
   ],
   [
-   "Hair Services",
-   18
+   "Shared Kitchen User - Long Term",
+   26
+  ],
+  [
+   "Consumption of Liquor on Premises",
+   23
   ],
   [
    "Retail Sales of General Merchandise and Non-Perishable Food | Retail Sales of Pe",
    18
   ],
   [
-   "Vacation Rental Building Containing Five or More Dwelling Units For Transient Oc",
+   "Hair Services",
    18
   ],
   [
    "Sale of Food Prepared Onsite Without Dining Area",
-   17
+   18
   ],
   [
    "Operation of an Administrative Commercial Office",
-   13
+   15
   ],
   [
-   "Provide Tax Preparation Services",
+   "Retail Sales of Flavored Tobacco Products | Retail Sales of Tobacco Products and",
+   14
+  ],
+  [
+   "Peddler- Retail Sales of General Merchandise, Whole Uncut Fruits/Vegetables, Flo",
    13
   ],
   [
@@ -242,75 +242,55 @@
    13
   ],
   [
-   "Operation of a Tow Truck",
-   12
-  ],
-  [
    "Retail Sales of General Merchandise",
    12
   ],
   [
-   "Debt Collecting - Administrative Commercial Office",
-   11
-  ],
-  [
-   "Retail Sales of Clothing / Accessories / Shoes",
-   11
+   "Operation of a Tow Truck",
+   12
   ],
   [
    "Street Performer, Moving Along the Public Way",
    11
   ],
   [
-   "Retail Sales of Flavored Tobacco Products | Retail Sales of Tobacco Products and",
+   "Provide Tax Preparation Services",
+   11
+  ],
+  [
+   "Other Home Based Businesses",
    10
   ],
   [
-   "Retail Sales of General Merchandise and Non-Perishable Food",
-   9
-  ],
-  [
-   "Peddler- Retail Sales of General Merchandise, Whole Uncut Fruits/Vegetables, Flo",
-   9
+   "Debt Collecting - Administrative Commercial Office",
+   10
   ],
   [
    "Sale of Liquor Outdoors on Private Property",
    9
   ],
   [
-   "Other Home Based Businesses",
+   "Retail Sales of General Merchandise and Non-Perishable Food",
    9
+  ],
+  [
+   "Retail Sales of Clothing / Accessories / Shoes",
+   8
   ],
   [
    "Provide 4 or More Parking Spaces For a Fee - Available and Advertised to the Pub",
    8
   ],
   [
-   "Miscellaneous Commercial Services",
+   "Vacation Rental Building Containing Five or More Dwelling Units For Transient Oc",
    8
   ],
   [
-   "Professional Consulting (Home Based Business)",
-   7
-  ],
-  [
-   "Nail Services",
-   7
-  ],
-  [
-   "6-30 Day Retail Pop Up Vendor (Sale of General Merchandise)",
-   7
-  ],
-  [
-   "Charges a Fee for Entertainment or Amusements or Recreational Activities",
+   "Not-For-Profit Selling Raffles for Prizes of $50 or More",
    6
   ],
   [
-   "Special Event Beer, Wine & Spirits",
-   6
-  ],
-  [
-   "Retail Sales of Cell Phones and Accessories",
+   "Guide Clients in Yoga Instruction",
    6
   ],
   [
@@ -318,8 +298,20 @@
    6
   ],
   [
-   "Private Scavenger Vehicle",
+   "Miscellaneous Commercial Services",
    6
+  ],
+  [
+   "Professional Consulting (Home Based Business)",
+   6
+  ],
+  [
+   "Charges a Fee for Entertainment or Amusements or Recreational Activities",
+   5
+  ],
+  [
+   "Computer Consulting Services / Computer Automated Design (Home Based Business)",
+   5
   ],
   [
    "Online Sales (Home Based Business)",
@@ -334,27 +326,39 @@
    5
   ],
   [
+   "Nail Services",
+   5
+  ],
+  [
    "Own, Service, or Maintain Video Gaming Terminals for Placement in Licensed Estab",
    5
   ],
   [
-   "Organizer of Event with Retail Vendors (1-5 Day Show)",
+   "Private Scavenger Vehicle",
    5
   ],
   [
-   "Provide 4 or More Parking Spaces For a Fee - to Residents, Tenants, Users, Emplo",
-   5
-  ],
-  [
-   "Computer Consulting Services / Computer Automated Design (Home Based Business)",
+   "Supervision of, and Care for, Children 0-6 Years of Age, During the Day between ",
    4
   ],
   [
-   "Not-For-Profit Selling Raffles for Prizes of $50 or More",
+   "Provide Home Health Care Services",
    4
   ],
   [
-   "Catering of Liquor To Events",
+   "After School Program / Tutoring Children Under 18 Years of Age",
+   4
+  ],
+  [
+   "Peddler (Over 65 Years of Age) - Retail Sales of General Merchandise, Whole Uncu",
+   4
+  ],
+  [
+   "Special Event Beer, Wine & Spirits",
+   4
+  ],
+  [
+   "Retail Sales of Cell Phones and Accessories",
    4
   ],
   [
@@ -366,15 +370,15 @@
    4
   ],
   [
-   "Private Booting Registration",
+   "Organizer of Event with Retail Vendors (1-5 Day Show)",
    4
   ],
   [
-   "Tavern - Consumption of Liquor on Premises",
+   "Engage in Wholesale Sales",
    3
   ],
   [
-   "Web / Software Development",
+   "Sale of Furniture",
    3
   ],
   [
@@ -382,19 +386,15 @@
    3
   ],
   [
-   "After School Program / Tutoring Children Under 18 Years of Age",
-   3
-  ],
-  [
    "5 Day Single Event  - Special Event Food",
    3
   ],
   [
-   "Retail Sales of Jewelry and Jewelry Repair",
+   "Catering of Liquor To Events",
    3
   ],
   [
-   "Peddler (Over 65 Years of Age) - Retail Sales of General Merchandise, Whole Uncu",
+   "Retail Sales of Jewelry and Jewelry Repair",
    3
   ],
   [
@@ -410,14 +410,6 @@
    3
   ],
   [
-   "Provide Home Health Care Services",
-   3
-  ],
-  [
-   "Retail Sales of Packaged Liquor",
-   3
-  ],
-  [
    "Placement of Non-Gambling Automatic Amusement Devices",
    3
   ],
@@ -426,12 +418,20 @@
    3
   ],
   [
-   "Hotel - 7 or More Sleeping Rooms",
+   "Private Booting Registration",
    3
+  ],
+  [
+   "Shared Housing Operator - Host of More Than One Shared Housing Unit",
+   3
+  ],
+  [
+   "Heating, Ventilation and Air Conditioning Services - Residential",
+   2
   ]
  ],
  "byStatus": {
-  "AAI": 736,
+  "AAI": 687,
   "AAC": 1
  }
 }

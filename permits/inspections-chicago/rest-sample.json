@@ -1,71 +1,67 @@
 {
  "product": "Chicago Restaurant Inspection Leads",
- "asOf": "2026-12-21",
- "asOfText": "Dec 21, 2026",
- "through": "2026-12-18",
- "throughText": "Dec 18, 2026",
+ "asOf": "2026-12-28",
+ "asOfText": "Dec 28, 2026",
+ "through": "2026-12-24",
+ "throughText": "Dec 24, 2026",
  "window": {
-  "from": "2026-11-19",
-  "to": "2026-12-18",
-  "newFrom": "2026-12-12",
-  "repeatFrom": "2026-09-20"
+  "from": "2026-11-25",
+  "to": "2026-12-24",
+  "newFrom": "2026-12-18",
+  "repeatFrom": "2026-09-26"
  },
  "source": {
   "name": "City of Chicago Data Portal, Food Inspections",
   "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
-  "fetchedAt": "2026-12-21T20:24:17+00:00",
-  "rowsUpdatedAt": "2026-12-20T10:05:43+00:00",
+  "fetchedAt": "2026-12-28T21:39:46+00:00",
+  "rowsUpdatedAt": "2026-12-25T10:04:06+00:00",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
   "record": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id="
  },
  "counts": {
-  "places": 222,
-  "flagged": 107,
-  "opening": 120,
-  "repeat": 11,
-  "new": 41,
+  "places": 206,
+  "flagged": 89,
+  "opening": 119,
+  "repeat": 10,
+  "new": 34,
   "byCat": {
-   "pests": 72,
-   "hood": 20,
-   "drain": 14,
-   "clean": 79
+   "pests": 59,
+   "hood": 19,
+   "drain": 10,
+   "clean": 64
   },
-  "flaggedFail": 76,
-  "openingPassed": 87,
+  "flaggedFail": 59,
+  "openingPassed": 92,
   "excluded": {
-   "business name is a person's name": 1,
-   "school, day care, hospital, senior or mobile vendor": 37,
+   "business name is a person's name": 2,
+   "school, day care, hospital, senior or mobile vendor": 44,
    "the City's latest result is out of business or not located": 1
   },
-  "rowsRead": 1091,
-  "historyRead": 565,
+  "rowsRead": 946,
+  "historyRead": 484,
   "areas": [
    [
     "Near West Side",
-    15
+    14
    ],
    [
     "Logan Square",
-    12
-   ],
-   [
-    "West Town",
-    12
+    13
    ],
    [
     "Irving Park",
-    9
+    11
+   ],
+   [
+    "West Town",
+    11
    ],
    [
     "Loop",
-    9
+    10
    ],
    [
-    "Albany Park",
-    9
-   ],
-   [
-    "South Lawndale",
+    "Austin",
     8
    ],
    [
@@ -73,39 +69,27 @@
     7
    ],
    [
-    "Austin",
+    "Albany Park",
     7
    ],
    [
-    "Humboldt Park",
+    "South Lawndale",
     7
-   ],
-   [
-    "Lincoln Square",
-    6
-   ],
-   [
-    "Avondale",
-    6
    ],
    [
     "Gage Park",
     6
    ],
    [
-    "Uptown",
+    "Humboldt Park",
+    6
+   ],
+   [
+    "Lincoln Square",
     5
    ],
    [
-    "Rogers Park",
-    5
-   ],
-   [
-    "Lower West Side",
-    5
-   ],
-   [
-    "Jefferson Park",
+    "Avondale",
     5
    ],
    [
@@ -113,47 +97,39 @@
     5
    ],
    [
-    "Lake View",
-    5
-   ],
-   [
-    "Garfield Ridge",
+    "Lower West Side",
     4
    ],
    [
-    "South Shore",
+    "Uptown",
     4
-   ],
-   [
-    "East Garfield Park",
-    3
-   ],
-   [
-    "South Chicago",
-    3
-   ],
-   [
-    "Edgewater",
-    3
    ],
    [
     "Lincoln Park",
-    3
+    4
    ],
    [
-    "North Park",
-    3
+    "Rogers Park",
+    4
    ],
    [
-    "Brighton Park",
-    3
-   ],
-   [
-    "Clearing",
-    3
+    "Lake View",
+    4
    ],
    [
     "Archer Heights",
+    3
+   ],
+   [
+    "Chatham",
+    3
+   ],
+   [
+    "West Ridge",
+    3
+   ],
+   [
+    "East Garfield Park",
     3
    ],
    [
@@ -161,15 +137,39 @@
     3
    ],
    [
-    "Norwood Park",
+    "Edgewater",
     3
    ],
    [
-    "Hyde Park",
+    "South Chicago",
+    3
+   ],
+   [
+    "North Park",
+    3
+   ],
+   [
+    "Clearing",
+    3
+   ],
+   [
+    "Brighton Park",
+    3
+   ],
+   [
+    "Jefferson Park",
+    3
+   ],
+   [
+    "North Center",
     2
    ],
    [
-    "McKinley Park",
+    "Woodlawn",
+    2
+   ],
+   [
+    "Garfield Ridge",
     2
    ],
    [
@@ -181,35 +181,35 @@
     2
    ],
    [
-    "West Pullman",
-    2
-   ],
-   [
-    "West Ridge",
-    2
-   ],
-   [
     "West Lawn",
     2
    ],
    [
-    "New City",
+    "South Shore",
     2
    ],
    [
-    "North Center",
-    2
+    "West Englewood",
+    1
    ],
    [
-    "Chatham",
-    2
+    "Portage Park",
+    1
    ],
    [
-    "South Deering",
-    2
+    "Washington Heights",
+    1
    ],
    [
-    "Woodlawn",
+    "Hyde Park",
+    1
+   ],
+   [
+    "McKinley Park",
+    1
+   ],
+   [
+    "West Pullman",
     1
    ],
    [
@@ -221,7 +221,11 @@
     1
    ],
    [
-    "Fuller Park",
+    "New City",
+    1
+   ],
+   [
+    "Chicago Lawn",
     1
    ],
    [
@@ -229,7 +233,7 @@
     1
    ],
    [
-    "Chicago Lawn",
+    "Fuller Park",
     1
    ],
    [
@@ -269,15 +273,11 @@
     1
    ],
    [
-    "Armour Square",
+    "Norwood Park",
     1
    ],
    [
-    "Englewood",
-    1
-   ],
-   [
-    "Portage Park",
+    "South Deering",
     1
    ]
   ]
@@ -311,38 +311,49 @@
  "examples": {
   "flagged": [
    {
+    "type": "Grocery Store",
+    "area": "North Center",
+    "date": "2026-12-24",
+    "result": "Fail",
+    "inspectionType": "Complaint Re-Inspection",
+    "categories": [
+     "Pests",
+     "Cleaning"
+    ]
+   },
+   {
+    "type": "Restaurant",
+    "area": "Near West Side",
+    "date": "2026-12-23",
+    "result": "Pass w/ Conditions",
+    "inspectionType": "Complaint",
+    "categories": [
+     "Pests"
+    ]
+   },
+   {
     "type": "Restaurant",
     "area": "Logan Square",
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "result": "Fail",
     "inspectionType": "Canvass",
     "categories": [
      "Cleaning"
     ]
-   },
+   }
+  ],
+  "repeat": [
    {
-    "type": "Restaurant",
-    "area": "West Town",
-    "date": "2026-12-14",
-    "result": "Pass w/ Conditions",
-    "inspectionType": "Canvass",
-    "categories": [
-     "Cleaning"
-    ]
-   },
-   {
-    "type": "Restaurant",
-    "area": "South Lawndale",
-    "date": "2026-12-14",
-    "result": "Pass w/ Conditions",
-    "inspectionType": "Canvass Re-Inspection",
+    "type": "Grocery Store",
+    "area": "North Center",
+    "date": "2026-12-24",
+    "result": "Fail",
+    "inspectionType": "Complaint Re-Inspection",
     "categories": [
      "Pests",
      "Cleaning"
     ]
-   }
-  ],
-  "repeat": [
+   },
    {
     "type": "Restaurant",
     "area": "Loop",
@@ -364,46 +375,33 @@
      "Pests",
      "Cleaning"
     ]
-   },
-   {
-    "type": "Restaurant",
-    "area": "Albany Park",
-    "date": "2026-12-08",
-    "result": "Fail",
-    "inspectionType": "Canvass Re-Inspection",
-    "categories": [
-     "Pests",
-     "Hood and exhaust",
-     "Grease trap and drains",
-     "Cleaning"
-    ]
    }
   ],
   "opening": [
    {
-    "name": "Molino Los Hermanos",
-    "address": "4666-4668 N Broadway",
+    "name": "Ciao Ciao Gelato & Cafe",
+    "address": "5355 W Irving Park Rd",
+    "area": "Portage Park",
+    "type": "Restaurant",
+    "date": "2026-12-23",
+    "result": "Pass",
+    "inspectionType": "License"
+   },
+   {
+    "name": "Ghost Fire Food Brands",
+    "address": "4359 N Pulaski Rd",
+    "area": "Irving Park",
+    "type": "Restaurant",
+    "date": "2026-12-23",
+    "result": "Pass",
+    "inspectionType": "License"
+   },
+   {
+    "name": "New York Grocery",
+    "address": "4136 N Broadway",
     "area": "Uptown",
-    "type": "Restaurant",
-    "date": "2026-12-18",
-    "result": "Pass",
-    "inspectionType": "License"
-   },
-   {
-    "name": "La Escondida",
-    "address": "2416 W Schubert Ave",
-    "area": "Logan Square",
-    "type": "Restaurant",
-    "date": "2026-12-17",
-    "result": "Pass",
-    "inspectionType": "License"
-   },
-   {
-    "name": "Poke Poke",
-    "address": "1109 E 55th St",
-    "area": "Hyde Park",
-    "type": "Restaurant",
-    "date": "2026-12-17",
+    "type": "Grocery Store",
+    "date": "2026-12-23",
     "result": "Pass",
     "inspectionType": "License"
    }

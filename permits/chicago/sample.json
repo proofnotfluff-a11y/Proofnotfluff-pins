@@ -2,52 +2,52 @@
  "source": {
   "name": "City of Chicago Data Portal, Building Permits",
   "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu",
-  "rowsUpdatedAt": "2026-12-21T13:07:43+00:00",
-  "fetchedAt": "2026-12-21T20:16:37+00:00",
+  "rowsUpdatedAt": "2026-12-28T15:41:11+00:00",
+  "fetchedAt": "2026-12-28T21:31:57+00:00",
   "modified": "Filtered by ProofNotFluff: permits issued in the last 24 months, new construction or renovation, reported cost $500,000 or more, still open (City status Active or Phased Permitting; complete, suspended, cancelled, revoked and expired permits left out), apartment buildings of 4+ units or commercial work, with a business listed as general contractor; work that never needs a construction clean under its permit (foundation, superstructure, caisson, demolition, roof, facade, mechanical, equipment or site work only) left out; cleaning companies listed as contractor left out; a revision of a permit already on the list counted once; only project-level and business fields kept.",
   "terms": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
  },
  "window": {
-  "from": "2024-12-21",
-  "to": "2026-12-21"
+  "from": "2024-12-28",
+  "to": "2026-12-28"
  },
  "counts": {
-  "fetched": 3111,
-  "kept": 1132,
+  "fetched": 3125,
+  "kept": 1125,
   "excluded": {
-   "house or 2 to 3 flat": 613,
-   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 261,
-   "no interior finish work or new building named": 40,
+   "one home inside a larger building": 45,
+   "no construction clean (foundation, demolition, roof, mechanical or site work only)": 258,
+   "no interior finish work or new building named": 42,
+   "house or 2 to 3 flat": 618,
+   "common areas only, no homes worked on": 10,
    "no commercial or apartment wording": 75,
-   "one home inside a larger building": 43,
-   "closed, complete or suspended": 910,
-   "common areas only, no homes worked on": 9,
+   "closed, complete or suspended": 924,
    "apartment building with no unit count (could be a 2 or 3 flat)": 8,
    "no business listed as general contractor": 5,
    "revision or second listing of a permit already listed": 15
   },
   "keptByType": {
    "New construction": 331,
-   "Renovation": 801
+   "Renovation": 794
   },
-  "keptCost": 8639338138,
-  "keptUnits": 6133,
+  "keptCost": 8904946545,
+  "keptUnits": 6061,
   "topAreas": [
    [
     "Loop",
-    162
+    159
    ],
    [
     "Near North Side",
-    148
+    147
    ],
    [
     "Near West Side",
-    104
+    103
    ],
    [
     "West Town",
-    72
+    73
    ],
    [
     "Lincoln Park",
@@ -69,13 +69,8 @@
   "topGCs": [
    {
     "name": "Skender Construction LLC",
-    "projects": 24,
-    "cost": 646485076
-   },
-   {
-    "name": "Executive Construction, Inc.",
-    "projects": 23,
-    "cost": 102063180
+    "projects": 25,
+    "cost": 648185076
    },
    {
     "name": "Power Construction Company, LLC",
@@ -83,24 +78,29 @@
     "cost": 341489294
    },
    {
+    "name": "Leopardo Construction Inc",
+    "projects": 22,
+    "cost": 178496429
+   },
+   {
+    "name": "Executive Construction, Inc.",
+    "projects": 22,
+    "cost": 100096980
+   },
+   {
     "name": "JC Anderson Inc",
     "projects": 22,
     "cost": 45742594
    },
    {
-    "name": "Leopardo Construction Inc",
-    "projects": 21,
-    "cost": 143496429
-   },
-   {
     "name": "Bulley & Andrews, L.L.C.",
     "projects": 20,
-    "cost": 168915424
+    "cost": 167115424
    },
    {
     "name": "Clune Construction Company, L.P.",
     "projects": 19,
-    "cost": 67089981
+    "cost": 66361981
    },
    {
     "name": "Bear Construction Company",
@@ -113,19 +113,19 @@
     "cost": 45961520
    },
    {
+    "name": "F.H. Paschen, S.N. Nielsen & Associates, LLC.",
+    "projects": 13,
+    "cost": 677762247
+   },
+   {
     "name": "Pintauro Construction Company LLC",
     "projects": 13,
     "cost": 59609486
    },
    {
-    "name": "Centre Construction Services LLC",
-    "projects": 13,
-    "cost": 14720796
-   },
-   {
-    "name": "F.H. Paschen, S.N. Nielsen & Associates, LLC.",
+    "name": "Arco/Murray National Construction Company LLC",
     "projects": 12,
-    "cost": 676237247
+    "cost": 292664341
    }
   ],
   "nearFinish": 17
@@ -312,6 +312,24 @@
    "lon": -87.631916
   },
   {
+   "permit": "101077296",
+   "issued": "2026-12-22",
+   "type": "Renovation",
+   "scope": "Alterations to existing 44 story office building and change of use from office to residential for level 5-14...",
+   "units": null,
+   "sleeping": null,
+   "cost": 150000000,
+   "address": "135 S La Salle St",
+   "communityArea": "Loop",
+   "status": "Active",
+   "milestone": "Inspections (Certificate Of Occupancy Required)",
+   "gc": [
+    "W. E. O'Neil Construction Co."
+   ],
+   "lat": 41.880182,
+   "lon": -87.632167
+  },
+  {
    "permit": "101077422",
    "issued": "2026-11-18",
    "type": "New construction",
@@ -328,6 +346,24 @@
    ],
    "lat": 41.889264,
    "lon": -87.659102
+  },
+  {
+   "permit": "101085873",
+   "issued": "2026-12-21",
+   "type": "New construction",
+   "scope": "New construction. Foundation and construction work below grade to depth of 110' below grade for ers and caissons for underground parking garage for...",
+   "units": null,
+   "sleeping": null,
+   "cost": 120000000,
+   "address": "2050 N Kingsbury St",
+   "communityArea": "Lincoln Park",
+   "status": "Active",
+   "milestone": "Inspections (Certificate Of Occupancy Required)",
+   "gc": [
+    "Power Residential LLC"
+   ],
+   "lat": 41.918612,
+   "lon": -87.66231
   },
   {
    "permit": "101082881",
@@ -544,42 +580,6 @@
    ],
    "lat": 41.988439,
    "lon": -87.66007
-  },
-  {
-   "permit": "101065267",
-   "issued": "2025-11-26",
-   "type": "New construction",
-   "scope": "Construct new 1 story addition to an existing 1 story warehouse building",
-   "units": null,
-   "sleeping": null,
-   "cost": 52000000,
-   "address": "1650 E 95th St",
-   "communityArea": "South Deering",
-   "status": "Active",
-   "milestone": "Inspections (Certificate Of Occupancy Required)",
-   "gc": [
-    "Triumph Design Build Corporation"
-   ],
-   "lat": 41.722481,
-   "lon": -87.583076
-  },
-  {
-   "permit": "101077075",
-   "issued": "2026-03-16",
-   "type": "Renovation",
-   "scope": "Interior alterations to levels b2, b1, l1, and l2 for building shared amenity space...",
-   "units": null,
-   "sleeping": null,
-   "cost": 50118593,
-   "address": "100 W Randolph St",
-   "communityArea": "Loop",
-   "status": "Active",
-   "milestone": "Inspections (Certificate Of Occupancy Required)",
-   "gc": [
-    "Skender Construction LLC"
-   ],
-   "lat": 41.884586,
-   "lon": -87.63101
   }
  ],
  "nearFinish": [
@@ -636,24 +636,6 @@
    ],
    "lat": 41.981135,
    "lon": -87.841638
-  },
-  {
-   "permit": "101083530",
-   "issued": "2026-06-16",
-   "type": "Renovation",
-   "scope": "Tenant improvement on 14th floor of existing multi-tenant building. Scope includes demolition of existing tenant suites 1420, 1430 and 1450 to be...",
-   "units": null,
-   "sleeping": null,
-   "cost": 4500000,
-   "address": "10 S La Salle St",
-   "communityArea": "Loop",
-   "status": "Active",
-   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
-   "gc": [
-    "Bulley & Andrews, L.L.C."
-   ],
-   "lat": 41.881675,
-   "lon": -87.632504
   },
   {
    "permit": "101077153",
@@ -762,6 +744,24 @@
    ],
    "lat": 41.910432,
    "lon": -87.637457
+  },
+  {
+   "permit": "101077418",
+   "issued": "2026-01-14",
+   "type": "Renovation",
+   "scope": "Interior alterations and renovations of existing restaurant tenant space at the street level and river level within existing 8-story building...",
+   "units": null,
+   "sleeping": null,
+   "cost": 1851000,
+   "address": "315 N La Salle Dr",
+   "communityArea": "Near North Side",
+   "status": "Active",
+   "milestone": "Certificate Of Occupancy Pending (Temporary Or Partial Occupancy Approved)",
+   "gc": [
+    "Development Solutions, Inc"
+   ],
+   "lat": 41.887921,
+   "lon": -87.63236
   }
  ]
 }
